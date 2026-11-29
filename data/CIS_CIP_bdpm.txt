@@ -10070,7 +10070,6 @@
 64860048	2216448	plaquette(s) thermoformée(s) PVC PVDC aluminium de 30 comprimé(s)	Présentation active	Déclaration de commercialisation	17/08/2012	3400922164489	oui	65%	3,75	4,77	1,02	
 64860048	2216514	plaquette(s) thermoformée(s) PVC PVDC aluminium de 90 comprimé(s)	Présentation active	Déclaration de commercialisation	17/08/2012	3400922165141	oui	65%	10,85	13,61	2,76	
 64860361	3007892	flacon(s) polyéthylène haute densité (PEHD) de 30 gélule(s)	Présentation active	Déclaration de commercialisation	14/04/2017	3400930078921	oui	65%	4,53	5,55	1,02	
-64860361	3018975	30 plaquette(s) PVC polyéthylène PVDC aluminium de 1 gélule(s)	Présentation active	Déclaration d'arrêt de commercialisation	29/11/2021	3400930189757	non	65 %	4,53	5,55	1,02	
 64860361	3884152	plaquette(s) PVC polyéthylène PVDC aluminium de 30 gélule(s)	Présentation active	Déclaration de commercialisation	08/12/2008	3400938841527	oui	65%	4,53	5,55	1,02	
 64860386	3018039	plaquettes PVC PVDC aluminium de 30 comprimés	Présentation active	Déclaration de commercialisation	09/03/2020	3400930180396	oui	65 %	4,91	5,93	1,02	
 64860564	3405134	1 flacon(s) PVC de 50 gélule(s)	Présentation active	Déclaration de commercialisation	19/07/1996	3400934051340	non					
