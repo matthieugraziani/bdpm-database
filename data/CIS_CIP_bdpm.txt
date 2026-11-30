@@ -579,7 +579,6 @@
 60284142	5645397	10 flacon(s) en verre de 50 ml contenant 4 g de poudre	Présentation active	Déclaration de commercialisation	02/08/2004	3400956453979	oui					
 60284377	2215302	1 flacon(s) compte-gouttes polyéthylène basse densité (PEBD) de 2,5 ml	Présentation active	Déclaration de commercialisation	12/04/2012	3400922153025	oui	65%	6,01	7,03	1,02	
 60284377	2215319	3 flacon(s) compte-gouttes polyéthylène basse densité (PEBD) de 2,5 ml	Présentation active	Déclaration de commercialisation	12/04/2012	3400922153193	oui	65%	15,82	18,58	2,76	
-60284516	3932916	plaquette(s) PVC PVDC aluminium de 30 comprimé(s)	Présentation active	Déclaration d'arrêt de commercialisation	30/11/2021	3400939329161	non	65%	3,72	4,74	1,02	
 60286296	3017666	plaquette(s) OPA : polyamide orienté aluminium PVC de 30 comprimé(s)	Présentation active	Déclaration de commercialisation	07/08/2019	3400930176665	oui	65%	13,21	14,23	1,02	
 60286296	3017668	plaquette(s) OPA : polyamide orienté aluminium PVC de 90 comprimé(s)	Présentation active	Déclaration de commercialisation	07/08/2019	3400930176689	oui	65%	37,42	40,18	2,76	
 60286346	2183097	plaquette(s) PVC PVDC aluminium de 4 comprimé(s)	Présentation active	Déclaration de commercialisation	24/06/2013	3400921830972	oui					
@@ -3842,7 +3841,6 @@
 61784691	3016926	60 plaquette(s) OPA : polyamide orienté aluminium PVC-Aluminium de 1 comprimé(s)	Présentation active	Déclaration de commercialisation	02/08/2024	3400930169261	oui	100%	1,379,01	1,380,03	1,02	
 61784766	3317080	1 flacon(s) polyéthylène de 5 ml	Présentation active	Déclaration de commercialisation	19/06/1990	3400933170806	oui	65%	2,74	3,76	1,02	
 61785366	3021259	1 flacon(s) polyéthylène haute densité (PEHD) avec fermeture à témoin d'effraction de 30 comprimé(s)	Présentation active	Déclaration de commercialisation	25/08/2021	3400930212592	oui	100 %	63,81	64,83	1,02	
-61785366	3824486	pilulier(s) polyéthylène haute densité (PEHD) avec fermeture de sécurité enfant de 30 comprimé(s)	Présentation active	Déclaration d'arrêt de commercialisation	30/11/2021	3400938244861	non	100%	63,81	64,83	1,02	
 61785626	3005244	30 plaquette(s) PVC PVDC aluminium de 1 comprimé(s)	Présentation active	Déclaration de commercialisation	03/01/2018	3400930052440	oui	65%	4,41	5,43	1,02	
 61785626	3008353	90 plaquette(s) PVC PVDC aluminium de 1 comprimé(s)	Présentation active	Déclaration de commercialisation	03/01/2018	3400930083536	oui	65%	12,97	15,73	2,76	
 61786112	3015798	1 tube(s) aluminium verni de 60  g avec dispositif(s) doseur(s) polystyrène	Présentation active	Déclaration de commercialisation	19/01/1930	3400930157985	non					
@@ -5755,7 +5753,6 @@
 62741554	3005858	plaquette(s) PVC PVDC aluminium de 56 gélule(s)	Présentation active	Déclaration de commercialisation	28/02/2019	3400930058589	oui	65%	14,70	15,72	1,02	
 62743861	3674791	flacon(s) en verre brun de 20 comprimé(s)	Présentation active	Déclaration d'arrêt de commercialisation	31/10/2026	3400936747913	oui	65%	3,18	4,20	1,02	
 62744027	2162592	plaquette(s) thermoformée(s) PVC PVDC aluminium de 60 comprimé(s)	Présentation active	Déclaration de commercialisation	26/01/2012	3400921625929	oui	65%	14,05	15,07	1,02	
-62744504	3541038	1 tube(s) aluminium verni de 200 g	Présentation active	Déclaration d'arrêt de commercialisation	30/11/2021	3400935410382	non					
 62744785	3021949	plaquette(s) thermoformée(s) PVC PVDC aluminium de 84 comprimé(s)	Présentation active	Déclaration de commercialisation	12/04/2021	3400930219492	oui	65 %	9,83	12,59	2,76	
 62744785	3909254	plaquette(s) thermoformée(s) PVC PVDC aluminium de 28 comprimé(s)	Présentation active	Déclaration de commercialisation	12/04/2021	3400939092546	oui	65%	3,42	4,44	1,02	
 62744949	3012023	1 seringue(s) préremplie(s) en verre de 0,31 ml avec 1 tampon alcoolisé	Présentation active	Arrêt de commercialisation (le médicament n'a plus d'autorisation)	21/12/2021	3400930120231	non	65%	10,96	11,98	1,02	
@@ -8900,7 +8897,6 @@
 64322882	3016228	plaquette(s) thermoformée(s) PVC PVDC aluminium de 30 comprimé(s)	Présentation active	Déclaration de commercialisation	02/04/2020	3400930162286	oui	65 %	99,93	100,95	1,02	
 64323258	3031776	plaquette(s) PVC (ACLAR) polytrifluorochloroéthylène PVC-Aluminium de 56 comprimé(s)	Présentation active	Déclaration de commercialisation	24/08/2026	3400930317761	oui	65 %	29,94	30,96	1,02	
 64323500	3479948	25 flacon(s) en verre	Présentation active	Déclaration d'arrêt de commercialisation	06/03/2023	3400934799488	non					
-64324919	3466696	1 flacon(s) en verre brun de 250 ml	Présentation active	Déclaration d'arrêt de commercialisation	30/11/2021	3400934666964	non					
 64325330	3679570	plaquette(s) PVC-Aluminium de 30 gélule(s)	Présentation active	Déclaration d'arrêt de commercialisation	09/12/2024	3400936795709	non	65%	3,81	4,83	1,02	
 64325330	3729411	plaquette(s) PVC-Aluminium de 90 gélule(s)	Présentation active	Déclaration d'arrêt de commercialisation	24/03/2025	3400937294119	non	65%	10,50	13,26	2,76	
 64326051	5503708	10 flacon(s) en verre de 20 ml	Présentation active	Déclaration de commercialisation	09/08/2018	3400955037088	oui					
@@ -16085,7 +16081,6 @@
 67695203	3022371	plaquette(s) (ACLAR RX) polytrifluorochloroéthylène PVC papier aluminium de 14 comprimé(s)	Présentation active	Déclaration de commercialisation	31/03/2021	3400930223710	oui	100%	6,448,38	6,449,40	1,02	
 67695228	3033134	1 tube(s) aluminium de 30 g	Présentation active	Déclaration de commercialisation	01/10/2026	3400930331347	non					
 67695228	3033136	1 tube(s) aluminium de 60 g	Présentation active	Déclaration de commercialisation	01/10/2026	3400930331361	non					
-67695281	5507566	1 flacon(s) en verre de 6 mL	Présentation active	Déclaration d'arrêt de commercialisation	30/11/2021	3400955075660	non					
 67696401	3968245	plaquette(s) thermoformée(s) polyamide aluminium PVC-Aluminium de 30 comprimé(s)	Présentation active	Déclaration de commercialisation	17/12/2010	3400939682457	oui	65%	5,07	6,09	1,02	
 67696401	3968251	plaquette(s) thermoformée(s) polyamide aluminium PVC-Aluminium de 100 comprimé(s)	Présentation active	Déclaration de commercialisation	17/12/2010	3400939682518	oui	65%	16,76	17,78	1,02	
 67696579	3309488	1 flacon(s) pressurisé(e)(s) aluminium verni de 30  g	Présentation active	Déclaration d'arrêt de commercialisation	31/03/2023	3400933094881	non	15%	3,34	4,36	1,02	
@@ -20744,7 +20739,6 @@
 69930917	3276501	1 flacon(s) en verre jaune(brun) de 250 ml	Présentation active	Déclaration de commercialisation	19/02/1985	3400932765010	non					
 69930924	3025299	plaquette(s) PVC PVDC aluminium de 30 comprimé(s)	Présentation active	Déclaration de commercialisation	22/11/2022	3400930252994	oui	65 %	5,42	6,44	1,02	
 69930924	3025300	plaquette(s) PVC PVDC aluminium de 90 comprimé(s)	Présentation active	Déclaration de commercialisation	22/11/2022	3400930253007	oui	65 %	15,32	18,08	2,76	
-69931556	5503811	10 flacon(s) en verre de 20 ml	Présentation active	Déclaration d'arrêt de commercialisation	30/11/2021	3400955038115	non					
 69931588	3192282	1 tube(s) aluminium verni de 93 g	Présentation active	Déclaration de commercialisation	19/04/1976	3400931922827	non					
 69931588	3285701	1 tube(s) aluminium verni de 186 g	Présentation active	Déclaration de commercialisation	19/05/1986	3400932857012	non					
 69931595	3310416	plaquette(s) PVC-Aluminium de 30 comprimé(s)	Présentation active	Déclaration d'arrêt de commercialisation	25/05/2023	3400933104160	non	65%	3,64	4,66	1,02	
