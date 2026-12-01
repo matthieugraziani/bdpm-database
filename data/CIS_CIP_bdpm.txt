@@ -2377,7 +2377,6 @@
 61106121	3629997	10 ampoule(s) bouteille en verre de 20 ml	Présentation active	Déclaration de commercialisation	10/10/2008	3400936299979	oui					
 61106121	5502660	100 ampoule(s) polypropylène de 10 ml	Présentation active	Déclaration de commercialisation	25/01/2017	3400955026600	oui					
 61106121	5647812	100 ampoule(s) bouteille en verre de 10 ml	Présentation active	Déclaration de commercialisation	02/01/2006	3400956478125	oui					
-61106705	3005559	1 plaquette(s) PVC PVDC aluminium de 28 comprimé(s)	Présentation active	Déclaration d'arrêt de commercialisation	01/12/2021	3400930055595	non	65%	1,23	2,25	1,02	
 61106705	3005560	3 plaquette(s) PVC PVDC aluminium de 28 comprimé(s)	Présentation active	Déclaration de commercialisation	02/09/2019	3400930055601	oui	65%	2,94	3,96	1,02	
 61109509	3899981	3 plaquette(s) thermoformée(s) PVC-Aluminium de 21 comprimé(s)	Présentation active	Déclaration d'arrêt de commercialisation	01/07/2022	3400938999815	non	65%	3,76	4,78	1,02	
 61109911	3331677	tube(s) polypropylène de 16  comprimé(s)	Présentation active	Déclaration de commercialisation	19/03/1991	3400933316778	non	65%	1,72	2,74	1,02	
@@ -3861,7 +3860,6 @@
 61791198	3014992	1 flacon(s) en verre brun avec fermeture de sécurité enfant de 30 ml avec adaptateur pour seringue avec seringue graduée pour administration orale de 5 ml	Présentation active	Déclaration de commercialisation	05/06/2024	3400930149928	oui	65 %	1,098,67	1,099,69	1,02	
 61792923	3009021	90 sachet(s) polytéréphtalate (PET) polyéthylène basse densité (PEBD) aluminium	Présentation active	Déclaration de commercialisation	05/12/2017	3400930090213	oui	65%	101,30	102,32	1,02	Ce médicament peut être pris en charge ou remboursé par l'Assurance Maladie dans les cas suivants :<br><br>- Excès de phosphore dans le sang chez les personnes adultes sous dialyse (reins artificiels) ou en dont les reins ne fonctionnent pas correctement.<br>- Excès de phosphore dans le sang chez les enfants de plus de 6 ans dont les reins ne fonctionnent pas correctement. ; JOURNAL OFFICIEL ; 20/05/20
 61794408	3950110	1 flacon(s) en verre de 6,6 ml avec bouchon à vis muni d'un pinceau applicateur	Présentation active	Déclaration de commercialisation	01/09/2010	3400939501109	oui	30%	14,89	15,91	1,02	
-61794949	3754828	1 flacon(s) en verre de 5 ml	Présentation active	Déclaration d'arrêt de commercialisation	01/12/2021	3400937548281	non					
 61796551	3029997	2 seringues préremplies en verre de 0,2 mL	Présentation active	Déclaration de commercialisation	25/07/2025	3400930299975	oui	65 %	4,34	5,36	1,02	
 61796551	3029998	6 seringues préremplies en verre de 0,2 mL	Présentation active	Déclaration de commercialisation	25/07/2025	3400930299982	oui	65 %	12,75	13,77	1,02	
 61797183	2197219	1 tube(s) aluminium de 10 g + 10 canules jetables + 1 piston réutilisable	Présentation active	Déclaration d'arrêt de commercialisation	31/01/2025	3400921972191	non					
@@ -7449,7 +7447,6 @@
 63564053	4950299	plaquette(s) thermoformée(s) PVC PVDC aluminium de 30 comprimé(s) (distributeur parallèle : BB FARMA s.r.l)	Présentation active	Déclaration de commercialisation	23/07/2012	3400949502998	oui	65%	10,20	11,22	1,02	
 63564053	4950684	plaquette(s) thermoformée(s) PVC PVDC aluminium de 30 comprimé(s) (distributeur parallèle : MEDIWIN Limited)	Présentation active	Déclaration de commercialisation	28/05/2013	3400949506842	oui	65%	10,20	11,22	1,02	
 63564053	4951264	plaquette(s) thermoformée(s) PVC PVDC aluminium de 30 comprimé(s) (distributeur parallèle : Inter Trade Pharma Limited).	Présentation active	Déclaration de commercialisation	21/04/2015	3400949512645	oui	65%	12,23	13,25	1,02	
-63564797	3681845	plaquette(s) PVC-Aluminium de 20 comprimé(s)	Présentation active	Déclaration d'arrêt de commercialisation	01/12/2021	3400936818453	non	65%	2,78	3,80	1,02	
 63564808	3556146	plaquette(s) thermoformée(s) aluminium de 6 comprimé(s)	Présentation active	Déclaration de commercialisation	11/02/2003	3400935561466	oui	65%	6,58	7,60	1,02	
 63564808	3586070	plaquette(s) thermoformée(s) aluminium de 12 comprimé(s)	Présentation active	Déclaration de commercialisation	11/04/2003	3400935860705	oui	65%	13,11	14,13	1,02	
 63565244	3533702	plaquette(s) thermoformée(s) aluminium de 16 comprimé(s)	Présentation active	Déclaration de commercialisation	02/10/2000	3400935337023	oui	65%	5,47	6,49	1,02	
@@ -8360,7 +8357,6 @@
 64060871	3988963	10 poche(s) polyoléfine (FREEFLEX) suremballée(s)/surpochée(s) de 1000 ml	Présentation active	Déclaration de commercialisation	01/11/2013	3400939889634	oui					
 64061667	3008528	1 plaquette PVC PVDC aluminium de 1 comprimé	Présentation active	Déclaration de commercialisation	05/03/2021	3400930085288	oui	65 %	2,48	3,50	1,02	
 64061763	3016226	plaquette(s) thermoformée(s) PVC PVDC aluminium de 60 comprimé(s)	Présentation active	Déclaration de commercialisation	02/04/2020	3400930162262	oui	65 %	39,07	40,09	1,02	
-64061763	3017341	plaquette(s) thermoformée(s) PVC PVDC aluminium de 30 comprimé(s)	Présentation active	Déclaration d'arrêt de commercialisation	01/12/2021	3400930173411	non					
 64061788	3004453	14 plaquette(s) thermoformée(s) PVC aluminium de 1 comprimé(s)	Présentation active	Déclaration de commercialisation	26/09/2016	3400930044537	oui	65%	218,89	219,91	1,02	
 64061788	3004454	28 plaquette(s) thermoformée(s) PVC aluminium de 1 comprimé(s)	Présentation active	Déclaration de commercialisation	26/09/2016	3400930044544	oui	65%	436,61	437,63	1,02	
 64061788	3004455	56 plaquette(s) thermoformée(s) PVC aluminium de 1 comprimé(s)	Présentation active	Déclaration de commercialisation	26/09/2016	3400930044551	oui	65%	851,31	852,33	1,02	
@@ -15820,7 +15816,6 @@
 67587238	3019350	plaquette(s) PVC TE (thermo-élastique) PVDC aluminium de 14 comprimé(s)	Présentation active	Déclaration de commercialisation	12/07/2021	3400930193501	oui	65%	4,09	5,11	1,02	
 67587245	4171431	plaquette(s) thermoformée(s) PVC-Aluminium de 56 gélule(s)	Présentation active	Déclaration d'arrêt de commercialisation	30/12/2024	3400941714313	non	65%	5,04	6,06	1,02	
 67587245	4180134	plaquette(s) thermoformée(s) PVC PVDC aluminium de 56 gélule(s)	Présentation active	Déclaration de commercialisation	09/06/2021	3400941801341	oui	65%	7,05	8,07	1,02	
-67588728	3626970	plaquette(s) PVC-Aluminium de 20 comprimé(s)	Présentation active	Déclaration d'arrêt de commercialisation	01/12/2021	3400936269705	non					
 67588742	3027908	7 flacons en verre de 10 mL	Présentation active	Déclaration de commercialisation	28/10/2024	3400930279083	oui	65 %	519,34	520,36	1,02	
 67589506	3381793	1 flacon(s) polyéthylène de 10 ml	Présentation active	Déclaration d'arrêt de commercialisation	19/07/2024	3400933817930	non	65%	3,49	4,51	1,02	
 67589926	2184547	plaquette(s) PVC PVDC aluminium de 20 comprimé(s)	Présentation active	Déclaration de commercialisation	28/07/2015	3400921845471	non					
@@ -16163,7 +16158,6 @@
 67722465	3028206	1 flacon(s) en verre de 500 ml	Présentation active	Déclaration de commercialisation	11/03/2024	3400930282069	oui					
 67722465	3327629	1 flacon(s) en verre de 100 ml	Présentation active	Déclaration de commercialisation	19/05/1991	3400933276294	oui					
 67722465	3327635	1 flacon(s) en verre de 200 ml	Présentation active	Déclaration de commercialisation	19/11/1991	3400933276355	oui					
-67722465	5601632	10 flacon(s) en verre de 100 ml	Présentation active	Déclaration d'arrêt de commercialisation	01/12/2021	3400956016327	non					
 67722611	3947987	plaquette(s) aluminium de 28 comprimé(s)	Présentation active	Déclaration de commercialisation	03/10/2011	3400939479873	oui	65%	17,42	18,44	1,02	
 67723873	3003765	28 plaquette(s) thermoformée(s) aluminium de 1 comprimé(s)	Présentation active	Déclaration de commercialisation	16/01/2017	3400930037652	oui	65%	17,42	18,44	1,02	
 67724288	2222791	plaquette(s) thermoformée(s) aluminium de 90 comprimé(s)	Présentation active	Déclaration d'arrêt de commercialisation	31/07/2025	3400922227917	non	65%	5,99	7,01	1,02	
