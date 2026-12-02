@@ -238,9 +238,8 @@
 43	AMIODARONE (CHLORHYDRATE D’) 200 mg - CORDARONE 200 mg, comprimé sécable	60441622	1	9
 43	AMIODARONE (CHLORHYDRATE D’) 200 mg - CORDARONE 200 mg, comprimé sécable	62703614	1	10
 49	MOLSIDOMINE 2 mg - CORVASAL 2 mg, comprimé sécable	68131878	0	1
-49	MOLSIDOMINE 2 mg - CORVASAL 2 mg, comprimé sécable	60740076	1	2
-49	MOLSIDOMINE 2 mg - CORVASAL 2 mg, comprimé sécable	62011103	1	3
-49	MOLSIDOMINE 2 mg - CORVASAL 2 mg, comprimé sécable	62439495	1	4
+49	MOLSIDOMINE 2 mg - CORVASAL 2 mg, comprimé sécable	62011103	1	2
+49	MOLSIDOMINE 2 mg - CORVASAL 2 mg, comprimé sécable	62439495	1	3
 50	MOLSIDOMINE 4 mg - CORVASAL 4 mg, comprimé	67646277	0	1
 50	MOLSIDOMINE 4 mg - CORVASAL 4 mg, comprimé	63967289	1	2
 50	MOLSIDOMINE 4 mg - CORVASAL 4 mg, comprimé	65707219	1	3
@@ -277,12 +276,11 @@
 56	FUROSEMIDE 40 mg - LASILIX 40 mg, comprimé sécable	61337509	1	3
 56	FUROSEMIDE 40 mg - LASILIX 40 mg, comprimé sécable	63076303	1	4
 56	FUROSEMIDE 40 mg - LASILIX 40 mg, comprimé sécable	62413408	1	5
-56	FUROSEMIDE 40 mg - LASILIX 40 mg, comprimé sécable	66652793	1	6
-56	FUROSEMIDE 40 mg - LASILIX 40 mg, comprimé sécable	67528574	1	7
-56	FUROSEMIDE 40 mg - LASILIX 40 mg, comprimé sécable	61763619	1	8
-56	FUROSEMIDE 40 mg - LASILIX 40 mg, comprimé sécable	69170784	1	9
-56	FUROSEMIDE 40 mg - LASILIX 40 mg, comprimé sécable	69148236	1	10
-56	FUROSEMIDE 40 mg - LASILIX 40 mg, comprimé sécable	66951557	1	11
+56	FUROSEMIDE 40 mg - LASILIX 40 mg, comprimé sécable	67528574	1	6
+56	FUROSEMIDE 40 mg - LASILIX 40 mg, comprimé sécable	61763619	1	7
+56	FUROSEMIDE 40 mg - LASILIX 40 mg, comprimé sécable	69170784	1	8
+56	FUROSEMIDE 40 mg - LASILIX 40 mg, comprimé sécable	69148236	1	9
+56	FUROSEMIDE 40 mg - LASILIX 40 mg, comprimé sécable	66951557	1	10
 57	SPIRONOLACTONE 50 mg - ALDACTONE 50 mg, comprimé sécable.	67368301	0	1
 57	SPIRONOLACTONE 50 mg - ALDACTONE 50 mg, comprimé sécable.	61938189	1	2
 57	SPIRONOLACTONE 50 mg - ALDACTONE 50 mg, comprimé sécable.	62465928	1	3
@@ -299,11 +297,10 @@
 58	SPIRONOLACTONE 75 mg - ALDACTONE 75 mg, comprimé sécable.	64640867	1	3
 58	SPIRONOLACTONE 75 mg - ALDACTONE 75 mg, comprimé sécable.	64347259	1	4
 58	SPIRONOLACTONE 75 mg - ALDACTONE 75 mg, comprimé sécable.	62673263	1	5
-58	SPIRONOLACTONE 75 mg - ALDACTONE 75 mg, comprimé sécable.	62038157	1	6
-58	SPIRONOLACTONE 75 mg - ALDACTONE 75 mg, comprimé sécable.	60337762	1	7
-58	SPIRONOLACTONE 75 mg - ALDACTONE 75 mg, comprimé sécable.	60021127	1	8
-58	SPIRONOLACTONE 75 mg - ALDACTONE 75 mg, comprimé sécable.	60058378	1	9
-58	SPIRONOLACTONE 75 mg - ALDACTONE 75 mg, comprimé sécable.	65687478	1	10
+58	SPIRONOLACTONE 75 mg - ALDACTONE 75 mg, comprimé sécable.	60337762	1	6
+58	SPIRONOLACTONE 75 mg - ALDACTONE 75 mg, comprimé sécable.	60021127	1	7
+58	SPIRONOLACTONE 75 mg - ALDACTONE 75 mg, comprimé sécable.	60058378	1	8
+58	SPIRONOLACTONE 75 mg - ALDACTONE 75 mg, comprimé sécable.	65687478	1	9
 59	AMILORIDE (CHLORHYDRATE D’) 5 mg + HYDROCHLOROTHIAZIDE 50 mg - MODURETIC, comprimé sécable	69857248	0	1
 59	AMILORIDE (CHLORHYDRATE D’) 5 mg + HYDROCHLOROTHIAZIDE 50 mg - MODURETIC, comprimé sécable	68045361	1	2
 60	SPIRONOLACTONE 25 mg + ALTIZIDE 15 mg - ALDACTAZINE 25 mg/15 mg, comprimé sécable.	69724251	0	1
@@ -338,14 +335,12 @@
 70	DIOSMINE 600 mg - DIOVENOR 600 mg, comprimé pelliculé	68938811	1	2
 70	DIOSMINE 600 mg - DIOVENOR 600 mg, comprimé pelliculé	69941714	1	3
 70	DIOSMINE 600 mg - DIOVENOR 600 mg, comprimé pelliculé	69823317	1	4
-70	DIOSMINE 600 mg - DIOVENOR 600 mg, comprimé pelliculé	64709847	1	5
-70	DIOSMINE 600 mg - DIOVENOR 600 mg, comprimé pelliculé	66156605	1	6
-70	DIOSMINE 600 mg - DIOVENOR 600 mg, comprimé pelliculé	60056815	1	7
-70	DIOSMINE 600 mg - DIOVENOR 600 mg, comprimé pelliculé	68526925	1	8
-70	DIOSMINE 600 mg - DIOVENOR 600 mg, comprimé pelliculé	62941028	1	9
-70	DIOSMINE 600 mg - DIOVENOR 600 mg, comprimé pelliculé	62216389	1	10
-70	DIOSMINE 600 mg - DIOVENOR 600 mg, comprimé pelliculé	60711441	1	11
-70	DIOSMINE 600 mg - DIOVENOR 600 mg, comprimé pelliculé	63280081	1	12
+70	DIOSMINE 600 mg - DIOVENOR 600 mg, comprimé pelliculé	66156605	1	5
+70	DIOSMINE 600 mg - DIOVENOR 600 mg, comprimé pelliculé	60056815	1	6
+70	DIOSMINE 600 mg - DIOVENOR 600 mg, comprimé pelliculé	68526925	1	7
+70	DIOSMINE 600 mg - DIOVENOR 600 mg, comprimé pelliculé	62941028	1	8
+70	DIOSMINE 600 mg - DIOVENOR 600 mg, comprimé pelliculé	62216389	1	9
+70	DIOSMINE 600 mg - DIOVENOR 600 mg, comprimé pelliculé	60711441	1	10
 71	DIOSMINE 600 mg - DIOVENOR 600 mg, poudre pour suspension buvable en sachet-dose	60445204	0	1
 72	TROXERUTINE 3500 mg - RHEOFLUX 3500 mg, poudre pour solution buvable en sachet-dose - VEINAMITOL 3500 mg, poudre pour solution buvable en sachet-dose.	62296848	0	1
 72	TROXERUTINE 3500 mg - RHEOFLUX 3500 mg, poudre pour solution buvable en sachet-dose - VEINAMITOL 3500 mg, poudre pour solution buvable en sachet-dose.	65529777	0	2
@@ -372,7 +367,6 @@
 76	SOTALOL (CHLORHYDRATE DE) 160 mg - SOTALEX 160 mg, comprimé sécable	62193524	1	5
 76	SOTALOL (CHLORHYDRATE DE) 160 mg - SOTALEX 160 mg, comprimé sécable	63549158	1	6
 76	SOTALOL (CHLORHYDRATE DE) 160 mg - SOTALEX 160 mg, comprimé sécable	65673980	1	7
-76	SOTALOL (CHLORHYDRATE DE) 160 mg - SOTALEX 160 mg, comprimé sécable	68076314	1	8
 77	METOPROLOL (TARTRATE DE) 100 mg - LOPRESSOR 100 mg, comprimé pelliculé sécable - SELOKEN 100 mg, comprimé sécable.	67211976	0	1
 77	METOPROLOL (TARTRATE DE) 100 mg - LOPRESSOR 100 mg, comprimé pelliculé sécable - SELOKEN 100 mg, comprimé sécable.	68179830	0	2
 77	METOPROLOL (TARTRATE DE) 100 mg - LOPRESSOR 100 mg, comprimé pelliculé sécable - SELOKEN 100 mg, comprimé sécable.	68743715	1	3
@@ -484,24 +478,21 @@
 94	CAPTOPRIL 25 mg - CAPTOLANE 25 mg, comprimé sécable - LOPRIL 25 mg, comprimé sécable.	64801263	1	4
 94	CAPTOPRIL 25 mg - CAPTOLANE 25 mg, comprimé sécable - LOPRIL 25 mg, comprimé sécable.	61665915	1	5
 94	CAPTOPRIL 25 mg - CAPTOLANE 25 mg, comprimé sécable - LOPRIL 25 mg, comprimé sécable.	69283419	1	6
-94	CAPTOPRIL 25 mg - CAPTOLANE 25 mg, comprimé sécable - LOPRIL 25 mg, comprimé sécable.	66981696	1	7
 95	CAPTOPRIL 50 mg - CAPTOLANE 50 mg, comprimé sécable - LOPRIL 50 mg, comprimé sécable.	64360267	0	1
 95	CAPTOPRIL 50 mg - CAPTOLANE 50 mg, comprimé sécable - LOPRIL 50 mg, comprimé sécable.	61837197	0	2
 95	CAPTOPRIL 50 mg - CAPTOLANE 50 mg, comprimé sécable - LOPRIL 50 mg, comprimé sécable.	68170799	1	3
 95	CAPTOPRIL 50 mg - CAPTOLANE 50 mg, comprimé sécable - LOPRIL 50 mg, comprimé sécable.	67318234	1	4
 95	CAPTOPRIL 50 mg - CAPTOLANE 50 mg, comprimé sécable - LOPRIL 50 mg, comprimé sécable.	68080825	1	5
 95	CAPTOPRIL 50 mg - CAPTOLANE 50 mg, comprimé sécable - LOPRIL 50 mg, comprimé sécable.	68762516	1	6
-95	CAPTOPRIL 50 mg - CAPTOLANE 50 mg, comprimé sécable - LOPRIL 50 mg, comprimé sécable.	61885402	1	7
 96	ENALAPRIL (MALEATE D') 5 mg - RENITEC 5 mg, comprimé.	64371242	0	1
-96	ENALAPRIL (MALEATE D') 5 mg - RENITEC 5 mg, comprimé.	68524486	1	2
-96	ENALAPRIL (MALEATE D') 5 mg - RENITEC 5 mg, comprimé.	65314422	1	3
-96	ENALAPRIL (MALEATE D') 5 mg - RENITEC 5 mg, comprimé.	62259814	1	4
-96	ENALAPRIL (MALEATE D') 5 mg - RENITEC 5 mg, comprimé.	60159128	1	5
-96	ENALAPRIL (MALEATE D') 5 mg - RENITEC 5 mg, comprimé.	64707020	1	6
-96	ENALAPRIL (MALEATE D') 5 mg - RENITEC 5 mg, comprimé.	62246560	1	7
-96	ENALAPRIL (MALEATE D') 5 mg - RENITEC 5 mg, comprimé.	67205012	1	8
-96	ENALAPRIL (MALEATE D') 5 mg - RENITEC 5 mg, comprimé.	63429842	1	9
-96	ENALAPRIL (MALEATE D') 5 mg - RENITEC 5 mg, comprimé.	60748062	1	10
+96	ENALAPRIL (MALEATE D') 5 mg - RENITEC 5 mg, comprimé.	65314422	1	2
+96	ENALAPRIL (MALEATE D') 5 mg - RENITEC 5 mg, comprimé.	62259814	1	3
+96	ENALAPRIL (MALEATE D') 5 mg - RENITEC 5 mg, comprimé.	60159128	1	4
+96	ENALAPRIL (MALEATE D') 5 mg - RENITEC 5 mg, comprimé.	64707020	1	5
+96	ENALAPRIL (MALEATE D') 5 mg - RENITEC 5 mg, comprimé.	62246560	1	6
+96	ENALAPRIL (MALEATE D') 5 mg - RENITEC 5 mg, comprimé.	67205012	1	7
+96	ENALAPRIL (MALEATE D') 5 mg - RENITEC 5 mg, comprimé.	63429842	1	8
+96	ENALAPRIL (MALEATE D') 5 mg - RENITEC 5 mg, comprimé.	60748062	1	9
 97	ENALAPRIL (MALEATE D') 20 mg - RENITEC 20 mg, comprimé.	68128273	0	1
 97	ENALAPRIL (MALEATE D') 20 mg - RENITEC 20 mg, comprimé.	69468186	1	2
 97	ENALAPRIL (MALEATE D') 20 mg - RENITEC 20 mg, comprimé.	63458160	1	3
@@ -518,9 +509,8 @@
 98	LISINOPRIL DIHYDRATE équivalant à LISINOPRIL 5 mg - PRINIVIL 5 mg, comprimé - ZESTRIL 5 mg, comprimé sécable.	62968406	1	3
 98	LISINOPRIL DIHYDRATE équivalant à LISINOPRIL 5 mg - PRINIVIL 5 mg, comprimé - ZESTRIL 5 mg, comprimé sécable.	68529686	1	4
 98	LISINOPRIL DIHYDRATE équivalant à LISINOPRIL 5 mg - PRINIVIL 5 mg, comprimé - ZESTRIL 5 mg, comprimé sécable.	66517571	1	5
-98	LISINOPRIL DIHYDRATE équivalant à LISINOPRIL 5 mg - PRINIVIL 5 mg, comprimé - ZESTRIL 5 mg, comprimé sécable.	61139452	1	6
-98	LISINOPRIL DIHYDRATE équivalant à LISINOPRIL 5 mg - PRINIVIL 5 mg, comprimé - ZESTRIL 5 mg, comprimé sécable.	60697664	1	7
-98	LISINOPRIL DIHYDRATE équivalant à LISINOPRIL 5 mg - PRINIVIL 5 mg, comprimé - ZESTRIL 5 mg, comprimé sécable.	61299147	1	8
+98	LISINOPRIL DIHYDRATE équivalant à LISINOPRIL 5 mg - PRINIVIL 5 mg, comprimé - ZESTRIL 5 mg, comprimé sécable.	60697664	1	6
+98	LISINOPRIL DIHYDRATE équivalant à LISINOPRIL 5 mg - PRINIVIL 5 mg, comprimé - ZESTRIL 5 mg, comprimé sécable.	61299147	1	7
 99	LISINOPRIL DIHYDRATE équivalant à LISINOPRIL 20 mg - PRINIVIL 20 mg, comprimé - ZESTRIL 20 mg, comprimé.	68717439	0	1
 99	LISINOPRIL DIHYDRATE équivalant à LISINOPRIL 20 mg - PRINIVIL 20 mg, comprimé - ZESTRIL 20 mg, comprimé.	66729161	0	2
 99	LISINOPRIL DIHYDRATE équivalant à LISINOPRIL 20 mg - PRINIVIL 20 mg, comprimé - ZESTRIL 20 mg, comprimé.	68748491	1	3
@@ -528,19 +518,17 @@
 99	LISINOPRIL DIHYDRATE équivalant à LISINOPRIL 20 mg - PRINIVIL 20 mg, comprimé - ZESTRIL 20 mg, comprimé.	62045486	1	5
 99	LISINOPRIL DIHYDRATE équivalant à LISINOPRIL 20 mg - PRINIVIL 20 mg, comprimé - ZESTRIL 20 mg, comprimé.	65370047	1	6
 99	LISINOPRIL DIHYDRATE équivalant à LISINOPRIL 20 mg - PRINIVIL 20 mg, comprimé - ZESTRIL 20 mg, comprimé.	69299380	1	7
-99	LISINOPRIL DIHYDRATE équivalant à LISINOPRIL 20 mg - PRINIVIL 20 mg, comprimé - ZESTRIL 20 mg, comprimé.	61789051	1	8
-99	LISINOPRIL DIHYDRATE équivalant à LISINOPRIL 20 mg - PRINIVIL 20 mg, comprimé - ZESTRIL 20 mg, comprimé.	64505061	1	9
-99	LISINOPRIL DIHYDRATE équivalant à LISINOPRIL 20 mg - PRINIVIL 20 mg, comprimé - ZESTRIL 20 mg, comprimé.	69559554	1	10
-99	LISINOPRIL DIHYDRATE équivalant à LISINOPRIL 20 mg - PRINIVIL 20 mg, comprimé - ZESTRIL 20 mg, comprimé.	62606357	1	11
+99	LISINOPRIL DIHYDRATE équivalant à LISINOPRIL 20 mg - PRINIVIL 20 mg, comprimé - ZESTRIL 20 mg, comprimé.	64505061	1	8
+99	LISINOPRIL DIHYDRATE équivalant à LISINOPRIL 20 mg - PRINIVIL 20 mg, comprimé - ZESTRIL 20 mg, comprimé.	69559554	1	9
+99	LISINOPRIL DIHYDRATE équivalant à LISINOPRIL 20 mg - PRINIVIL 20 mg, comprimé - ZESTRIL 20 mg, comprimé.	62606357	1	10
 100	QUINAPRIL (CHLOHRYDRATE DE) équivalant à QUINAPRIL 20 mg - ACUITEL 20 mg, comprimé enrobé sécable - KOREC 20 mg, comprimé enrobé sécable.	62927128	0	1
 100	QUINAPRIL (CHLOHRYDRATE DE) équivalant à QUINAPRIL 20 mg - ACUITEL 20 mg, comprimé enrobé sécable - KOREC 20 mg, comprimé enrobé sécable.	60467236	0	2
 100	QUINAPRIL (CHLOHRYDRATE DE) équivalant à QUINAPRIL 20 mg - ACUITEL 20 mg, comprimé enrobé sécable - KOREC 20 mg, comprimé enrobé sécable.	61168571	1	3
 101	CAPTOPRIL 50 mg + HYDROCHLOROTHIAZIDE 25 mg - ECAZIDE, comprimé sécable - CAPTEA, comprimé sécable.	62637445	0	1
 101	CAPTOPRIL 50 mg + HYDROCHLOROTHIAZIDE 25 mg - ECAZIDE, comprimé sécable - CAPTEA, comprimé sécable.	68218639	0	2
-101	CAPTOPRIL 50 mg + HYDROCHLOROTHIAZIDE 25 mg - ECAZIDE, comprimé sécable - CAPTEA, comprimé sécable.	60214350	1	3
-101	CAPTOPRIL 50 mg + HYDROCHLOROTHIAZIDE 25 mg - ECAZIDE, comprimé sécable - CAPTEA, comprimé sécable.	62526313	1	4
-101	CAPTOPRIL 50 mg + HYDROCHLOROTHIAZIDE 25 mg - ECAZIDE, comprimé sécable - CAPTEA, comprimé sécable.	68078991	1	5
-101	CAPTOPRIL 50 mg + HYDROCHLOROTHIAZIDE 25 mg - ECAZIDE, comprimé sécable - CAPTEA, comprimé sécable.	63516425	1	6
+101	CAPTOPRIL 50 mg + HYDROCHLOROTHIAZIDE 25 mg - ECAZIDE, comprimé sécable - CAPTEA, comprimé sécable.	62526313	1	3
+101	CAPTOPRIL 50 mg + HYDROCHLOROTHIAZIDE 25 mg - ECAZIDE, comprimé sécable - CAPTEA, comprimé sécable.	68078991	1	4
+101	CAPTOPRIL 50 mg + HYDROCHLOROTHIAZIDE 25 mg - ECAZIDE, comprimé sécable - CAPTEA, comprimé sécable.	63516425	1	5
 102	SIMVASTATINE 20 mg - ZOCOR 20 mg, comprimé pelliculé sécable - LODALES 20 mg, comprimé pelliculé.	67037301	0	1
 102	SIMVASTATINE 20 mg - ZOCOR 20 mg, comprimé pelliculé sécable - LODALES 20 mg, comprimé pelliculé.	60679335	0	2
 102	SIMVASTATINE 20 mg - ZOCOR 20 mg, comprimé pelliculé sécable - LODALES 20 mg, comprimé pelliculé.	63073499	1	3
@@ -752,7 +740,6 @@
 137	PREDNISONE 20 mg - CORTANCYL 20 mg, comprimé sécable	65537934	1	8
 138	CALCITONINE (SALMINE SYNTHETIQUE) 50 UI/1 ml - MIACALCIC 50 UI/1 ml, solution injectable ou pour perfusion.	64577819	0	1
 138	CALCITONINE (SALMINE SYNTHETIQUE) 50 UI/1 ml - MIACALCIC 50 UI/1 ml, solution injectable ou pour perfusion.	67102813	1	2
-138	CALCITONINE (SALMINE SYNTHETIQUE) 50 UI/1 ml - MIACALCIC 50 UI/1 ml, solution injectable ou pour perfusion.	62996512	1	3
 140	DOXYCYCLINE 100 mg - VIBRAMYCINE N 100 mg, comprimé sécable.	66077168	0	1
 140	DOXYCYCLINE 100 mg - VIBRAMYCINE N 100 mg, comprimé sécable.	60349519	1	2
 140	DOXYCYCLINE 100 mg - VIBRAMYCINE N 100 mg, comprimé sécable.	60982364	1	3
@@ -1739,7 +1726,8 @@
 324	AMOXICILLINE + CLAVULANATE DE POTASSIUM équivalant à AMOXICILLINE  + ACIDE CLAVULANIQUE 1 g + 200 mg - LEVMENTIN 1 g/200 mg, poudre pour solution injectable/pour perfusion (IV).	69493182	1	3
 324	AMOXICILLINE + CLAVULANATE DE POTASSIUM équivalant à AMOXICILLINE  + ACIDE CLAVULANIQUE 1 g + 200 mg - LEVMENTIN 1 g/200 mg, poudre pour solution injectable/pour perfusion (IV).	64160423	1	4
 324	AMOXICILLINE + CLAVULANATE DE POTASSIUM équivalant à AMOXICILLINE  + ACIDE CLAVULANIQUE 1 g + 200 mg - LEVMENTIN 1 g/200 mg, poudre pour solution injectable/pour perfusion (IV).	62096413	1	5
-324	AMOXICILLINE + CLAVULANATE DE POTASSIUM équivalant à AMOXICILLINE  + ACIDE CLAVULANIQUE 1 g + 200 mg - LEVMENTIN 1 g/200 mg, poudre pour solution injectable/pour perfusion (IV).	68399919	1	6
+324	AMOXICILLINE + CLAVULANATE DE POTASSIUM équivalant à AMOXICILLINE  + ACIDE CLAVULANIQUE 1 g + 200 mg - LEVMENTIN 1 g/200 mg, poudre pour solution injectable/pour perfusion (IV).	69900500	1	6
+324	AMOXICILLINE + CLAVULANATE DE POTASSIUM équivalant à AMOXICILLINE  + ACIDE CLAVULANIQUE 1 g + 200 mg - LEVMENTIN 1 g/200 mg, poudre pour solution injectable/pour perfusion (IV).	68399919	1	7
 326	CARVEDILOL 6,25 mg - KREDEX 6,25 mg, comprimé sécable.	64233832	0	1
 326	CARVEDILOL 6,25 mg - KREDEX 6,25 mg, comprimé sécable.	62753777	1	2
 326	CARVEDILOL 6,25 mg - KREDEX 6,25 mg, comprimé sécable.	61045978	1	3
@@ -1967,12 +1955,11 @@
 357	MIDAZOLAM (CHLORHYDRATE DE) équivalant à MIDAZOLAM 5 mg/ml - HYPNOVEL 5 mg/ml, solution injectable.	64168402	0	1
 357	MIDAZOLAM (CHLORHYDRATE DE) équivalant à MIDAZOLAM 5 mg/ml - HYPNOVEL 5 mg/ml, solution injectable.	68529120	1	2
 357	MIDAZOLAM (CHLORHYDRATE DE) équivalant à MIDAZOLAM 5 mg/ml - HYPNOVEL 5 mg/ml, solution injectable.	63020895	1	3
-357	MIDAZOLAM (CHLORHYDRATE DE) équivalant à MIDAZOLAM 5 mg/ml - HYPNOVEL 5 mg/ml, solution injectable.	67826738	1	4
-357	MIDAZOLAM (CHLORHYDRATE DE) équivalant à MIDAZOLAM 5 mg/ml - HYPNOVEL 5 mg/ml, solution injectable.	60061424	1	5
-357	MIDAZOLAM (CHLORHYDRATE DE) équivalant à MIDAZOLAM 5 mg/ml - HYPNOVEL 5 mg/ml, solution injectable.	67386324	1	6
-357	MIDAZOLAM (CHLORHYDRATE DE) équivalant à MIDAZOLAM 5 mg/ml - HYPNOVEL 5 mg/ml, solution injectable.	61324091	1	7
-357	MIDAZOLAM (CHLORHYDRATE DE) équivalant à MIDAZOLAM 5 mg/ml - HYPNOVEL 5 mg/ml, solution injectable.	62381864	1	8
-357	MIDAZOLAM (CHLORHYDRATE DE) équivalant à MIDAZOLAM 5 mg/ml - HYPNOVEL 5 mg/ml, solution injectable.	63736019	1	9
+357	MIDAZOLAM (CHLORHYDRATE DE) équivalant à MIDAZOLAM 5 mg/ml - HYPNOVEL 5 mg/ml, solution injectable.	60061424	1	4
+357	MIDAZOLAM (CHLORHYDRATE DE) équivalant à MIDAZOLAM 5 mg/ml - HYPNOVEL 5 mg/ml, solution injectable.	67386324	1	5
+357	MIDAZOLAM (CHLORHYDRATE DE) équivalant à MIDAZOLAM 5 mg/ml - HYPNOVEL 5 mg/ml, solution injectable.	61324091	1	6
+357	MIDAZOLAM (CHLORHYDRATE DE) équivalant à MIDAZOLAM 5 mg/ml - HYPNOVEL 5 mg/ml, solution injectable.	62381864	1	7
+357	MIDAZOLAM (CHLORHYDRATE DE) équivalant à MIDAZOLAM 5 mg/ml - HYPNOVEL 5 mg/ml, solution injectable.	63736019	1	8
 358	SUFENTANIL (CITRATE DE) équivalant à SUFENTANIL 10 µg/2 ml - SUFENTA 10 microgrammes/2 ml, solution injectable (I.V. ou péridurale) (AMPOULE de 2 ml).	61562566	0	1
 358	SUFENTANIL (CITRATE DE) équivalant à SUFENTANIL 10 µg/2 ml - SUFENTA 10 microgrammes/2 ml, solution injectable (I.V. ou péridurale) (AMPOULE de 2 ml).	69819023	1	2
 358	SUFENTANIL (CITRATE DE) équivalant à SUFENTANIL 10 µg/2 ml - SUFENTA 10 microgrammes/2 ml, solution injectable (I.V. ou péridurale) (AMPOULE de 2 ml).	60460398	1	3
@@ -2054,54 +2041,45 @@
 371	FLUCONAZOLE 2 mg/ml - TRIFLUCAN 2 mg/ml, solution pour perfusion.	64187744	1	4
 372	RAMIPRIL 1,25 mg - TRIATEC 1,25 mg, comprimé.	67103203	0	1
 372	RAMIPRIL 1,25 mg - TRIATEC 1,25 mg, comprimé.	63624696	1	2
-372	RAMIPRIL 1,25 mg - TRIATEC 1,25 mg, comprimé.	65797622	1	3
-372	RAMIPRIL 1,25 mg - TRIATEC 1,25 mg, comprimé.	67705334	1	4
-372	RAMIPRIL 1,25 mg - TRIATEC 1,25 mg, comprimé.	65671495	1	5
-372	RAMIPRIL 1,25 mg - TRIATEC 1,25 mg, comprimé.	67284426	1	6
-372	RAMIPRIL 1,25 mg - TRIATEC 1,25 mg, comprimé.	67769949	1	7
-372	RAMIPRIL 1,25 mg - TRIATEC 1,25 mg, comprimé.	69744389	1	8
-372	RAMIPRIL 1,25 mg - TRIATEC 1,25 mg, comprimé.	60542920	1	9
-372	RAMIPRIL 1,25 mg - TRIATEC 1,25 mg, comprimé.	64831477	1	10
-372	RAMIPRIL 1,25 mg - TRIATEC 1,25 mg, comprimé.	63852657	1	11
-372	RAMIPRIL 1,25 mg - TRIATEC 1,25 mg, comprimé.	69327214	1	12
-372	RAMIPRIL 1,25 mg - TRIATEC 1,25 mg, comprimé.	60427163	1	13
-372	RAMIPRIL 1,25 mg - TRIATEC 1,25 mg, comprimé.	65727136	1	14
-372	RAMIPRIL 1,25 mg - TRIATEC 1,25 mg, comprimé.	69098705	1	15
-372	RAMIPRIL 1,25 mg - TRIATEC 1,25 mg, comprimé.	66064313	1	16
+372	RAMIPRIL 1,25 mg - TRIATEC 1,25 mg, comprimé.	67705334	1	3
+372	RAMIPRIL 1,25 mg - TRIATEC 1,25 mg, comprimé.	65671495	1	4
+372	RAMIPRIL 1,25 mg - TRIATEC 1,25 mg, comprimé.	67284426	1	5
+372	RAMIPRIL 1,25 mg - TRIATEC 1,25 mg, comprimé.	69744389	1	6
+372	RAMIPRIL 1,25 mg - TRIATEC 1,25 mg, comprimé.	60542920	1	7
+372	RAMIPRIL 1,25 mg - TRIATEC 1,25 mg, comprimé.	64831477	1	8
+372	RAMIPRIL 1,25 mg - TRIATEC 1,25 mg, comprimé.	63852657	1	9
+372	RAMIPRIL 1,25 mg - TRIATEC 1,25 mg, comprimé.	69327214	1	10
+372	RAMIPRIL 1,25 mg - TRIATEC 1,25 mg, comprimé.	60427163	1	11
+372	RAMIPRIL 1,25 mg - TRIATEC 1,25 mg, comprimé.	65727136	1	12
+372	RAMIPRIL 1,25 mg - TRIATEC 1,25 mg, comprimé.	69098705	1	13
 373	RAMIPRIL 2,5 mg - TRIATEC 2,5 mg, comprimé sécable.	69279730	0	1
 373	RAMIPRIL 2,5 mg - TRIATEC 2,5 mg, comprimé sécable.	68604085	1	2
-373	RAMIPRIL 2,5 mg - TRIATEC 2,5 mg, comprimé sécable.	68929602	1	3
-373	RAMIPRIL 2,5 mg - TRIATEC 2,5 mg, comprimé sécable.	67791290	1	4
-373	RAMIPRIL 2,5 mg - TRIATEC 2,5 mg, comprimé sécable.	64227441	1	5
-373	RAMIPRIL 2,5 mg - TRIATEC 2,5 mg, comprimé sécable.	60834757	1	6
-373	RAMIPRIL 2,5 mg - TRIATEC 2,5 mg, comprimé sécable.	66216041	1	7
-373	RAMIPRIL 2,5 mg - TRIATEC 2,5 mg, comprimé sécable.	63386309	1	8
-373	RAMIPRIL 2,5 mg - TRIATEC 2,5 mg, comprimé sécable.	65542746	1	9
-373	RAMIPRIL 2,5 mg - TRIATEC 2,5 mg, comprimé sécable.	64687386	1	10
-373	RAMIPRIL 2,5 mg - TRIATEC 2,5 mg, comprimé sécable.	69048652	1	11
-373	RAMIPRIL 2,5 mg - TRIATEC 2,5 mg, comprimé sécable.	62197615	1	12
-373	RAMIPRIL 2,5 mg - TRIATEC 2,5 mg, comprimé sécable.	63506242	1	13
-373	RAMIPRIL 2,5 mg - TRIATEC 2,5 mg, comprimé sécable.	69868248	1	14
-373	RAMIPRIL 2,5 mg - TRIATEC 2,5 mg, comprimé sécable.	66285105	1	15
-373	RAMIPRIL 2,5 mg - TRIATEC 2,5 mg, comprimé sécable.	62387714	1	16
-373	RAMIPRIL 2,5 mg - TRIATEC 2,5 mg, comprimé sécable.	60489841	1	17
+373	RAMIPRIL 2,5 mg - TRIATEC 2,5 mg, comprimé sécable.	67791290	1	3
+373	RAMIPRIL 2,5 mg - TRIATEC 2,5 mg, comprimé sécable.	64227441	1	4
+373	RAMIPRIL 2,5 mg - TRIATEC 2,5 mg, comprimé sécable.	60834757	1	5
+373	RAMIPRIL 2,5 mg - TRIATEC 2,5 mg, comprimé sécable.	63386309	1	6
+373	RAMIPRIL 2,5 mg - TRIATEC 2,5 mg, comprimé sécable.	65542746	1	7
+373	RAMIPRIL 2,5 mg - TRIATEC 2,5 mg, comprimé sécable.	64687386	1	8
+373	RAMIPRIL 2,5 mg - TRIATEC 2,5 mg, comprimé sécable.	69048652	1	9
+373	RAMIPRIL 2,5 mg - TRIATEC 2,5 mg, comprimé sécable.	62197615	1	10
+373	RAMIPRIL 2,5 mg - TRIATEC 2,5 mg, comprimé sécable.	63506242	1	11
+373	RAMIPRIL 2,5 mg - TRIATEC 2,5 mg, comprimé sécable.	69868248	1	12
+373	RAMIPRIL 2,5 mg - TRIATEC 2,5 mg, comprimé sécable.	66285105	1	13
+373	RAMIPRIL 2,5 mg - TRIATEC 2,5 mg, comprimé sécable.	62387714	1	14
 374	RAMIPRIL 5 mg - TRIATEC 5 mg, comprimé sécable.	63524315	0	1
 374	RAMIPRIL 5 mg - TRIATEC 5 mg, comprimé sécable.	60759607	1	2
 374	RAMIPRIL 5 mg - TRIATEC 5 mg, comprimé sécable.	67023052	1	3
-374	RAMIPRIL 5 mg - TRIATEC 5 mg, comprimé sécable.	66968706	1	4
-374	RAMIPRIL 5 mg - TRIATEC 5 mg, comprimé sécable.	61599041	1	5
-374	RAMIPRIL 5 mg - TRIATEC 5 mg, comprimé sécable.	68953261	1	6
-374	RAMIPRIL 5 mg - TRIATEC 5 mg, comprimé sécable.	66555465	1	7
-374	RAMIPRIL 5 mg - TRIATEC 5 mg, comprimé sécable.	69846102	1	8
-374	RAMIPRIL 5 mg - TRIATEC 5 mg, comprimé sécable.	62403684	1	9
-374	RAMIPRIL 5 mg - TRIATEC 5 mg, comprimé sécable.	69758944	1	10
-374	RAMIPRIL 5 mg - TRIATEC 5 mg, comprimé sécable.	60168465	1	11
-374	RAMIPRIL 5 mg - TRIATEC 5 mg, comprimé sécable.	63946448	1	12
-374	RAMIPRIL 5 mg - TRIATEC 5 mg, comprimé sécable.	63647467	1	13
-374	RAMIPRIL 5 mg - TRIATEC 5 mg, comprimé sécable.	69888044	1	14
-374	RAMIPRIL 5 mg - TRIATEC 5 mg, comprimé sécable.	65583611	1	15
-374	RAMIPRIL 5 mg - TRIATEC 5 mg, comprimé sécable.	63191355	1	16
-374	RAMIPRIL 5 mg - TRIATEC 5 mg, comprimé sécable.	67722892	1	17
+374	RAMIPRIL 5 mg - TRIATEC 5 mg, comprimé sécable.	61599041	1	4
+374	RAMIPRIL 5 mg - TRIATEC 5 mg, comprimé sécable.	68953261	1	5
+374	RAMIPRIL 5 mg - TRIATEC 5 mg, comprimé sécable.	69846102	1	6
+374	RAMIPRIL 5 mg - TRIATEC 5 mg, comprimé sécable.	62403684	1	7
+374	RAMIPRIL 5 mg - TRIATEC 5 mg, comprimé sécable.	69758944	1	8
+374	RAMIPRIL 5 mg - TRIATEC 5 mg, comprimé sécable.	60168465	1	9
+374	RAMIPRIL 5 mg - TRIATEC 5 mg, comprimé sécable.	63946448	1	10
+374	RAMIPRIL 5 mg - TRIATEC 5 mg, comprimé sécable.	63647467	1	11
+374	RAMIPRIL 5 mg - TRIATEC 5 mg, comprimé sécable.	69888044	1	12
+374	RAMIPRIL 5 mg - TRIATEC 5 mg, comprimé sécable.	65583611	1	13
+374	RAMIPRIL 5 mg - TRIATEC 5 mg, comprimé sécable.	63191355	1	14
 375	ALGINATE DE SODIUM 50 mg/ml + BICARBONATE DE SODIUM 26,70 mg/ml - GAVISCON, suspension buvable en flacon.	63636264	0	1
 375	ALGINATE DE SODIUM 50 mg/ml + BICARBONATE DE SODIUM 26,70 mg/ml - GAVISCON, suspension buvable en flacon.	63517694	1	2
 378	OFLOXACINE 200 mg/40 ml - OFLOCET 200 mg/40 ml, solution injectable pour perfusion.	60228656	0	1
@@ -2155,27 +2133,25 @@
 382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	60161143	0	1
 382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	60049895	1	2
 382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	65274629	1	3
-382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	60372197	1	4
-382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	62561175	1	5
-382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	65322636	1	6
-382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	61945753	1	7
-382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	66177542	1	8
-382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	69827059	1	9
-382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	60914477	1	10
-382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	68537633	1	11
-382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	66649103	1	12
-382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	60180720	1	13
-382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	63586270	1	14
-382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	60185201	1	15
-382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	67418398	1	16
-382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	68079036	1	17
-382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	60489617	1	18
+382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	62561175	1	4
+382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	65322636	1	5
+382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	66177542	1	6
+382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	69827059	1	7
+382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	60914477	1	8
+382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	68537633	1	9
+382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	66649103	1	10
+382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	60180720	1	11
+382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	63586270	1	12
+382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	60185201	1	13
+382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	67418398	1	14
+382	RAMIPRIL 10 mg - TRIATEC 10 mg, comprimé sécable.	68079036	1	15
 384	AMOXICILLINE + CLAVULANATE DE POTASSIUM équivalant à AMOXICILLINE  + ACIDE CLAVULANIQUE 2 g + 200 mg ADULTES - LEVMENTIN 2 g/200 mg ADULTES, poudre pour solution pour perfusion	63084015	0	1
 384	AMOXICILLINE + CLAVULANATE DE POTASSIUM équivalant à AMOXICILLINE  + ACIDE CLAVULANIQUE 2 g + 200 mg ADULTES - LEVMENTIN 2 g/200 mg ADULTES, poudre pour solution pour perfusion	69571791	1	2
 384	AMOXICILLINE + CLAVULANATE DE POTASSIUM équivalant à AMOXICILLINE  + ACIDE CLAVULANIQUE 2 g + 200 mg ADULTES - LEVMENTIN 2 g/200 mg ADULTES, poudre pour solution pour perfusion	64473140	1	3
 384	AMOXICILLINE + CLAVULANATE DE POTASSIUM équivalant à AMOXICILLINE  + ACIDE CLAVULANIQUE 2 g + 200 mg ADULTES - LEVMENTIN 2 g/200 mg ADULTES, poudre pour solution pour perfusion	68592117	1	4
 384	AMOXICILLINE + CLAVULANATE DE POTASSIUM équivalant à AMOXICILLINE  + ACIDE CLAVULANIQUE 2 g + 200 mg ADULTES - LEVMENTIN 2 g/200 mg ADULTES, poudre pour solution pour perfusion	63327759	1	5
-384	AMOXICILLINE + CLAVULANATE DE POTASSIUM équivalant à AMOXICILLINE  + ACIDE CLAVULANIQUE 2 g + 200 mg ADULTES - LEVMENTIN 2 g/200 mg ADULTES, poudre pour solution pour perfusion	67744718	1	6
+384	AMOXICILLINE + CLAVULANATE DE POTASSIUM équivalant à AMOXICILLINE  + ACIDE CLAVULANIQUE 2 g + 200 mg ADULTES - LEVMENTIN 2 g/200 mg ADULTES, poudre pour solution pour perfusion	68127043	1	6
+384	AMOXICILLINE + CLAVULANATE DE POTASSIUM équivalant à AMOXICILLINE  + ACIDE CLAVULANIQUE 2 g + 200 mg ADULTES - LEVMENTIN 2 g/200 mg ADULTES, poudre pour solution pour perfusion	67744718	1	7
 385	CARBOPLATINE 10 mg/ml - PARAPLATINE 10 mg/ml, solution injectable pour perfusion.	65660965	0	1
 385	CARBOPLATINE 10 mg/ml - PARAPLATINE 10 mg/ml, solution injectable pour perfusion.	69067841	1	2
 385	CARBOPLATINE 10 mg/ml - PARAPLATINE 10 mg/ml, solution injectable pour perfusion.	65210982	1	3
@@ -2656,10 +2632,9 @@
 464	GESTODENE / ETHINYLESTRADIOL 0,05 mg / 0,03 mg - 0,07 mg / 0,04 mg - 0,1 mg / 0,03 mg - TRI MINULET, comprimé enrobé - PHAEVA, comprimé enrobé.	68291007	0	2
 464	GESTODENE / ETHINYLESTRADIOL 0,05 mg / 0,03 mg - 0,07 mg / 0,04 mg - 0,1 mg / 0,03 mg - TRI MINULET, comprimé enrobé - PHAEVA, comprimé enrobé.	65154252	1	3
 466	FOSINOPRIL 20 mg - FOZITEC 20 mg, comprimé.	68272505	0	1
-466	FOSINOPRIL 20 mg - FOZITEC 20 mg, comprimé.	64292364	1	2
-466	FOSINOPRIL 20 mg - FOZITEC 20 mg, comprimé.	60736761	1	3
-466	FOSINOPRIL 20 mg - FOZITEC 20 mg, comprimé.	61248124	1	4
-466	FOSINOPRIL 20 mg - FOZITEC 20 mg, comprimé.	67836853	1	5
+466	FOSINOPRIL 20 mg - FOZITEC 20 mg, comprimé.	60736761	1	2
+466	FOSINOPRIL 20 mg - FOZITEC 20 mg, comprimé.	61248124	1	3
+466	FOSINOPRIL 20 mg - FOZITEC 20 mg, comprimé.	67836853	1	4
 467	AMLODIPINE (BESILATE D') 10 mg - AMLOR 10 mg, gélule.	61939921	0	1
 467	AMLODIPINE (BESILATE D') 10 mg - AMLOR 10 mg, gélule.	69622809	1	2
 467	AMLODIPINE (BESILATE D') 10 mg - AMLOR 10 mg, gélule.	62514791	1	3
@@ -2673,9 +2648,8 @@
 467	AMLODIPINE (BESILATE D') 10 mg - AMLOR 10 mg, gélule.	68096904	1	11
 467	AMLODIPINE (BESILATE D') 10 mg - AMLOR 10 mg, gélule.	69066650	1	12
 467	AMLODIPINE (BESILATE D') 10 mg - AMLOR 10 mg, gélule.	63657486	1	13
-467	AMLODIPINE (BESILATE D') 10 mg - AMLOR 10 mg, gélule.	63436445	1	14
-467	AMLODIPINE (BESILATE D') 10 mg - AMLOR 10 mg, gélule.	62920265	1	15
-467	AMLODIPINE (BESILATE D') 10 mg - AMLOR 10 mg, gélule.	68500357	1	16
+467	AMLODIPINE (BESILATE D') 10 mg - AMLOR 10 mg, gélule.	62920265	1	14
+467	AMLODIPINE (BESILATE D') 10 mg - AMLOR 10 mg, gélule.	68500357	1	15
 468	AMLODIPINE (BESILATE D') 5 mg - AMLOR 5 mg, gélule.	63458349	0	1
 468	AMLODIPINE (BESILATE D') 5 mg - AMLOR 5 mg, gélule.	62042102	1	2
 468	AMLODIPINE (BESILATE D') 5 mg - AMLOR 5 mg, gélule.	66340498	1	3
@@ -2689,9 +2663,8 @@
 468	AMLODIPINE (BESILATE D') 5 mg - AMLOR 5 mg, gélule.	65681660	1	11
 468	AMLODIPINE (BESILATE D') 5 mg - AMLOR 5 mg, gélule.	68653367	1	12
 468	AMLODIPINE (BESILATE D') 5 mg - AMLOR 5 mg, gélule.	65254879	1	13
-468	AMLODIPINE (BESILATE D') 5 mg - AMLOR 5 mg, gélule.	62204255	1	14
-468	AMLODIPINE (BESILATE D') 5 mg - AMLOR 5 mg, gélule.	69586423	1	15
-468	AMLODIPINE (BESILATE D') 5 mg - AMLOR 5 mg, gélule.	63566442	1	16
+468	AMLODIPINE (BESILATE D') 5 mg - AMLOR 5 mg, gélule.	69586423	1	14
+468	AMLODIPINE (BESILATE D') 5 mg - AMLOR 5 mg, gélule.	63566442	1	15
 470	ACECLOFENAC 100 mg - CARTREX 100 mg, comprimé pelliculé.	66300735	0	1
 470	ACECLOFENAC 100 mg - CARTREX 100 mg, comprimé pelliculé.	64130871	1	2
 470	ACECLOFENAC 100 mg - CARTREX 100 mg, comprimé pelliculé.	64937530	1	3
@@ -2740,7 +2713,6 @@
 482	FOSINOPRIL 10 mg - FOZITEC 10 mg, comprimé sécable.	68924434	0	1
 482	FOSINOPRIL 10 mg - FOZITEC 10 mg, comprimé sécable.	61520873	1	2
 482	FOSINOPRIL 10 mg - FOZITEC 10 mg, comprimé sécable.	62518708	1	3
-482	FOSINOPRIL 10 mg - FOZITEC 10 mg, comprimé sécable.	60095526	1	4
 483	CROMOGLICATE DE SODIUM 2 g/100 ml - OPTICRON 2 POUR CENT, collyre.	60019101	0	1
 483	CROMOGLICATE DE SODIUM 2 g/100 ml - OPTICRON 2 POUR CENT, collyre.	68737032	1	2
 483	CROMOGLICATE DE SODIUM 2 g/100 ml - OPTICRON 2 POUR CENT, collyre.	63603741	1	3
@@ -3077,16 +3049,15 @@
 561	LOSARTAN POTASSIUM 50 mg - COZAAR 50 mg, comprimé pelliculé	62371553	1	6
 561	LOSARTAN POTASSIUM 50 mg - COZAAR 50 mg, comprimé pelliculé	68656210	1	7
 561	LOSARTAN POTASSIUM 50 mg - COZAAR 50 mg, comprimé pelliculé	67771569	1	8
-561	LOSARTAN POTASSIUM 50 mg - COZAAR 50 mg, comprimé pelliculé	67675179	1	9
-561	LOSARTAN POTASSIUM 50 mg - COZAAR 50 mg, comprimé pelliculé	62270675	1	10
-561	LOSARTAN POTASSIUM 50 mg - COZAAR 50 mg, comprimé pelliculé	68896312	1	11
-561	LOSARTAN POTASSIUM 50 mg - COZAAR 50 mg, comprimé pelliculé	69492739	2	12
-561	LOSARTAN POTASSIUM 50 mg - COZAAR 50 mg, comprimé pelliculé	68927786	1	13
-561	LOSARTAN POTASSIUM 50 mg - COZAAR 50 mg, comprimé pelliculé	63732483	1	14
-561	LOSARTAN POTASSIUM 50 mg - COZAAR 50 mg, comprimé pelliculé	65657232	1	15
-561	LOSARTAN POTASSIUM 50 mg - COZAAR 50 mg, comprimé pelliculé	60130906	1	16
-561	LOSARTAN POTASSIUM 50 mg - COZAAR 50 mg, comprimé pelliculé	62744785	1	17
-561	LOSARTAN POTASSIUM 50 mg - COZAAR 50 mg, comprimé pelliculé	60443477	1	18
+561	LOSARTAN POTASSIUM 50 mg - COZAAR 50 mg, comprimé pelliculé	62270675	1	9
+561	LOSARTAN POTASSIUM 50 mg - COZAAR 50 mg, comprimé pelliculé	68896312	1	10
+561	LOSARTAN POTASSIUM 50 mg - COZAAR 50 mg, comprimé pelliculé	69492739	2	11
+561	LOSARTAN POTASSIUM 50 mg - COZAAR 50 mg, comprimé pelliculé	68927786	1	12
+561	LOSARTAN POTASSIUM 50 mg - COZAAR 50 mg, comprimé pelliculé	63732483	1	13
+561	LOSARTAN POTASSIUM 50 mg - COZAAR 50 mg, comprimé pelliculé	65657232	1	14
+561	LOSARTAN POTASSIUM 50 mg - COZAAR 50 mg, comprimé pelliculé	60130906	1	15
+561	LOSARTAN POTASSIUM 50 mg - COZAAR 50 mg, comprimé pelliculé	62744785	1	16
+561	LOSARTAN POTASSIUM 50 mg - COZAAR 50 mg, comprimé pelliculé	60443477	1	17
 562	LOSARTAN POTASSIUM 100 mg - COZAAR 100 mg, comprimé pelliculé.	66928996	0	1
 562	LOSARTAN POTASSIUM 100 mg - COZAAR 100 mg, comprimé pelliculé.	64201553	1	2
 562	LOSARTAN POTASSIUM 100 mg - COZAAR 100 mg, comprimé pelliculé.	61133378	1	3
@@ -3095,15 +3066,14 @@
 562	LOSARTAN POTASSIUM 100 mg - COZAAR 100 mg, comprimé pelliculé.	62786236	1	6
 562	LOSARTAN POTASSIUM 100 mg - COZAAR 100 mg, comprimé pelliculé.	65029882	1	7
 562	LOSARTAN POTASSIUM 100 mg - COZAAR 100 mg, comprimé pelliculé.	61641768	1	8
-562	LOSARTAN POTASSIUM 100 mg - COZAAR 100 mg, comprimé pelliculé.	66042644	1	9
-562	LOSARTAN POTASSIUM 100 mg - COZAAR 100 mg, comprimé pelliculé.	69337265	1	10
-562	LOSARTAN POTASSIUM 100 mg - COZAAR 100 mg, comprimé pelliculé.	65136489	1	11
-562	LOSARTAN POTASSIUM 100 mg - COZAAR 100 mg, comprimé pelliculé.	67881866	1	12
-562	LOSARTAN POTASSIUM 100 mg - COZAAR 100 mg, comprimé pelliculé.	65638748	1	13
-562	LOSARTAN POTASSIUM 100 mg - COZAAR 100 mg, comprimé pelliculé.	67953657	1	14
-562	LOSARTAN POTASSIUM 100 mg - COZAAR 100 mg, comprimé pelliculé.	69560065	1	15
-562	LOSARTAN POTASSIUM 100 mg - COZAAR 100 mg, comprimé pelliculé.	64892601	1	16
-562	LOSARTAN POTASSIUM 100 mg - COZAAR 100 mg, comprimé pelliculé.	64448518	1	17
+562	LOSARTAN POTASSIUM 100 mg - COZAAR 100 mg, comprimé pelliculé.	69337265	1	9
+562	LOSARTAN POTASSIUM 100 mg - COZAAR 100 mg, comprimé pelliculé.	65136489	1	10
+562	LOSARTAN POTASSIUM 100 mg - COZAAR 100 mg, comprimé pelliculé.	67881866	1	11
+562	LOSARTAN POTASSIUM 100 mg - COZAAR 100 mg, comprimé pelliculé.	65638748	1	12
+562	LOSARTAN POTASSIUM 100 mg - COZAAR 100 mg, comprimé pelliculé.	67953657	1	13
+562	LOSARTAN POTASSIUM 100 mg - COZAAR 100 mg, comprimé pelliculé.	69560065	1	14
+562	LOSARTAN POTASSIUM 100 mg - COZAAR 100 mg, comprimé pelliculé.	64892601	1	15
+562	LOSARTAN POTASSIUM 100 mg - COZAAR 100 mg, comprimé pelliculé.	64448518	1	16
 563	OCTREOTIDE (ACETATE D') équivalant à OCTREOTIDE 50 µg/1 ml - SANDOSTATINE 50 microgrammes/1 ml, solution injectable/pour perfusion.	68949551	0	1
 563	OCTREOTIDE (ACETATE D') équivalant à OCTREOTIDE 50 µg/1 ml - SANDOSTATINE 50 microgrammes/1 ml, solution injectable/pour perfusion.	65742661	1	2
 563	OCTREOTIDE (ACETATE D') équivalant à OCTREOTIDE 50 µg/1 ml - SANDOSTATINE 50 microgrammes/1 ml, solution injectable/pour perfusion.	62287824	1	3
@@ -3154,10 +3124,8 @@
 581	ALPRAZOLAM 1 mg - XANAX 1 mg, comprimé sécable.	63984801	1	2
 581	ALPRAZOLAM 1 mg - XANAX 1 mg, comprimé sécable.	60377803	1	3
 582	FOSINOPRIL SODIQUE 20 mg + HYDROCHLOROTHIAZIDE 12,5 mg - FOZIRETIC 20 mg/12,5 mg, comprimé sécable.	64076562	0	1
-582	FOSINOPRIL SODIQUE 20 mg + HYDROCHLOROTHIAZIDE 12,5 mg - FOZIRETIC 20 mg/12,5 mg, comprimé sécable.	67017829	1	2
-582	FOSINOPRIL SODIQUE 20 mg + HYDROCHLOROTHIAZIDE 12,5 mg - FOZIRETIC 20 mg/12,5 mg, comprimé sécable.	63383793	1	3
-582	FOSINOPRIL SODIQUE 20 mg + HYDROCHLOROTHIAZIDE 12,5 mg - FOZIRETIC 20 mg/12,5 mg, comprimé sécable.	64061553	1	4
-582	FOSINOPRIL SODIQUE 20 mg + HYDROCHLOROTHIAZIDE 12,5 mg - FOZIRETIC 20 mg/12,5 mg, comprimé sécable.	64622680	1	5
+582	FOSINOPRIL SODIQUE 20 mg + HYDROCHLOROTHIAZIDE 12,5 mg - FOZIRETIC 20 mg/12,5 mg, comprimé sécable.	63383793	1	2
+582	FOSINOPRIL SODIQUE 20 mg + HYDROCHLOROTHIAZIDE 12,5 mg - FOZIRETIC 20 mg/12,5 mg, comprimé sécable.	64622680	1	3
 584	GRANISETRON (CHLORHYDRATE DE) équivalant à GRANISETRON 3 mg/3 ml - KYTRIL 3 mg/3 ml, solution injectable.	69000764	0	1
 587	CEFIXIME TRIHYDRATE équivalant à CEFIXIME 200 mg - OROKEN 200 mg, comprimé pelliculé.	67393849	0	1
 587	CEFIXIME TRIHYDRATE équivalant à CEFIXIME 200 mg - OROKEN 200 mg, comprimé pelliculé.	64821860	1	2
@@ -3405,14 +3373,13 @@
 623	LOSARTAN POTASSIUM 100 mg + HYDROCHLOROTHIAZIDE 25 mg - HYZAAR 100 mg/25 mg, comprimé pelliculé - FORTZAAR 100 mg/25 mg, comprimé pelliculé	64648458	1	7
 623	LOSARTAN POTASSIUM 100 mg + HYDROCHLOROTHIAZIDE 25 mg - HYZAAR 100 mg/25 mg, comprimé pelliculé - FORTZAAR 100 mg/25 mg, comprimé pelliculé	65085169	1	8
 623	LOSARTAN POTASSIUM 100 mg + HYDROCHLOROTHIAZIDE 25 mg - HYZAAR 100 mg/25 mg, comprimé pelliculé - FORTZAAR 100 mg/25 mg, comprimé pelliculé	64823498	1	9
-623	LOSARTAN POTASSIUM 100 mg + HYDROCHLOROTHIAZIDE 25 mg - HYZAAR 100 mg/25 mg, comprimé pelliculé - FORTZAAR 100 mg/25 mg, comprimé pelliculé	66564254	1	10
-623	LOSARTAN POTASSIUM 100 mg + HYDROCHLOROTHIAZIDE 25 mg - HYZAAR 100 mg/25 mg, comprimé pelliculé - FORTZAAR 100 mg/25 mg, comprimé pelliculé	69725606	1	11
-623	LOSARTAN POTASSIUM 100 mg + HYDROCHLOROTHIAZIDE 25 mg - HYZAAR 100 mg/25 mg, comprimé pelliculé - FORTZAAR 100 mg/25 mg, comprimé pelliculé	60922709	1	12
-623	LOSARTAN POTASSIUM 100 mg + HYDROCHLOROTHIAZIDE 25 mg - HYZAAR 100 mg/25 mg, comprimé pelliculé - FORTZAAR 100 mg/25 mg, comprimé pelliculé	66162063	1	13
-623	LOSARTAN POTASSIUM 100 mg + HYDROCHLOROTHIAZIDE 25 mg - HYZAAR 100 mg/25 mg, comprimé pelliculé - FORTZAAR 100 mg/25 mg, comprimé pelliculé	66578478	1	14
-623	LOSARTAN POTASSIUM 100 mg + HYDROCHLOROTHIAZIDE 25 mg - HYZAAR 100 mg/25 mg, comprimé pelliculé - FORTZAAR 100 mg/25 mg, comprimé pelliculé	65627869	1	15
-623	LOSARTAN POTASSIUM 100 mg + HYDROCHLOROTHIAZIDE 25 mg - HYZAAR 100 mg/25 mg, comprimé pelliculé - FORTZAAR 100 mg/25 mg, comprimé pelliculé	63729811	1	16
-623	LOSARTAN POTASSIUM 100 mg + HYDROCHLOROTHIAZIDE 25 mg - HYZAAR 100 mg/25 mg, comprimé pelliculé - FORTZAAR 100 mg/25 mg, comprimé pelliculé	61516533	1	17
+623	LOSARTAN POTASSIUM 100 mg + HYDROCHLOROTHIAZIDE 25 mg - HYZAAR 100 mg/25 mg, comprimé pelliculé - FORTZAAR 100 mg/25 mg, comprimé pelliculé	69725606	1	10
+623	LOSARTAN POTASSIUM 100 mg + HYDROCHLOROTHIAZIDE 25 mg - HYZAAR 100 mg/25 mg, comprimé pelliculé - FORTZAAR 100 mg/25 mg, comprimé pelliculé	60922709	1	11
+623	LOSARTAN POTASSIUM 100 mg + HYDROCHLOROTHIAZIDE 25 mg - HYZAAR 100 mg/25 mg, comprimé pelliculé - FORTZAAR 100 mg/25 mg, comprimé pelliculé	66162063	1	12
+623	LOSARTAN POTASSIUM 100 mg + HYDROCHLOROTHIAZIDE 25 mg - HYZAAR 100 mg/25 mg, comprimé pelliculé - FORTZAAR 100 mg/25 mg, comprimé pelliculé	66578478	1	13
+623	LOSARTAN POTASSIUM 100 mg + HYDROCHLOROTHIAZIDE 25 mg - HYZAAR 100 mg/25 mg, comprimé pelliculé - FORTZAAR 100 mg/25 mg, comprimé pelliculé	65627869	1	14
+623	LOSARTAN POTASSIUM 100 mg + HYDROCHLOROTHIAZIDE 25 mg - HYZAAR 100 mg/25 mg, comprimé pelliculé - FORTZAAR 100 mg/25 mg, comprimé pelliculé	63729811	1	15
+623	LOSARTAN POTASSIUM 100 mg + HYDROCHLOROTHIAZIDE 25 mg - HYZAAR 100 mg/25 mg, comprimé pelliculé - FORTZAAR 100 mg/25 mg, comprimé pelliculé	61516533	1	16
 624	BUPIVACAÏNE (CHLORHYDRATE DE) 50 mg/20 ml - MARCAINE 0,25 POUR CENT (50 mg/20 ml), solution injectable (FLACON de 20 ml).	62266207	0	1
 624	BUPIVACAÏNE (CHLORHYDRATE DE) 50 mg/20 ml - MARCAINE 0,25 POUR CENT (50 mg/20 ml), solution injectable (FLACON de 20 ml).	63699439	1	2
 624	BUPIVACAÏNE (CHLORHYDRATE DE) 50 mg/20 ml - MARCAINE 0,25 POUR CENT (50 mg/20 ml), solution injectable (FLACON de 20 ml).	66563273	1	3
@@ -3702,7 +3669,6 @@
 691	INDAPAMIDE 1,5 mg - FLUDEX 1,5 mg, comprimé pelliculé à libération prolongée.	63274491	1	9
 691	INDAPAMIDE 1,5 mg - FLUDEX 1,5 mg, comprimé pelliculé à libération prolongée.	69477687	1	10
 691	INDAPAMIDE 1,5 mg - FLUDEX 1,5 mg, comprimé pelliculé à libération prolongée.	69733040	1	11
-691	INDAPAMIDE 1,5 mg - FLUDEX 1,5 mg, comprimé pelliculé à libération prolongée.	68989108	1	12
 694	NARATRIPTAN (CHLORHYDRATE DE) équivalant à NARATRIPTAN 2,5 mg - NARAMIG 2,5 mg, comprimé pelliculé.	67586588	0	1
 694	NARATRIPTAN (CHLORHYDRATE DE) équivalant à NARATRIPTAN 2,5 mg - NARAMIG 2,5 mg, comprimé pelliculé.	69871575	1	2
 694	NARATRIPTAN (CHLORHYDRATE DE) équivalant à NARATRIPTAN 2,5 mg - NARAMIG 2,5 mg, comprimé pelliculé.	66793438	1	3
@@ -4040,12 +4006,11 @@
 743	BETAÏNE (CITRATE DE) ANHYDRE 2 g - CITRATE DE BETAINE CITRON UPSA 2 g SANS SUCRE, comprimé effervescent édulcoré à la saccharine sodique.	66391546	1	2
 743	BETAÏNE (CITRATE DE) ANHYDRE 2 g - CITRATE DE BETAINE CITRON UPSA 2 g SANS SUCRE, comprimé effervescent édulcoré à la saccharine sodique.	67955409	1	3
 746	CEFEPIME (DICHLORHYDRATE DE) MONOHYDRATE équivalant à CEFEPIME 2 g - AXEPIM 2 g, poudre pour solution injectable	67288175	0	1
-746	CEFEPIME (DICHLORHYDRATE DE) MONOHYDRATE équivalant à CEFEPIME 2 g - AXEPIM 2 g, poudre pour solution injectable	69343268	1	2
-746	CEFEPIME (DICHLORHYDRATE DE) MONOHYDRATE équivalant à CEFEPIME 2 g - AXEPIM 2 g, poudre pour solution injectable	64348044	1	3
-746	CEFEPIME (DICHLORHYDRATE DE) MONOHYDRATE équivalant à CEFEPIME 2 g - AXEPIM 2 g, poudre pour solution injectable	69701039	1	4
-746	CEFEPIME (DICHLORHYDRATE DE) MONOHYDRATE équivalant à CEFEPIME 2 g - AXEPIM 2 g, poudre pour solution injectable	68016662	1	5
-746	CEFEPIME (DICHLORHYDRATE DE) MONOHYDRATE équivalant à CEFEPIME 2 g - AXEPIM 2 g, poudre pour solution injectable	61110397	1	6
-746	CEFEPIME (DICHLORHYDRATE DE) MONOHYDRATE équivalant à CEFEPIME 2 g - AXEPIM 2 g, poudre pour solution injectable	68804495	1	7
+746	CEFEPIME (DICHLORHYDRATE DE) MONOHYDRATE équivalant à CEFEPIME 2 g - AXEPIM 2 g, poudre pour solution injectable	64348044	1	2
+746	CEFEPIME (DICHLORHYDRATE DE) MONOHYDRATE équivalant à CEFEPIME 2 g - AXEPIM 2 g, poudre pour solution injectable	69701039	1	3
+746	CEFEPIME (DICHLORHYDRATE DE) MONOHYDRATE équivalant à CEFEPIME 2 g - AXEPIM 2 g, poudre pour solution injectable	68016662	1	4
+746	CEFEPIME (DICHLORHYDRATE DE) MONOHYDRATE équivalant à CEFEPIME 2 g - AXEPIM 2 g, poudre pour solution injectable	61110397	1	5
+746	CEFEPIME (DICHLORHYDRATE DE) MONOHYDRATE équivalant à CEFEPIME 2 g - AXEPIM 2 g, poudre pour solution injectable	68804495	1	6
 747	GESTODENE  0,06 mg +  ETHINYLESTRADIOL 0,015 mg - MELODIA 60 microgrammes/15 microgrammes, comprimé pelliculé - MINESSE 60 microgrammes/15 microgrammes, comprimé pelliculé	67136370	0	1
 747	GESTODENE  0,06 mg +  ETHINYLESTRADIOL 0,015 mg - MELODIA 60 microgrammes/15 microgrammes, comprimé pelliculé - MINESSE 60 microgrammes/15 microgrammes, comprimé pelliculé	63615576	0	2
 747	GESTODENE  0,06 mg +  ETHINYLESTRADIOL 0,015 mg - MELODIA 60 microgrammes/15 microgrammes, comprimé pelliculé - MINESSE 60 microgrammes/15 microgrammes, comprimé pelliculé	62043026	1	3
@@ -4054,12 +4019,11 @@
 747	GESTODENE  0,06 mg +  ETHINYLESTRADIOL 0,015 mg - MELODIA 60 microgrammes/15 microgrammes, comprimé pelliculé - MINESSE 60 microgrammes/15 microgrammes, comprimé pelliculé	66565790	1	6
 747	GESTODENE  0,06 mg +  ETHINYLESTRADIOL 0,015 mg - MELODIA 60 microgrammes/15 microgrammes, comprimé pelliculé - MINESSE 60 microgrammes/15 microgrammes, comprimé pelliculé	60719986	1	7
 748	CEFEPIME (DICHLORHYDRATE DE) MONOHYDRATE équivalant à CEFEPIME 1 g - AXEPIM 1 g, poudre pour usage parentéral.	60804995	0	1
-748	CEFEPIME (DICHLORHYDRATE DE) MONOHYDRATE équivalant à CEFEPIME 1 g - AXEPIM 1 g, poudre pour usage parentéral.	64339173	1	2
-748	CEFEPIME (DICHLORHYDRATE DE) MONOHYDRATE équivalant à CEFEPIME 1 g - AXEPIM 1 g, poudre pour usage parentéral.	65372571	1	3
-748	CEFEPIME (DICHLORHYDRATE DE) MONOHYDRATE équivalant à CEFEPIME 1 g - AXEPIM 1 g, poudre pour usage parentéral.	61957549	1	4
-748	CEFEPIME (DICHLORHYDRATE DE) MONOHYDRATE équivalant à CEFEPIME 1 g - AXEPIM 1 g, poudre pour usage parentéral.	62202966	1	5
-748	CEFEPIME (DICHLORHYDRATE DE) MONOHYDRATE équivalant à CEFEPIME 1 g - AXEPIM 1 g, poudre pour usage parentéral.	69013007	1	6
-748	CEFEPIME (DICHLORHYDRATE DE) MONOHYDRATE équivalant à CEFEPIME 1 g - AXEPIM 1 g, poudre pour usage parentéral.	65002725	1	7
+748	CEFEPIME (DICHLORHYDRATE DE) MONOHYDRATE équivalant à CEFEPIME 1 g - AXEPIM 1 g, poudre pour usage parentéral.	65372571	1	2
+748	CEFEPIME (DICHLORHYDRATE DE) MONOHYDRATE équivalant à CEFEPIME 1 g - AXEPIM 1 g, poudre pour usage parentéral.	61957549	1	3
+748	CEFEPIME (DICHLORHYDRATE DE) MONOHYDRATE équivalant à CEFEPIME 1 g - AXEPIM 1 g, poudre pour usage parentéral.	62202966	1	4
+748	CEFEPIME (DICHLORHYDRATE DE) MONOHYDRATE équivalant à CEFEPIME 1 g - AXEPIM 1 g, poudre pour usage parentéral.	69013007	1	5
+748	CEFEPIME (DICHLORHYDRATE DE) MONOHYDRATE équivalant à CEFEPIME 1 g - AXEPIM 1 g, poudre pour usage parentéral.	65002725	1	6
 749	CEFEPIME (DICHLORHYDRATE DE) MONOHYDRATE équivalant à CEFEPIME 0,5 g - AXEPIM 0,5 g, poudre pour solution injectable	67461944	0	1
 749	CEFEPIME (DICHLORHYDRATE DE) MONOHYDRATE équivalant à CEFEPIME 0,5 g - AXEPIM 0,5 g, poudre pour solution injectable	64381603	1	2
 750	DORZOLAMIDE (CHLORHYDRATE DE) équivalant à DORZOLAMIDE 20 mg/ml - TRUSOPT 20 mg/ml, collyre en solution.	69918085	0	1
@@ -4422,18 +4386,16 @@
 818	RILUZOLE 50 mg - RILUTEK 50 mg, comprimé pelliculé	64189866	1	7
 819	IRBESARTAN 300 mg - APROVEL 300 mg, comprimé pelliculé	64522751	0	1
 819	IRBESARTAN 300 mg - APROVEL 300 mg, comprimé pelliculé	60582498	1	2
-819	IRBESARTAN 300 mg - APROVEL 300 mg, comprimé pelliculé	66799793	1	3
-819	IRBESARTAN 300 mg - APROVEL 300 mg, comprimé pelliculé	66849787	1	4
-819	IRBESARTAN 300 mg - APROVEL 300 mg, comprimé pelliculé	60691750	1	5
-819	IRBESARTAN 300 mg - APROVEL 300 mg, comprimé pelliculé	66802809	1	6
-819	IRBESARTAN 300 mg - APROVEL 300 mg, comprimé pelliculé	60938446	1	7
-819	IRBESARTAN 300 mg - APROVEL 300 mg, comprimé pelliculé	68121332	1	8
-819	IRBESARTAN 300 mg - APROVEL 300 mg, comprimé pelliculé	68699820	1	9
-819	IRBESARTAN 300 mg - APROVEL 300 mg, comprimé pelliculé	68370547	1	10
-819	IRBESARTAN 300 mg - APROVEL 300 mg, comprimé pelliculé	64860048	1	11
-819	IRBESARTAN 300 mg - APROVEL 300 mg, comprimé pelliculé	68789755	1	12
-819	IRBESARTAN 300 mg - APROVEL 300 mg, comprimé pelliculé	61259277	1	13
-819	IRBESARTAN 300 mg - APROVEL 300 mg, comprimé pelliculé	62621779	1	14
+819	IRBESARTAN 300 mg - APROVEL 300 mg, comprimé pelliculé	66849787	1	3
+819	IRBESARTAN 300 mg - APROVEL 300 mg, comprimé pelliculé	60691750	1	4
+819	IRBESARTAN 300 mg - APROVEL 300 mg, comprimé pelliculé	60938446	1	5
+819	IRBESARTAN 300 mg - APROVEL 300 mg, comprimé pelliculé	68121332	1	6
+819	IRBESARTAN 300 mg - APROVEL 300 mg, comprimé pelliculé	68699820	1	7
+819	IRBESARTAN 300 mg - APROVEL 300 mg, comprimé pelliculé	68370547	1	8
+819	IRBESARTAN 300 mg - APROVEL 300 mg, comprimé pelliculé	64860048	1	9
+819	IRBESARTAN 300 mg - APROVEL 300 mg, comprimé pelliculé	68789755	1	10
+819	IRBESARTAN 300 mg - APROVEL 300 mg, comprimé pelliculé	61259277	1	11
+819	IRBESARTAN 300 mg - APROVEL 300 mg, comprimé pelliculé	62621779	1	12
 820	MYCOPHENOLATE MOFETIL 500 mg - CELLCEPT 500 mg, comprimé pelliculé	62173094	0	1
 820	MYCOPHENOLATE MOFETIL 500 mg - CELLCEPT 500 mg, comprimé pelliculé	64980414	1	2
 820	MYCOPHENOLATE MOFETIL 500 mg - CELLCEPT 500 mg, comprimé pelliculé	63101055	1	3
@@ -4473,17 +4435,15 @@
 824	RIVASTIGMINE (HYDROGENOTARTRATE DE) équivalant à RIVASTIGMINE  4,5 mg - EXELON 4,5 mg, gélule	67468515	1	8
 825	IRBESARTAN 150 mg - APROVEL 150 mg, comprimé pelliculé	67481345	0	1
 825	IRBESARTAN 150 mg - APROVEL 150 mg, comprimé pelliculé	60488216	1	2
-825	IRBESARTAN 150 mg - APROVEL 150 mg, comprimé pelliculé	61605035	1	3
-825	IRBESARTAN 150 mg - APROVEL 150 mg, comprimé pelliculé	68251475	1	4
-825	IRBESARTAN 150 mg - APROVEL 150 mg, comprimé pelliculé	60519505	1	5
-825	IRBESARTAN 150 mg - APROVEL 150 mg, comprimé pelliculé	62860284	1	6
-825	IRBESARTAN 150 mg - APROVEL 150 mg, comprimé pelliculé	63462842	1	7
-825	IRBESARTAN 150 mg - APROVEL 150 mg, comprimé pelliculé	67229700	1	8
-825	IRBESARTAN 150 mg - APROVEL 150 mg, comprimé pelliculé	66842294	1	9
-825	IRBESARTAN 150 mg - APROVEL 150 mg, comprimé pelliculé	61496529	1	10
-825	IRBESARTAN 150 mg - APROVEL 150 mg, comprimé pelliculé	61606055	1	11
-825	IRBESARTAN 150 mg - APROVEL 150 mg, comprimé pelliculé	66173953	1	12
-825	IRBESARTAN 150 mg - APROVEL 150 mg, comprimé pelliculé	60595232	1	13
+825	IRBESARTAN 150 mg - APROVEL 150 mg, comprimé pelliculé	68251475	1	3
+825	IRBESARTAN 150 mg - APROVEL 150 mg, comprimé pelliculé	62860284	1	4
+825	IRBESARTAN 150 mg - APROVEL 150 mg, comprimé pelliculé	63462842	1	5
+825	IRBESARTAN 150 mg - APROVEL 150 mg, comprimé pelliculé	67229700	1	6
+825	IRBESARTAN 150 mg - APROVEL 150 mg, comprimé pelliculé	66842294	1	7
+825	IRBESARTAN 150 mg - APROVEL 150 mg, comprimé pelliculé	61496529	1	8
+825	IRBESARTAN 150 mg - APROVEL 150 mg, comprimé pelliculé	61606055	1	9
+825	IRBESARTAN 150 mg - APROVEL 150 mg, comprimé pelliculé	66173953	1	10
+825	IRBESARTAN 150 mg - APROVEL 150 mg, comprimé pelliculé	60595232	1	11
 826	RIVASTIGMINE (HYDROGENOTARTRATE DE ) équivalant à RIVASTIGMINE 6 mg - EXELON 6 mg, gélule	67402045	0	1
 826	RIVASTIGMINE (HYDROGENOTARTRATE DE ) équivalant à RIVASTIGMINE 6 mg - EXELON 6 mg, gélule	67093855	1	2
 826	RIVASTIGMINE (HYDROGENOTARTRATE DE ) équivalant à RIVASTIGMINE 6 mg - EXELON 6 mg, gélule	68200527	1	3
@@ -4494,17 +4454,15 @@
 826	RIVASTIGMINE (HYDROGENOTARTRATE DE ) équivalant à RIVASTIGMINE 6 mg - EXELON 6 mg, gélule	67853728	1	8
 827	IRBESARTAN 75 mg - APROVEL 75 mg, comprimé pelliculé	64933635	0	1
 827	IRBESARTAN 75 mg - APROVEL 75 mg, comprimé pelliculé	66542998	1	2
-827	IRBESARTAN 75 mg - APROVEL 75 mg, comprimé pelliculé	61904639	1	3
-827	IRBESARTAN 75 mg - APROVEL 75 mg, comprimé pelliculé	64593129	1	4
-827	IRBESARTAN 75 mg - APROVEL 75 mg, comprimé pelliculé	69985835	1	5
-827	IRBESARTAN 75 mg - APROVEL 75 mg, comprimé pelliculé	62603012	1	6
-827	IRBESARTAN 75 mg - APROVEL 75 mg, comprimé pelliculé	68352481	1	7
-827	IRBESARTAN 75 mg - APROVEL 75 mg, comprimé pelliculé	65513666	1	8
-827	IRBESARTAN 75 mg - APROVEL 75 mg, comprimé pelliculé	62872607	1	9
-827	IRBESARTAN 75 mg - APROVEL 75 mg, comprimé pelliculé	68596553	1	10
-827	IRBESARTAN 75 mg - APROVEL 75 mg, comprimé pelliculé	68420651	1	11
-827	IRBESARTAN 75 mg - APROVEL 75 mg, comprimé pelliculé	64439316	1	12
-827	IRBESARTAN 75 mg - APROVEL 75 mg, comprimé pelliculé	66411408	1	13
+827	IRBESARTAN 75 mg - APROVEL 75 mg, comprimé pelliculé	64593129	1	3
+827	IRBESARTAN 75 mg - APROVEL 75 mg, comprimé pelliculé	62603012	1	4
+827	IRBESARTAN 75 mg - APROVEL 75 mg, comprimé pelliculé	68352481	1	5
+827	IRBESARTAN 75 mg - APROVEL 75 mg, comprimé pelliculé	65513666	1	6
+827	IRBESARTAN 75 mg - APROVEL 75 mg, comprimé pelliculé	62872607	1	7
+827	IRBESARTAN 75 mg - APROVEL 75 mg, comprimé pelliculé	68596553	1	8
+827	IRBESARTAN 75 mg - APROVEL 75 mg, comprimé pelliculé	68420651	1	9
+827	IRBESARTAN 75 mg - APROVEL 75 mg, comprimé pelliculé	64439316	1	10
+827	IRBESARTAN 75 mg - APROVEL 75 mg, comprimé pelliculé	66411408	1	11
 829	FLUOROURACILE 50 mg/ml  - FLUOROURACILE MEDA PHARMA 500 mg/10 ml,  solution pour perfusion (FLACON de 10 ml)	61037038	0	1
 829	FLUOROURACILE 50 mg/ml  - FLUOROURACILE MEDA PHARMA 500 mg/10 ml,  solution pour perfusion (FLACON de 10 ml)	65502207	1	2
 830	FLUOROURACILE 50 mg/ml - FLUOROURACILE MEDA PHARMA 50 mg/ml, solution injectable en flacon	69040449	0	1
@@ -4716,39 +4674,38 @@
 862	ACARBOSE 50 mg - GLUCOR 50 mg, comprimé.	64493666	1	7
 863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	65969730	0	1
 863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	60323969	0	2
-863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	65776902	1	3
-863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	68642132	1	4
-863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	62044434	1	5
-863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	67684210	1	6
-863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	66667884	1	7
-863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	66298152	1	8
-863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	62186857	1	9
-863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	62929435	1	10
-863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	60927706	1	11
-863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	69200601	1	12
-863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	64941386	1	13
-863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	67467872	1	14
-863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	69509672	1	15
-863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	66269186	1	16
-863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	66740581	1	17
+863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	68642132	1	3
+863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	62044434	1	4
+863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	67684210	1	5
+863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	66667884	1	6
+863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	66298152	1	7
+863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	62186857	1	8
+863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	62929435	1	9
+863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	60927706	1	10
+863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	69200601	1	11
+863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	64941386	1	12
+863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	67467872	1	13
+863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	69509672	1	14
+863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	66269186	1	15
+863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	66740581	1	16
+863	CANDESARTAN CILEXETIL 4 mg - ATACAND 4 mg, comprimé sécable - KENZEN 4 mg, comprimé sécable.	61659524	1	17
 864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	69015780	0	1
 864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	61315306	0	2
-864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	67856578	1	3
-864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	65694106	1	4
-864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	67283331	1	5
-864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	60122628	1	6
-864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	61465804	1	7
-864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	63470636	1	8
-864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	60670980	1	9
-864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	61074008	1	10
-864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	69594377	1	11
-864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	64358070	1	12
-864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	68438628	1	13
-864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	66444664	1	14
-864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	63224079	1	15
-864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	64107495	1	16
-864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	62931863	1	17
-864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	61928896	1	18
+864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	65694106	1	3
+864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	67283331	1	4
+864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	61465804	1	5
+864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	63470636	1	6
+864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	60670980	1	7
+864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	61074008	1	8
+864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	69594377	1	9
+864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	64358070	1	10
+864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	68438628	1	11
+864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	66444664	1	12
+864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	63224079	1	13
+864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	64107495	1	14
+864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	62931863	1	15
+864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	61928896	1	16
+864	CANDESARTAN CILEXETIL 8 mg - ATACAND 8 mg, comprimé sécable - KENZEN 8 mg, comprimé sécable	68687280	1	17
 865	CANDESARTAN CILEXETIL 16 mg - ATACAND 16 mg, comprimé sécable - KENZEN 16 mg, comprimé sécable.	66950291	0	1
 865	CANDESARTAN CILEXETIL 16 mg - ATACAND 16 mg, comprimé sécable - KENZEN 16 mg, comprimé sécable.	65430708	0	2
 865	CANDESARTAN CILEXETIL 16 mg - ATACAND 16 mg, comprimé sécable - KENZEN 16 mg, comprimé sécable.	66847149	1	3
@@ -4766,6 +4723,7 @@
 865	CANDESARTAN CILEXETIL 16 mg - ATACAND 16 mg, comprimé sécable - KENZEN 16 mg, comprimé sécable.	69962142	1	15
 865	CANDESARTAN CILEXETIL 16 mg - ATACAND 16 mg, comprimé sécable - KENZEN 16 mg, comprimé sécable.	66226847	1	16
 865	CANDESARTAN CILEXETIL 16 mg - ATACAND 16 mg, comprimé sécable - KENZEN 16 mg, comprimé sécable.	60754738	1	17
+865	CANDESARTAN CILEXETIL 16 mg - ATACAND 16 mg, comprimé sécable - KENZEN 16 mg, comprimé sécable.	66523318	1	18
 866	CANDESARTAN CILEXETIL 32 mg - ATACAND 32 mg, comprimé sécable - KENZEN 32 mg, comprimé sécable.	62910207	0	1
 866	CANDESARTAN CILEXETIL 32 mg - ATACAND 32 mg, comprimé sécable - KENZEN 32 mg, comprimé sécable.	69641318	0	2
 866	CANDESARTAN CILEXETIL 32 mg - ATACAND 32 mg, comprimé sécable - KENZEN 32 mg, comprimé sécable.	62894571	1	3
@@ -4780,6 +4738,7 @@
 866	CANDESARTAN CILEXETIL 32 mg - ATACAND 32 mg, comprimé sécable - KENZEN 32 mg, comprimé sécable.	68155046	1	12
 866	CANDESARTAN CILEXETIL 32 mg - ATACAND 32 mg, comprimé sécable - KENZEN 32 mg, comprimé sécable.	68143599	1	13
 866	CANDESARTAN CILEXETIL 32 mg - ATACAND 32 mg, comprimé sécable - KENZEN 32 mg, comprimé sécable.	62184169	1	14
+866	CANDESARTAN CILEXETIL 32 mg - ATACAND 32 mg, comprimé sécable - KENZEN 32 mg, comprimé sécable.	64298762	1	15
 867	FLUOROMETHOLONE 0,1 g/100 ml - FLUCON, collyre.	68728453	0	1
 867	FLUOROMETHOLONE 0,1 g/100 ml - FLUCON, collyre.	65661024	1	2
 870	IMIPENEM MONOHYDRATE + CILASTATINE SODIQUE équivalant à IMIPENEM ANHYDRE 250 mg + CILASTATINE ANHYDRE 250 mg - TIENAM 250 mg/250 mg, poudre pour perfusion.	64925873	0	1
@@ -4801,7 +4760,6 @@
 880	EPIRUBICINE (CHLORHYDRATE D') 150 mg/75 ml - FARMORUBICINE 150 mg/75 ml, solution pour perfusion (FLACON de 75 ml).	68646248	1	2
 881	IBANDRONATE MONOSODIQUE MONOHYDRATE équivalant à ACIDE IBANDRONIQUE 150 mg - BONVIVA 150 mg, comprimé pelliculé.	68419617	0	1
 881	IBANDRONATE MONOSODIQUE MONOHYDRATE équivalant à ACIDE IBANDRONIQUE 150 mg - BONVIVA 150 mg, comprimé pelliculé.	62024403	1	2
-881	IBANDRONATE MONOSODIQUE MONOHYDRATE équivalant à ACIDE IBANDRONIQUE 150 mg - BONVIVA 150 mg, comprimé pelliculé.	66694073	1	3
 882	REPAGLINIDE 0,5 mg - NOVONORM 0,5 mg, comprimé.	63576333	0	1
 882	REPAGLINIDE 0,5 mg - NOVONORM 0,5 mg, comprimé.	60643143	1	2
 882	REPAGLINIDE 0,5 mg - NOVONORM 0,5 mg, comprimé.	66638135	1	3
@@ -4957,8 +4915,7 @@
 902	NEVIRAPINE ANHYDRE 200 mg - VIRAMUNE 200 mg, comprimé.	63791738	0	1
 902	NEVIRAPINE ANHYDRE 200 mg - VIRAMUNE 200 mg, comprimé.	67334039	1	2
 902	NEVIRAPINE ANHYDRE 200 mg - VIRAMUNE 200 mg, comprimé.	61512136	1	3
-902	NEVIRAPINE ANHYDRE 200 mg - VIRAMUNE 200 mg, comprimé.	65490281	1	4
-902	NEVIRAPINE ANHYDRE 200 mg - VIRAMUNE 200 mg, comprimé.	65256474	1	5
+902	NEVIRAPINE ANHYDRE 200 mg - VIRAMUNE 200 mg, comprimé.	65256474	1	4
 903	ACÉTYLCYSTÉINE 200 mg - FLUIMUCIL 200 mg, granulés pour solution buvable en sachet édulcorés au sorbitol et à l'aspartam	68747126	0	1
 903	ACÉTYLCYSTÉINE 200 mg - FLUIMUCIL 200 mg, granulés pour solution buvable en sachet édulcorés au sorbitol et à l'aspartam	67882975	1	2
 903	ACÉTYLCYSTÉINE 200 mg - FLUIMUCIL 200 mg, granulés pour solution buvable en sachet édulcorés au sorbitol et à l'aspartam	67718869	1	3
@@ -5268,34 +5225,32 @@
 945	ADAPALENE 0,1 % - DIFFERINE 0,1 POUR CENT, gel	62886560	1	2
 947	CANDESARTAN CILEXETIL 8 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 8 mg/12,5 mg, comprimé - COKENZEN 8 mg/12,5 mg, comprimé sécable.	64027704	0	1
 947	CANDESARTAN CILEXETIL 8 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 8 mg/12,5 mg, comprimé - COKENZEN 8 mg/12,5 mg, comprimé sécable.	64975157	0	2
-947	CANDESARTAN CILEXETIL 8 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 8 mg/12,5 mg, comprimé - COKENZEN 8 mg/12,5 mg, comprimé sécable.	65576937	1	3
-947	CANDESARTAN CILEXETIL 8 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 8 mg/12,5 mg, comprimé - COKENZEN 8 mg/12,5 mg, comprimé sécable.	61065767	1	4
-947	CANDESARTAN CILEXETIL 8 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 8 mg/12,5 mg, comprimé - COKENZEN 8 mg/12,5 mg, comprimé sécable.	69309586	1	5
-947	CANDESARTAN CILEXETIL 8 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 8 mg/12,5 mg, comprimé - COKENZEN 8 mg/12,5 mg, comprimé sécable.	60855281	1	6
-947	CANDESARTAN CILEXETIL 8 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 8 mg/12,5 mg, comprimé - COKENZEN 8 mg/12,5 mg, comprimé sécable.	63677631	1	7
-947	CANDESARTAN CILEXETIL 8 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 8 mg/12,5 mg, comprimé - COKENZEN 8 mg/12,5 mg, comprimé sécable.	60981426	1	8
-947	CANDESARTAN CILEXETIL 8 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 8 mg/12,5 mg, comprimé - COKENZEN 8 mg/12,5 mg, comprimé sécable.	66525995	1	9
-947	CANDESARTAN CILEXETIL 8 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 8 mg/12,5 mg, comprimé - COKENZEN 8 mg/12,5 mg, comprimé sécable.	69465051	1	10
-947	CANDESARTAN CILEXETIL 8 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 8 mg/12,5 mg, comprimé - COKENZEN 8 mg/12,5 mg, comprimé sécable.	66617034	1	11
-947	CANDESARTAN CILEXETIL 8 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 8 mg/12,5 mg, comprimé - COKENZEN 8 mg/12,5 mg, comprimé sécable.	69519524	1	12
-947	CANDESARTAN CILEXETIL 8 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 8 mg/12,5 mg, comprimé - COKENZEN 8 mg/12,5 mg, comprimé sécable.	69346798	1	13
-947	CANDESARTAN CILEXETIL 8 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 8 mg/12,5 mg, comprimé - COKENZEN 8 mg/12,5 mg, comprimé sécable.	69381219	1	14
-947	CANDESARTAN CILEXETIL 8 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 8 mg/12,5 mg, comprimé - COKENZEN 8 mg/12,5 mg, comprimé sécable.	61872390	1	15
+947	CANDESARTAN CILEXETIL 8 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 8 mg/12,5 mg, comprimé - COKENZEN 8 mg/12,5 mg, comprimé sécable.	61065767	1	3
+947	CANDESARTAN CILEXETIL 8 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 8 mg/12,5 mg, comprimé - COKENZEN 8 mg/12,5 mg, comprimé sécable.	69309586	1	4
+947	CANDESARTAN CILEXETIL 8 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 8 mg/12,5 mg, comprimé - COKENZEN 8 mg/12,5 mg, comprimé sécable.	60855281	1	5
+947	CANDESARTAN CILEXETIL 8 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 8 mg/12,5 mg, comprimé - COKENZEN 8 mg/12,5 mg, comprimé sécable.	63677631	1	6
+947	CANDESARTAN CILEXETIL 8 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 8 mg/12,5 mg, comprimé - COKENZEN 8 mg/12,5 mg, comprimé sécable.	60981426	1	7
+947	CANDESARTAN CILEXETIL 8 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 8 mg/12,5 mg, comprimé - COKENZEN 8 mg/12,5 mg, comprimé sécable.	66525995	1	8
+947	CANDESARTAN CILEXETIL 8 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 8 mg/12,5 mg, comprimé - COKENZEN 8 mg/12,5 mg, comprimé sécable.	69465051	1	9
+947	CANDESARTAN CILEXETIL 8 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 8 mg/12,5 mg, comprimé - COKENZEN 8 mg/12,5 mg, comprimé sécable.	66617034	1	10
+947	CANDESARTAN CILEXETIL 8 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 8 mg/12,5 mg, comprimé - COKENZEN 8 mg/12,5 mg, comprimé sécable.	69519524	1	11
+947	CANDESARTAN CILEXETIL 8 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 8 mg/12,5 mg, comprimé - COKENZEN 8 mg/12,5 mg, comprimé sécable.	69346798	1	12
+947	CANDESARTAN CILEXETIL 8 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 8 mg/12,5 mg, comprimé - COKENZEN 8 mg/12,5 mg, comprimé sécable.	69381219	1	13
+947	CANDESARTAN CILEXETIL 8 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 8 mg/12,5 mg, comprimé - COKENZEN 8 mg/12,5 mg, comprimé sécable.	61872390	1	14
 948	CANDESARTAN CILEXETIL 16 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 16 mg/12,5 mg, comprimé - COKENZEN 16 mg/12,5 mg, comprimé sécable.	69025080	0	1
 948	CANDESARTAN CILEXETIL 16 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 16 mg/12,5 mg, comprimé - COKENZEN 16 mg/12,5 mg, comprimé sécable.	60743994	0	2
-948	CANDESARTAN CILEXETIL 16 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 16 mg/12,5 mg, comprimé - COKENZEN 16 mg/12,5 mg, comprimé sécable.	68396894	1	3
-948	CANDESARTAN CILEXETIL 16 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 16 mg/12,5 mg, comprimé - COKENZEN 16 mg/12,5 mg, comprimé sécable.	60654588	1	4
-948	CANDESARTAN CILEXETIL 16 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 16 mg/12,5 mg, comprimé - COKENZEN 16 mg/12,5 mg, comprimé sécable.	66787378	1	5
-948	CANDESARTAN CILEXETIL 16 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 16 mg/12,5 mg, comprimé - COKENZEN 16 mg/12,5 mg, comprimé sécable.	68504747	1	6
-948	CANDESARTAN CILEXETIL 16 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 16 mg/12,5 mg, comprimé - COKENZEN 16 mg/12,5 mg, comprimé sécable.	66315178	1	7
-948	CANDESARTAN CILEXETIL 16 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 16 mg/12,5 mg, comprimé - COKENZEN 16 mg/12,5 mg, comprimé sécable.	66194303	1	8
-948	CANDESARTAN CILEXETIL 16 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 16 mg/12,5 mg, comprimé - COKENZEN 16 mg/12,5 mg, comprimé sécable.	64456899	1	9
-948	CANDESARTAN CILEXETIL 16 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 16 mg/12,5 mg, comprimé - COKENZEN 16 mg/12,5 mg, comprimé sécable.	63367038	1	10
-948	CANDESARTAN CILEXETIL 16 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 16 mg/12,5 mg, comprimé - COKENZEN 16 mg/12,5 mg, comprimé sécable.	60512090	1	11
-948	CANDESARTAN CILEXETIL 16 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 16 mg/12,5 mg, comprimé - COKENZEN 16 mg/12,5 mg, comprimé sécable.	64822802	1	12
-948	CANDESARTAN CILEXETIL 16 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 16 mg/12,5 mg, comprimé - COKENZEN 16 mg/12,5 mg, comprimé sécable.	67501673	1	13
-948	CANDESARTAN CILEXETIL 16 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 16 mg/12,5 mg, comprimé - COKENZEN 16 mg/12,5 mg, comprimé sécable.	60885214	1	14
-948	CANDESARTAN CILEXETIL 16 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 16 mg/12,5 mg, comprimé - COKENZEN 16 mg/12,5 mg, comprimé sécable.	60643976	1	15
+948	CANDESARTAN CILEXETIL 16 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 16 mg/12,5 mg, comprimé - COKENZEN 16 mg/12,5 mg, comprimé sécable.	60654588	1	3
+948	CANDESARTAN CILEXETIL 16 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 16 mg/12,5 mg, comprimé - COKENZEN 16 mg/12,5 mg, comprimé sécable.	66787378	1	4
+948	CANDESARTAN CILEXETIL 16 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 16 mg/12,5 mg, comprimé - COKENZEN 16 mg/12,5 mg, comprimé sécable.	68504747	1	5
+948	CANDESARTAN CILEXETIL 16 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 16 mg/12,5 mg, comprimé - COKENZEN 16 mg/12,5 mg, comprimé sécable.	66315178	1	6
+948	CANDESARTAN CILEXETIL 16 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 16 mg/12,5 mg, comprimé - COKENZEN 16 mg/12,5 mg, comprimé sécable.	66194303	1	7
+948	CANDESARTAN CILEXETIL 16 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 16 mg/12,5 mg, comprimé - COKENZEN 16 mg/12,5 mg, comprimé sécable.	64456899	1	8
+948	CANDESARTAN CILEXETIL 16 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 16 mg/12,5 mg, comprimé - COKENZEN 16 mg/12,5 mg, comprimé sécable.	63367038	1	9
+948	CANDESARTAN CILEXETIL 16 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 16 mg/12,5 mg, comprimé - COKENZEN 16 mg/12,5 mg, comprimé sécable.	60512090	1	10
+948	CANDESARTAN CILEXETIL 16 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 16 mg/12,5 mg, comprimé - COKENZEN 16 mg/12,5 mg, comprimé sécable.	64822802	1	11
+948	CANDESARTAN CILEXETIL 16 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 16 mg/12,5 mg, comprimé - COKENZEN 16 mg/12,5 mg, comprimé sécable.	67501673	1	12
+948	CANDESARTAN CILEXETIL 16 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 16 mg/12,5 mg, comprimé - COKENZEN 16 mg/12,5 mg, comprimé sécable.	60885214	1	13
+948	CANDESARTAN CILEXETIL 16 mg + HYDROCHLOROTHIAZIDE 12,5 mg - HYTACAND 16 mg/12,5 mg, comprimé - COKENZEN 16 mg/12,5 mg, comprimé sécable.	60643976	1	14
 949	EPOPROSTENOL SODIQUE équivalant à EPOPROSTENOL 0,5 mg - FLOLAN 0,5 mg, poudre et solvant pour solution pour perfusion.	61703935	0	1
 949	EPOPROSTENOL SODIQUE équivalant à EPOPROSTENOL 0,5 mg - FLOLAN 0,5 mg, poudre et solvant pour solution pour perfusion.	62410629	1	2
 950	EPOPROSTENOL SODIQUE équivalant à EPOPROSTENOL 1,5 mg - FLOLAN 1,5 mg, poudre et solvant pour solution pour perfusion.	63269327	0	1
@@ -5330,7 +5285,6 @@
 956	MINOXIDIL 2 % - ALOSTIL 2 %, solution pour application cutanée - REGAINE 2 POUR CENT, solution pour application cutanée.	67661578	0	2
 956	MINOXIDIL 2 % - ALOSTIL 2 %, solution pour application cutanée - REGAINE 2 POUR CENT, solution pour application cutanée.	67339463	1	3
 956	MINOXIDIL 2 % - ALOSTIL 2 %, solution pour application cutanée - REGAINE 2 POUR CENT, solution pour application cutanée.	69871657	1	4
-957	IBANDRONATE MONOSODIQUE MONOHYDRATE équivalant à ACIDE IBANDRONIQUE 50 mg - BONDRONAT 50 mg, comprimé pelliculé.	64593392	1	1
 960	RIVASTIGMINE (HYDROGENOTARTRATE DE) équivalant à RIVASTIGMINE 2 mg/ml - EXELON 2 mg/ml, solution buvable.	67070657	0	1
 960	RIVASTIGMINE (HYDROGENOTARTRATE DE) équivalant à RIVASTIGMINE 2 mg/ml - EXELON 2 mg/ml, solution buvable.	66126409	1	2
 961	CICLETANINE (CHLORHYDRATE DE) 50 mg - TENSTATEN 50 mg, gélule.	60234221	0	1
@@ -5597,13 +5551,12 @@
 1012	KETOPROFENE 100 mg - BI PROFENID LP 100 mg, comprimé sécable à libération prolongée.	63586338	1	3
 1012	KETOPROFENE 100 mg - BI PROFENID LP 100 mg, comprimé sécable à libération prolongée.	64552068	1	4
 1012	KETOPROFENE 100 mg - BI PROFENID LP 100 mg, comprimé sécable à libération prolongée.	61927417	1	5
-1012	KETOPROFENE 100 mg - BI PROFENID LP 100 mg, comprimé sécable à libération prolongée.	67787406	1	6
-1012	KETOPROFENE 100 mg - BI PROFENID LP 100 mg, comprimé sécable à libération prolongée.	69640472	1	7
-1012	KETOPROFENE 100 mg - BI PROFENID LP 100 mg, comprimé sécable à libération prolongée.	62473063	1	8
-1012	KETOPROFENE 100 mg - BI PROFENID LP 100 mg, comprimé sécable à libération prolongée.	68476486	1	9
-1012	KETOPROFENE 100 mg - BI PROFENID LP 100 mg, comprimé sécable à libération prolongée.	63114896	1	10
-1012	KETOPROFENE 100 mg - BI PROFENID LP 100 mg, comprimé sécable à libération prolongée.	60870244	1	11
-1012	KETOPROFENE 100 mg - BI PROFENID LP 100 mg, comprimé sécable à libération prolongée.	60494614	1	12
+1012	KETOPROFENE 100 mg - BI PROFENID LP 100 mg, comprimé sécable à libération prolongée.	69640472	1	6
+1012	KETOPROFENE 100 mg - BI PROFENID LP 100 mg, comprimé sécable à libération prolongée.	62473063	1	7
+1012	KETOPROFENE 100 mg - BI PROFENID LP 100 mg, comprimé sécable à libération prolongée.	68476486	1	8
+1012	KETOPROFENE 100 mg - BI PROFENID LP 100 mg, comprimé sécable à libération prolongée.	63114896	1	9
+1012	KETOPROFENE 100 mg - BI PROFENID LP 100 mg, comprimé sécable à libération prolongée.	60870244	1	10
+1012	KETOPROFENE 100 mg - BI PROFENID LP 100 mg, comprimé sécable à libération prolongée.	60494614	1	11
 1013	HYDROXYZINE (CHLORHYDATE DE) 100 mg/2 ml - ATARAX 100 mg/2 ml, solution injectable.	62129112	0	1
 1013	HYDROXYZINE (CHLORHYDATE DE) 100 mg/2 ml - ATARAX 100 mg/2 ml, solution injectable.	63999867	1	2
 1014	FUROSEMIDE 250 mg/25 ml - LASILIX SPECIAL 250 mg/25 ml, solution injectable en ampoule.	67537203	0	1
@@ -5879,7 +5832,6 @@
 1056	DOXAZOSINE (MESILATE DE) équivalant à DOXAZOSINE 8 mg - ZOXAN LP 8 mg, comprimé à libération prolongée.	65525280	1	2
 1056	DOXAZOSINE (MESILATE DE) équivalant à DOXAZOSINE 8 mg - ZOXAN LP 8 mg, comprimé à libération prolongée.	66978789	1	3
 1059	AMLODIPINE (BÉSILATE D')  équivalant à AMLODIPINE 10 mg +  ATORVASTATINE CALCIQUE TRIHYDRATÉE équivalant à ATORVASTATINE 10 mg  - CADUET 10 mg/10 mg, comprimé pelliculé	65364681	0	1
-1059	AMLODIPINE (BÉSILATE D')  équivalant à AMLODIPINE 10 mg +  ATORVASTATINE CALCIQUE TRIHYDRATÉE équivalant à ATORVASTATINE 10 mg  - CADUET 10 mg/10 mg, comprimé pelliculé	67295383	1	2
 1061	ACÉTYLLEUCINE 500 mg - TANGANILPRO 500 mg, comprimé	61231388	0	1
 1061	ACÉTYLLEUCINE 500 mg - TANGANILPRO 500 mg, comprimé	62887979	1	2
 1061	ACÉTYLLEUCINE 500 mg - TANGANILPRO 500 mg, comprimé	65897327	1	3
@@ -5910,7 +5862,6 @@
 1066	LÉFLUNOMIDE 10 mg - ARAVA 10 mg, comprimé pelliculé	66092483	1	7
 1066	LÉFLUNOMIDE 10 mg - ARAVA 10 mg, comprimé pelliculé	67516166	1	8
 1067	AMLODIPINE (BÉSILATE D')  équivalant à AMLODIPINE 5 mg +  ATORVASTATINE CALCIQUE TRIHYDRATÉE équivalant à ATORVASTATINE 10 mg - CADUET 5 mg/10 mg, comprimé pelliculé	63123849	0	1
-1067	AMLODIPINE (BÉSILATE D')  équivalant à AMLODIPINE 5 mg +  ATORVASTATINE CALCIQUE TRIHYDRATÉE équivalant à ATORVASTATINE 10 mg - CADUET 5 mg/10 mg, comprimé pelliculé	67852074	1	2
 1068	EBASTINE 10 mg - KESTINLYO 10 mg, lyophilisat oral	64579019	0	1
 1068	EBASTINE 10 mg - KESTINLYO 10 mg, lyophilisat oral	63385125	1	2
 1068	EBASTINE 10 mg - KESTINLYO 10 mg, lyophilisat oral	64894972	1	3
@@ -6225,48 +6176,45 @@
 1125	TELMISARTAN  40 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 40 mg/12,5 mg, comprimé - PRITORPLUS 40 mg/12,5 mg, comprimé	60570229	0	1
 1125	TELMISARTAN  40 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 40 mg/12,5 mg, comprimé - PRITORPLUS 40 mg/12,5 mg, comprimé	61217495	0	2
 1125	TELMISARTAN  40 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 40 mg/12,5 mg, comprimé - PRITORPLUS 40 mg/12,5 mg, comprimé	64336017	1	3
-1125	TELMISARTAN  40 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 40 mg/12,5 mg, comprimé - PRITORPLUS 40 mg/12,5 mg, comprimé	65959330	1	4
-1125	TELMISARTAN  40 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 40 mg/12,5 mg, comprimé - PRITORPLUS 40 mg/12,5 mg, comprimé	67554786	1	5
-1125	TELMISARTAN  40 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 40 mg/12,5 mg, comprimé - PRITORPLUS 40 mg/12,5 mg, comprimé	63871860	1	6
-1125	TELMISARTAN  40 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 40 mg/12,5 mg, comprimé - PRITORPLUS 40 mg/12,5 mg, comprimé	61498569	1	7
-1125	TELMISARTAN  40 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 40 mg/12,5 mg, comprimé - PRITORPLUS 40 mg/12,5 mg, comprimé	67862809	1	8
-1125	TELMISARTAN  40 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 40 mg/12,5 mg, comprimé - PRITORPLUS 40 mg/12,5 mg, comprimé	64651504	1	9
-1125	TELMISARTAN  40 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 40 mg/12,5 mg, comprimé - PRITORPLUS 40 mg/12,5 mg, comprimé	65605545	1	10
-1125	TELMISARTAN  40 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 40 mg/12,5 mg, comprimé - PRITORPLUS 40 mg/12,5 mg, comprimé	67008214	1	11
-1125	TELMISARTAN  40 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 40 mg/12,5 mg, comprimé - PRITORPLUS 40 mg/12,5 mg, comprimé	62629676	1	12
-1125	TELMISARTAN  40 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 40 mg/12,5 mg, comprimé - PRITORPLUS 40 mg/12,5 mg, comprimé	66889582	1	13
-1125	TELMISARTAN  40 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 40 mg/12,5 mg, comprimé - PRITORPLUS 40 mg/12,5 mg, comprimé	63007766	1	14
-1125	TELMISARTAN  40 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 40 mg/12,5 mg, comprimé - PRITORPLUS 40 mg/12,5 mg, comprimé	61344795	1	15
+1125	TELMISARTAN  40 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 40 mg/12,5 mg, comprimé - PRITORPLUS 40 mg/12,5 mg, comprimé	67554786	1	4
+1125	TELMISARTAN  40 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 40 mg/12,5 mg, comprimé - PRITORPLUS 40 mg/12,5 mg, comprimé	63871860	1	5
+1125	TELMISARTAN  40 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 40 mg/12,5 mg, comprimé - PRITORPLUS 40 mg/12,5 mg, comprimé	61498569	1	6
+1125	TELMISARTAN  40 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 40 mg/12,5 mg, comprimé - PRITORPLUS 40 mg/12,5 mg, comprimé	67862809	1	7
+1125	TELMISARTAN  40 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 40 mg/12,5 mg, comprimé - PRITORPLUS 40 mg/12,5 mg, comprimé	64651504	1	8
+1125	TELMISARTAN  40 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 40 mg/12,5 mg, comprimé - PRITORPLUS 40 mg/12,5 mg, comprimé	65605545	1	9
+1125	TELMISARTAN  40 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 40 mg/12,5 mg, comprimé - PRITORPLUS 40 mg/12,5 mg, comprimé	67008214	1	10
+1125	TELMISARTAN  40 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 40 mg/12,5 mg, comprimé - PRITORPLUS 40 mg/12,5 mg, comprimé	62629676	1	11
+1125	TELMISARTAN  40 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 40 mg/12,5 mg, comprimé - PRITORPLUS 40 mg/12,5 mg, comprimé	66889582	1	12
+1125	TELMISARTAN  40 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 40 mg/12,5 mg, comprimé - PRITORPLUS 40 mg/12,5 mg, comprimé	63007766	1	13
+1125	TELMISARTAN  40 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 40 mg/12,5 mg, comprimé - PRITORPLUS 40 mg/12,5 mg, comprimé	61344795	1	14
 1126	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 80 mg/12,5 mg, comprimé - PRITORPLUS 80 mg/12,5 mg, comprimé	68499809	0	1
 1126	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 80 mg/12,5 mg, comprimé - PRITORPLUS 80 mg/12,5 mg, comprimé	69467344	0	2
 1126	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 80 mg/12,5 mg, comprimé - PRITORPLUS 80 mg/12,5 mg, comprimé	69652211	1	3
-1126	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 80 mg/12,5 mg, comprimé - PRITORPLUS 80 mg/12,5 mg, comprimé	60971236	1	4
-1126	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 80 mg/12,5 mg, comprimé - PRITORPLUS 80 mg/12,5 mg, comprimé	60906053	1	5
-1126	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 80 mg/12,5 mg, comprimé - PRITORPLUS 80 mg/12,5 mg, comprimé	69491669	1	6
-1126	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 80 mg/12,5 mg, comprimé - PRITORPLUS 80 mg/12,5 mg, comprimé	65587015	1	7
-1126	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 80 mg/12,5 mg, comprimé - PRITORPLUS 80 mg/12,5 mg, comprimé	63761773	1	8
-1126	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 80 mg/12,5 mg, comprimé - PRITORPLUS 80 mg/12,5 mg, comprimé	64082832	1	9
-1126	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 80 mg/12,5 mg, comprimé - PRITORPLUS 80 mg/12,5 mg, comprimé	61824972	1	10
-1126	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 80 mg/12,5 mg, comprimé - PRITORPLUS 80 mg/12,5 mg, comprimé	63883791	1	11
-1126	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 80 mg/12,5 mg, comprimé - PRITORPLUS 80 mg/12,5 mg, comprimé	65198779	1	12
-1126	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 80 mg/12,5 mg, comprimé - PRITORPLUS 80 mg/12,5 mg, comprimé	64647819	1	13
-1126	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 80 mg/12,5 mg, comprimé - PRITORPLUS 80 mg/12,5 mg, comprimé	66083616	1	14
-1126	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 80 mg/12,5 mg, comprimé - PRITORPLUS 80 mg/12,5 mg, comprimé	67193026	1	15
+1126	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 80 mg/12,5 mg, comprimé - PRITORPLUS 80 mg/12,5 mg, comprimé	60906053	1	4
+1126	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 80 mg/12,5 mg, comprimé - PRITORPLUS 80 mg/12,5 mg, comprimé	69491669	1	5
+1126	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 80 mg/12,5 mg, comprimé - PRITORPLUS 80 mg/12,5 mg, comprimé	65587015	1	6
+1126	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 80 mg/12,5 mg, comprimé - PRITORPLUS 80 mg/12,5 mg, comprimé	63761773	1	7
+1126	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 80 mg/12,5 mg, comprimé - PRITORPLUS 80 mg/12,5 mg, comprimé	64082832	1	8
+1126	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 80 mg/12,5 mg, comprimé - PRITORPLUS 80 mg/12,5 mg, comprimé	61824972	1	9
+1126	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 80 mg/12,5 mg, comprimé - PRITORPLUS 80 mg/12,5 mg, comprimé	63883791	1	10
+1126	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 80 mg/12,5 mg, comprimé - PRITORPLUS 80 mg/12,5 mg, comprimé	65198779	1	11
+1126	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 80 mg/12,5 mg, comprimé - PRITORPLUS 80 mg/12,5 mg, comprimé	64647819	1	12
+1126	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 80 mg/12,5 mg, comprimé - PRITORPLUS 80 mg/12,5 mg, comprimé	66083616	1	13
+1126	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 12,5 mg - MICARDISPLUS 80 mg/12,5 mg, comprimé - PRITORPLUS 80 mg/12,5 mg, comprimé	67193026	1	14
 1127	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 25 mg - MICARDISPLUS 80 mg/25 mg, comprimé - PRITORPLUS 80 mg/25 mg, comprimé	69733859	0	1
 1127	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 25 mg - MICARDISPLUS 80 mg/25 mg, comprimé - PRITORPLUS 80 mg/25 mg, comprimé	68460165	0	2
 1127	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 25 mg - MICARDISPLUS 80 mg/25 mg, comprimé - PRITORPLUS 80 mg/25 mg, comprimé	61233250	1	3
-1127	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 25 mg - MICARDISPLUS 80 mg/25 mg, comprimé - PRITORPLUS 80 mg/25 mg, comprimé	61897454	1	4
-1127	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 25 mg - MICARDISPLUS 80 mg/25 mg, comprimé - PRITORPLUS 80 mg/25 mg, comprimé	61767005	1	5
-1127	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 25 mg - MICARDISPLUS 80 mg/25 mg, comprimé - PRITORPLUS 80 mg/25 mg, comprimé	62527632	1	6
-1127	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 25 mg - MICARDISPLUS 80 mg/25 mg, comprimé - PRITORPLUS 80 mg/25 mg, comprimé	65815038	1	7
-1127	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 25 mg - MICARDISPLUS 80 mg/25 mg, comprimé - PRITORPLUS 80 mg/25 mg, comprimé	67587081	1	8
-1127	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 25 mg - MICARDISPLUS 80 mg/25 mg, comprimé - PRITORPLUS 80 mg/25 mg, comprimé	64278215	1	9
-1127	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 25 mg - MICARDISPLUS 80 mg/25 mg, comprimé - PRITORPLUS 80 mg/25 mg, comprimé	64979305	1	10
-1127	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 25 mg - MICARDISPLUS 80 mg/25 mg, comprimé - PRITORPLUS 80 mg/25 mg, comprimé	67005296	1	11
-1127	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 25 mg - MICARDISPLUS 80 mg/25 mg, comprimé - PRITORPLUS 80 mg/25 mg, comprimé	63809467	1	12
-1127	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 25 mg - MICARDISPLUS 80 mg/25 mg, comprimé - PRITORPLUS 80 mg/25 mg, comprimé	63196808	1	13
-1127	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 25 mg - MICARDISPLUS 80 mg/25 mg, comprimé - PRITORPLUS 80 mg/25 mg, comprimé	63853652	1	14
-1127	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 25 mg - MICARDISPLUS 80 mg/25 mg, comprimé - PRITORPLUS 80 mg/25 mg, comprimé	63032520	1	15
+1127	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 25 mg - MICARDISPLUS 80 mg/25 mg, comprimé - PRITORPLUS 80 mg/25 mg, comprimé	61767005	1	4
+1127	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 25 mg - MICARDISPLUS 80 mg/25 mg, comprimé - PRITORPLUS 80 mg/25 mg, comprimé	62527632	1	5
+1127	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 25 mg - MICARDISPLUS 80 mg/25 mg, comprimé - PRITORPLUS 80 mg/25 mg, comprimé	65815038	1	6
+1127	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 25 mg - MICARDISPLUS 80 mg/25 mg, comprimé - PRITORPLUS 80 mg/25 mg, comprimé	67587081	1	7
+1127	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 25 mg - MICARDISPLUS 80 mg/25 mg, comprimé - PRITORPLUS 80 mg/25 mg, comprimé	64278215	1	8
+1127	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 25 mg - MICARDISPLUS 80 mg/25 mg, comprimé - PRITORPLUS 80 mg/25 mg, comprimé	64979305	1	9
+1127	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 25 mg - MICARDISPLUS 80 mg/25 mg, comprimé - PRITORPLUS 80 mg/25 mg, comprimé	67005296	1	10
+1127	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 25 mg - MICARDISPLUS 80 mg/25 mg, comprimé - PRITORPLUS 80 mg/25 mg, comprimé	63809467	1	11
+1127	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 25 mg - MICARDISPLUS 80 mg/25 mg, comprimé - PRITORPLUS 80 mg/25 mg, comprimé	63196808	1	12
+1127	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 25 mg - MICARDISPLUS 80 mg/25 mg, comprimé - PRITORPLUS 80 mg/25 mg, comprimé	63853652	1	13
+1127	TELMISARTAN  80 mg +  HYDROCHLOROTHIAZIDE 25 mg - MICARDISPLUS 80 mg/25 mg, comprimé - PRITORPLUS 80 mg/25 mg, comprimé	63032520	1	14
 1130	LIDOCAÏNE (CHLORHYDRATE DE) 5 mg/ml - XYLOCAINE 5 mg/ml SANS CONSERVATEUR, solution injectable	60945259	0	1
 1130	LIDOCAÏNE (CHLORHYDRATE DE) 5 mg/ml - XYLOCAINE 5 mg/ml SANS CONSERVATEUR, solution injectable	69937299	1	2
 1131	ÉFAVIRENZ 600 mg - SUSTIVA 600 mg, comprimé pelliculé	63076285	0	1
@@ -7028,8 +6976,7 @@
 1259	TADALAFIL 20 mg - CIALIS 20 mg, comprimé pelliculé	68893921	1	19
 1261	OMÉGA-3 (ESTERS ÉTHYLIQUES 90 D'ACIDES) 1000 mg - OMACOR 1000 mg, capsule molle	69248521	0	1
 1261	OMÉGA-3 (ESTERS ÉTHYLIQUES 90 D'ACIDES) 1000 mg - OMACOR 1000 mg, capsule molle	68415316	1	2
-1261	OMÉGA-3 (ESTERS ÉTHYLIQUES 90 D'ACIDES) 1000 mg - OMACOR 1000 mg, capsule molle	69069536	1	3
-1261	OMÉGA-3 (ESTERS ÉTHYLIQUES 90 D'ACIDES) 1000 mg - OMACOR 1000 mg, capsule molle	65250959	1	4
+1261	OMÉGA-3 (ESTERS ÉTHYLIQUES 90 D'ACIDES) 1000 mg - OMACOR 1000 mg, capsule molle	65250959	1	3
 1262	RASAGILINE (MÉSILATE DE) équivalant à RASAGILINE 1 mg - RASAGILINE (TARTRATE DE) équivalant à RASAGILINE 1 mg - AZILECT 1 mg, comprimé	62722988	0	1
 1262	RASAGILINE (MÉSILATE DE) équivalant à RASAGILINE 1 mg - RASAGILINE (TARTRATE DE) équivalant à RASAGILINE 1 mg - AZILECT 1 mg, comprimé	69211811	1	2
 1262	RASAGILINE (MÉSILATE DE) équivalant à RASAGILINE 1 mg - RASAGILINE (TARTRATE DE) équivalant à RASAGILINE 1 mg - AZILECT 1 mg, comprimé	60203418	1	3
@@ -7061,32 +7008,34 @@
 1266	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 30 mg - CYMBALTA 30 mg, gélule gastro-résistante	64468759	1	4
 1266	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 30 mg - CYMBALTA 30 mg, gélule gastro-résistante	69407386	1	5
 1266	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 30 mg - CYMBALTA 30 mg, gélule gastro-résistante	62443668	1	6
-1266	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 30 mg - CYMBALTA 30 mg, gélule gastro-résistante	63954135	1	7
-1266	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 30 mg - CYMBALTA 30 mg, gélule gastro-résistante	61704193	1	8
-1266	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 30 mg - CYMBALTA 30 mg, gélule gastro-résistante	60354021	1	9
-1266	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 30 mg - CYMBALTA 30 mg, gélule gastro-résistante	66982271	1	10
-1266	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 30 mg - CYMBALTA 30 mg, gélule gastro-résistante	63606680	1	11
-1266	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 30 mg - CYMBALTA 30 mg, gélule gastro-résistante	63301789	1	12
-1266	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 30 mg - CYMBALTA 30 mg, gélule gastro-résistante	68774810	1	13
-1266	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 30 mg - CYMBALTA 30 mg, gélule gastro-résistante	60890617	1	14
-1266	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 30 mg - CYMBALTA 30 mg, gélule gastro-résistante	67885003	1	15
-1266	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 30 mg - CYMBALTA 30 mg, gélule gastro-résistante	69020635	1	16
+1266	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 30 mg - CYMBALTA 30 mg, gélule gastro-résistante	63963814	1	7
+1266	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 30 mg - CYMBALTA 30 mg, gélule gastro-résistante	63954135	1	8
+1266	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 30 mg - CYMBALTA 30 mg, gélule gastro-résistante	61704193	1	9
+1266	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 30 mg - CYMBALTA 30 mg, gélule gastro-résistante	60354021	1	10
+1266	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 30 mg - CYMBALTA 30 mg, gélule gastro-résistante	66982271	1	11
+1266	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 30 mg - CYMBALTA 30 mg, gélule gastro-résistante	63606680	1	12
+1266	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 30 mg - CYMBALTA 30 mg, gélule gastro-résistante	63301789	1	13
+1266	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 30 mg - CYMBALTA 30 mg, gélule gastro-résistante	68774810	1	14
+1266	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 30 mg - CYMBALTA 30 mg, gélule gastro-résistante	60890617	1	15
+1266	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 30 mg - CYMBALTA 30 mg, gélule gastro-résistante	67885003	1	16
+1266	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 30 mg - CYMBALTA 30 mg, gélule gastro-résistante	69020635	1	17
 1267	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 60 mg - CYMBALTA 60 mg, gélule gastro-résistante	68263545	0	1
 1267	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 60 mg - CYMBALTA 60 mg, gélule gastro-résistante	64381382	1	2
 1267	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 60 mg - CYMBALTA 60 mg, gélule gastro-résistante	60299831	1	3
 1267	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 60 mg - CYMBALTA 60 mg, gélule gastro-résistante	69206159	1	4
 1267	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 60 mg - CYMBALTA 60 mg, gélule gastro-résistante	65419882	1	5
 1267	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 60 mg - CYMBALTA 60 mg, gélule gastro-résistante	66334292	1	6
-1267	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 60 mg - CYMBALTA 60 mg, gélule gastro-résistante	68738262	1	7
-1267	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 60 mg - CYMBALTA 60 mg, gélule gastro-résistante	65519765	1	8
-1267	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 60 mg - CYMBALTA 60 mg, gélule gastro-résistante	60120488	1	9
-1267	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 60 mg - CYMBALTA 60 mg, gélule gastro-résistante	62336456	1	10
-1267	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 60 mg - CYMBALTA 60 mg, gélule gastro-résistante	69347302	1	11
-1267	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 60 mg - CYMBALTA 60 mg, gélule gastro-résistante	66299891	1	12
-1267	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 60 mg - CYMBALTA 60 mg, gélule gastro-résistante	66368608	1	13
-1267	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 60 mg - CYMBALTA 60 mg, gélule gastro-résistante	63042240	1	14
-1267	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 60 mg - CYMBALTA 60 mg, gélule gastro-résistante	60287277	1	15
-1267	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 60 mg - CYMBALTA 60 mg, gélule gastro-résistante	61620521	1	16
+1267	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 60 mg - CYMBALTA 60 mg, gélule gastro-résistante	64799798	1	7
+1267	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 60 mg - CYMBALTA 60 mg, gélule gastro-résistante	68738262	1	8
+1267	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 60 mg - CYMBALTA 60 mg, gélule gastro-résistante	65519765	1	9
+1267	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 60 mg - CYMBALTA 60 mg, gélule gastro-résistante	60120488	1	10
+1267	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 60 mg - CYMBALTA 60 mg, gélule gastro-résistante	62336456	1	11
+1267	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 60 mg - CYMBALTA 60 mg, gélule gastro-résistante	69347302	1	12
+1267	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 60 mg - CYMBALTA 60 mg, gélule gastro-résistante	66299891	1	13
+1267	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 60 mg - CYMBALTA 60 mg, gélule gastro-résistante	66368608	1	14
+1267	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 60 mg - CYMBALTA 60 mg, gélule gastro-résistante	63042240	1	15
+1267	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 60 mg - CYMBALTA 60 mg, gélule gastro-résistante	60287277	1	16
+1267	DULOXÉTINE (CHLORHYDRATE DE) équivalant à DULOXÉTINE 60 mg - CYMBALTA 60 mg, gélule gastro-résistante	61620521	1	17
 1268	ÉLÉTRIPTAN (BROMHYDRATE D') équivalant à ÉLÉTRIPTAN 20 mg - RELPAX 20 mg, comprimé pelliculé	64350636	0	1
 1268	ÉLÉTRIPTAN (BROMHYDRATE D') équivalant à ÉLÉTRIPTAN 20 mg - RELPAX 20 mg, comprimé pelliculé	62018514	1	2
 1268	ÉLÉTRIPTAN (BROMHYDRATE D') équivalant à ÉLÉTRIPTAN 20 mg - RELPAX 20 mg, comprimé pelliculé	60715272	1	3
@@ -7135,8 +7084,7 @@
 1275	LOPINAVIR 100 mg +  RITONAVIR 25 mg - KALETRA 100 mg/25 mg, comprimé pelliculé	68495077	1	2
 1275	LOPINAVIR 100 mg +  RITONAVIR 25 mg - KALETRA 100 mg/25 mg, comprimé pelliculé	69831794	1	3
 1276	LOPINAVIR 200 mg +  RITONAVIR 50 mg - KALETRA 200 mg/50 mg, comprimé pelliculé	67969992	0	1
-1276	LOPINAVIR 200 mg +  RITONAVIR 50 mg - KALETRA 200 mg/50 mg, comprimé pelliculé	68924053	1	2
-1276	LOPINAVIR 200 mg +  RITONAVIR 50 mg - KALETRA 200 mg/50 mg, comprimé pelliculé	61708715	1	3
+1276	LOPINAVIR 200 mg +  RITONAVIR 50 mg - KALETRA 200 mg/50 mg, comprimé pelliculé	61708715	1	2
 1277	PRÉGABALINE 225 mg - LYRICA 225 mg, gélule	62665633	1	1
 1278	VORICONAZOLE 200 mg - VFEND 200 mg, poudre pour solution pour perfusion	64665856	0	1
 1278	VORICONAZOLE 200 mg - VFEND 200 mg, poudre pour solution pour perfusion	67502120	1	2
@@ -7604,32 +7552,30 @@
 1371	EMTRICITABINE 200 mg + TENOFOVIR DISOPROXIL (FUMARATE DE) équivalant à TENOFOVIR DISOPROXIL 245 mg - EMTRICITABINE 200 mg + TENOFOVIR DISOPROXIL (SUCCINATE DE) équivalant à TENOFOVIR DISOPROXIL 245 mg - EMTRICITABINE 200 mg + TENOFOVIR DISOPROXIL (PHOSPHATE DE) équivalant à TENOFOVIR DISOPROXIL 245 mg - EMTRICITABINE 200 mg + TENOFOVIR DISOPROXIL 245 mg - TRUVADA 200 mg/245 mg, comprimé pelliculé	69161098	1	15
 1372	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 5 mg - PROCORALAN 5 mg, comprimé pelliculé	61952527	0	1
 1372	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 5 mg - PROCORALAN 5 mg, comprimé pelliculé	60549911	1	2
-1372	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 5 mg - PROCORALAN 5 mg, comprimé pelliculé	60894626	1	3
-1372	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 5 mg - PROCORALAN 5 mg, comprimé pelliculé	61203595	1	4
-1372	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 5 mg - PROCORALAN 5 mg, comprimé pelliculé	64725253	1	5
-1372	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 5 mg - PROCORALAN 5 mg, comprimé pelliculé	69002523	1	6
-1372	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 5 mg - PROCORALAN 5 mg, comprimé pelliculé	63183337	1	7
-1372	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 5 mg - PROCORALAN 5 mg, comprimé pelliculé	63191615	1	8
-1372	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 5 mg - PROCORALAN 5 mg, comprimé pelliculé	66740318	1	9
-1372	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 5 mg - PROCORALAN 5 mg, comprimé pelliculé	60980317	1	10
-1372	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 5 mg - PROCORALAN 5 mg, comprimé pelliculé	66693651	1	11
-1372	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 5 mg - PROCORALAN 5 mg, comprimé pelliculé	65514241	1	12
-1372	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 5 mg - PROCORALAN 5 mg, comprimé pelliculé	60160479	1	13
-1372	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 5 mg - PROCORALAN 5 mg, comprimé pelliculé	67955373	1	14
+1372	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 5 mg - PROCORALAN 5 mg, comprimé pelliculé	61203595	1	3
+1372	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 5 mg - PROCORALAN 5 mg, comprimé pelliculé	64725253	1	4
+1372	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 5 mg - PROCORALAN 5 mg, comprimé pelliculé	69002523	1	5
+1372	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 5 mg - PROCORALAN 5 mg, comprimé pelliculé	63183337	1	6
+1372	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 5 mg - PROCORALAN 5 mg, comprimé pelliculé	63191615	1	7
+1372	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 5 mg - PROCORALAN 5 mg, comprimé pelliculé	66740318	1	8
+1372	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 5 mg - PROCORALAN 5 mg, comprimé pelliculé	60980317	1	9
+1372	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 5 mg - PROCORALAN 5 mg, comprimé pelliculé	66693651	1	10
+1372	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 5 mg - PROCORALAN 5 mg, comprimé pelliculé	65514241	1	11
+1372	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 5 mg - PROCORALAN 5 mg, comprimé pelliculé	60160479	1	12
+1372	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 5 mg - PROCORALAN 5 mg, comprimé pelliculé	67955373	1	13
 1373	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 7,5 mg - PROCORALAN 7,5 mg, comprimé pelliculé	63501124	0	1
 1373	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 7,5 mg - PROCORALAN 7,5 mg, comprimé pelliculé	62233577	1	2
 1373	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 7,5 mg - PROCORALAN 7,5 mg, comprimé pelliculé	65486532	1	3
 1373	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 7,5 mg - PROCORALAN 7,5 mg, comprimé pelliculé	61432512	1	4
 1373	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 7,5 mg - PROCORALAN 7,5 mg, comprimé pelliculé	67866864	1	5
-1373	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 7,5 mg - PROCORALAN 7,5 mg, comprimé pelliculé	66729407	1	6
-1373	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 7,5 mg - PROCORALAN 7,5 mg, comprimé pelliculé	68004005	1	7
-1373	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 7,5 mg - PROCORALAN 7,5 mg, comprimé pelliculé	66084611	1	8
-1373	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 7,5 mg - PROCORALAN 7,5 mg, comprimé pelliculé	69167489	1	9
-1373	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 7,5 mg - PROCORALAN 7,5 mg, comprimé pelliculé	64506544	1	10
-1373	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 7,5 mg - PROCORALAN 7,5 mg, comprimé pelliculé	65511544	1	11
-1373	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 7,5 mg - PROCORALAN 7,5 mg, comprimé pelliculé	65781618	1	12
-1373	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 7,5 mg - PROCORALAN 7,5 mg, comprimé pelliculé	61701717	1	13
-1373	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 7,5 mg - PROCORALAN 7,5 mg, comprimé pelliculé	69539377	1	14
+1373	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 7,5 mg - PROCORALAN 7,5 mg, comprimé pelliculé	68004005	1	6
+1373	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 7,5 mg - PROCORALAN 7,5 mg, comprimé pelliculé	66084611	1	7
+1373	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 7,5 mg - PROCORALAN 7,5 mg, comprimé pelliculé	69167489	1	8
+1373	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 7,5 mg - PROCORALAN 7,5 mg, comprimé pelliculé	64506544	1	9
+1373	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 7,5 mg - PROCORALAN 7,5 mg, comprimé pelliculé	65511544	1	10
+1373	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 7,5 mg - PROCORALAN 7,5 mg, comprimé pelliculé	65781618	1	11
+1373	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 7,5 mg - PROCORALAN 7,5 mg, comprimé pelliculé	61701717	1	12
+1373	IVABRADINE (CHLORHYDRATE D') équivalant à IVABRADINE 7,5 mg - PROCORALAN 7,5 mg, comprimé pelliculé	69539377	1	13
 1374	LAMIVUDINE 100 mg - ZEFFIX 100 mg, comprimé pelliculé	63439683	0	1
 1374	LAMIVUDINE 100 mg - ZEFFIX 100 mg, comprimé pelliculé	65213035	1	2
 1375	URAPIDIL 30 mg - EUPRESSYL LP 30 mg, gélule à libération prolongée - MEDIATENSYL LP 30 mg, gélule à libération prolongée	68140336	0	1
@@ -7666,28 +7612,26 @@
 1378	ISOSORBIDE (DINITRATE D’) 10 mg/10 mL - RISORDAN 10 mg/10 ml, solution injectable (IV, intracoronaire) en ampoule	64822161	0	1
 1378	ISOSORBIDE (DINITRATE D’) 10 mg/10 mL - RISORDAN 10 mg/10 ml, solution injectable (IV, intracoronaire) en ampoule	64766264	1	2
 1380	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CASPOFUNGINE 50 mg - CANCIDAS 50 mg, poudre pour solution à diluer pour perfusion	66907589	0	1
-1380	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CASPOFUNGINE 50 mg - CANCIDAS 50 mg, poudre pour solution à diluer pour perfusion	63782867	1	2
-1380	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CASPOFUNGINE 50 mg - CANCIDAS 50 mg, poudre pour solution à diluer pour perfusion	60326844	1	3
-1380	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CASPOFUNGINE 50 mg - CANCIDAS 50 mg, poudre pour solution à diluer pour perfusion	65358970	1	4
-1380	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CASPOFUNGINE 50 mg - CANCIDAS 50 mg, poudre pour solution à diluer pour perfusion	64566502	1	5
-1380	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CASPOFUNGINE 50 mg - CANCIDAS 50 mg, poudre pour solution à diluer pour perfusion	66034206	1	6
-1380	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CASPOFUNGINE 50 mg - CANCIDAS 50 mg, poudre pour solution à diluer pour perfusion	63229891	1	7
-1380	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CASPOFUNGINE 50 mg - CANCIDAS 50 mg, poudre pour solution à diluer pour perfusion	60140010	1	8
-1380	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CASPOFUNGINE 50 mg - CANCIDAS 50 mg, poudre pour solution à diluer pour perfusion	66869238	1	9
-1380	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CASPOFUNGINE 50 mg - CANCIDAS 50 mg, poudre pour solution à diluer pour perfusion	67987353	1	10
-1380	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CASPOFUNGINE 50 mg - CANCIDAS 50 mg, poudre pour solution à diluer pour perfusion	69919835	1	11
-1380	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CASPOFUNGINE 50 mg - CANCIDAS 50 mg, poudre pour solution à diluer pour perfusion	66331570	1	12
+1380	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CASPOFUNGINE 50 mg - CANCIDAS 50 mg, poudre pour solution à diluer pour perfusion	60326844	1	2
+1380	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CASPOFUNGINE 50 mg - CANCIDAS 50 mg, poudre pour solution à diluer pour perfusion	65358970	1	3
+1380	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CASPOFUNGINE 50 mg - CANCIDAS 50 mg, poudre pour solution à diluer pour perfusion	64566502	1	4
+1380	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CASPOFUNGINE 50 mg - CANCIDAS 50 mg, poudre pour solution à diluer pour perfusion	66034206	1	5
+1380	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CASPOFUNGINE 50 mg - CANCIDAS 50 mg, poudre pour solution à diluer pour perfusion	63229891	1	6
+1380	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CASPOFUNGINE 50 mg - CANCIDAS 50 mg, poudre pour solution à diluer pour perfusion	60140010	1	7
+1380	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CASPOFUNGINE 50 mg - CANCIDAS 50 mg, poudre pour solution à diluer pour perfusion	66869238	1	8
+1380	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CASPOFUNGINE 50 mg - CANCIDAS 50 mg, poudre pour solution à diluer pour perfusion	67987353	1	9
+1380	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CASPOFUNGINE 50 mg - CANCIDAS 50 mg, poudre pour solution à diluer pour perfusion	69919835	1	10
+1380	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CASPOFUNGINE 50 mg - CANCIDAS 50 mg, poudre pour solution à diluer pour perfusion	66331570	1	11
 1381	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CAPSOFUNGINE 70 mg - CANCIDAS 70 mg, poudre pour solution à diluer pour perfusion	62940702	0	1
-1381	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CAPSOFUNGINE 70 mg - CANCIDAS 70 mg, poudre pour solution à diluer pour perfusion	69994332	1	2
-1381	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CAPSOFUNGINE 70 mg - CANCIDAS 70 mg, poudre pour solution à diluer pour perfusion	61178416	1	3
-1381	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CAPSOFUNGINE 70 mg - CANCIDAS 70 mg, poudre pour solution à diluer pour perfusion	64960760	1	4
-1381	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CAPSOFUNGINE 70 mg - CANCIDAS 70 mg, poudre pour solution à diluer pour perfusion	66400785	1	5
-1381	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CAPSOFUNGINE 70 mg - CANCIDAS 70 mg, poudre pour solution à diluer pour perfusion	60840347	1	6
-1381	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CAPSOFUNGINE 70 mg - CANCIDAS 70 mg, poudre pour solution à diluer pour perfusion	60789956	1	7
-1381	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CAPSOFUNGINE 70 mg - CANCIDAS 70 mg, poudre pour solution à diluer pour perfusion	63197689	1	8
-1381	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CAPSOFUNGINE 70 mg - CANCIDAS 70 mg, poudre pour solution à diluer pour perfusion	67108093	1	9
-1381	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CAPSOFUNGINE 70 mg - CANCIDAS 70 mg, poudre pour solution à diluer pour perfusion	63609267	1	10
-1381	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CAPSOFUNGINE 70 mg - CANCIDAS 70 mg, poudre pour solution à diluer pour perfusion	61215042	1	11
+1381	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CAPSOFUNGINE 70 mg - CANCIDAS 70 mg, poudre pour solution à diluer pour perfusion	61178416	1	2
+1381	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CAPSOFUNGINE 70 mg - CANCIDAS 70 mg, poudre pour solution à diluer pour perfusion	64960760	1	3
+1381	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CAPSOFUNGINE 70 mg - CANCIDAS 70 mg, poudre pour solution à diluer pour perfusion	66400785	1	4
+1381	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CAPSOFUNGINE 70 mg - CANCIDAS 70 mg, poudre pour solution à diluer pour perfusion	60840347	1	5
+1381	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CAPSOFUNGINE 70 mg - CANCIDAS 70 mg, poudre pour solution à diluer pour perfusion	60789956	1	6
+1381	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CAPSOFUNGINE 70 mg - CANCIDAS 70 mg, poudre pour solution à diluer pour perfusion	63197689	1	7
+1381	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CAPSOFUNGINE 70 mg - CANCIDAS 70 mg, poudre pour solution à diluer pour perfusion	67108093	1	8
+1381	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CAPSOFUNGINE 70 mg - CANCIDAS 70 mg, poudre pour solution à diluer pour perfusion	63609267	1	9
+1381	CASPOFUNGINE (ACETATE DE) ((CHAMPIGNONS/GLAREA LOZOYENSIS)) équivalant à CAPSOFUNGINE 70 mg - CANCIDAS 70 mg, poudre pour solution à diluer pour perfusion	61215042	1	10
 1382	CICLOPIROX OLAMINE 1,5 g pour 100 g - SEBIPROX 1,5 %, shampooing	64391992	0	1
 1382	CICLOPIROX OLAMINE 1,5 g pour 100 g - SEBIPROX 1,5 %, shampooing	60655327	1	2
 1383	CINACALCET (CHLORHYDRATE DE) équivalant à CINACALCET 30 mg - MIMPARA 30 mg, comprimé pelliculé	63023578	0	1
@@ -7790,50 +7734,47 @@
 1399	ACIDE GADOTÉRIQUE 0,5 mmol/mL - DOTAREM 0,5 mmol/mL, solution injectable en seringue pré-remplie	64913426	1	2
 1399	ACIDE GADOTÉRIQUE 0,5 mmol/mL - DOTAREM 0,5 mmol/mL, solution injectable en seringue pré-remplie	63807217	1	3
 1401	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 80 mg - EXFORGE 5 mg/80 mg, comprimé pelliculé	61695837	0	1
-1401	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 80 mg - EXFORGE 5 mg/80 mg, comprimé pelliculé	64731377	1	2
-1401	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 80 mg - EXFORGE 5 mg/80 mg, comprimé pelliculé	64535318	1	3
-1401	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 80 mg - EXFORGE 5 mg/80 mg, comprimé pelliculé	61556563	1	4
-1401	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 80 mg - EXFORGE 5 mg/80 mg, comprimé pelliculé	61740296	1	5
-1401	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 80 mg - EXFORGE 5 mg/80 mg, comprimé pelliculé	61074385	1	6
-1401	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 80 mg - EXFORGE 5 mg/80 mg, comprimé pelliculé	69786534	1	7
-1401	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 80 mg - EXFORGE 5 mg/80 mg, comprimé pelliculé	66061826	1	8
-1401	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 80 mg - EXFORGE 5 mg/80 mg, comprimé pelliculé	62126664	1	9
-1401	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 80 mg - EXFORGE 5 mg/80 mg, comprimé pelliculé	62641835	1	10
-1401	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 80 mg - EXFORGE 5 mg/80 mg, comprimé pelliculé	62302938	1	11
-1401	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 80 mg - EXFORGE 5 mg/80 mg, comprimé pelliculé	69930924	1	12
-1401	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 80 mg - EXFORGE 5 mg/80 mg, comprimé pelliculé	64957465	1	13
-1401	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 80 mg - EXFORGE 5 mg/80 mg, comprimé pelliculé	63621013	1	14
-1401	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 80 mg - EXFORGE 5 mg/80 mg, comprimé pelliculé	66479124	1	15
+1401	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 80 mg - EXFORGE 5 mg/80 mg, comprimé pelliculé	64535318	1	2
+1401	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 80 mg - EXFORGE 5 mg/80 mg, comprimé pelliculé	61556563	1	3
+1401	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 80 mg - EXFORGE 5 mg/80 mg, comprimé pelliculé	61740296	1	4
+1401	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 80 mg - EXFORGE 5 mg/80 mg, comprimé pelliculé	61074385	1	5
+1401	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 80 mg - EXFORGE 5 mg/80 mg, comprimé pelliculé	69786534	1	6
+1401	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 80 mg - EXFORGE 5 mg/80 mg, comprimé pelliculé	66061826	1	7
+1401	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 80 mg - EXFORGE 5 mg/80 mg, comprimé pelliculé	62126664	1	8
+1401	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 80 mg - EXFORGE 5 mg/80 mg, comprimé pelliculé	62641835	1	9
+1401	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 80 mg - EXFORGE 5 mg/80 mg, comprimé pelliculé	62302938	1	10
+1401	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 80 mg - EXFORGE 5 mg/80 mg, comprimé pelliculé	69930924	1	11
+1401	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 80 mg - EXFORGE 5 mg/80 mg, comprimé pelliculé	64957465	1	12
+1401	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 80 mg - EXFORGE 5 mg/80 mg, comprimé pelliculé	63621013	1	13
+1401	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 80 mg - EXFORGE 5 mg/80 mg, comprimé pelliculé	66479124	1	14
 1402	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 160 mg - EXFORGE 5 mg/160 mg, comprimé pelliculé	66996659	0	1
-1402	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 160 mg - EXFORGE 5 mg/160 mg, comprimé pelliculé	63723107	1	2
-1402	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 160 mg - EXFORGE 5 mg/160 mg, comprimé pelliculé	60478097	1	3
-1402	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 160 mg - EXFORGE 5 mg/160 mg, comprimé pelliculé	64727471	1	4
-1402	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 160 mg - EXFORGE 5 mg/160 mg, comprimé pelliculé	68278216	1	5
-1402	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 160 mg - EXFORGE 5 mg/160 mg, comprimé pelliculé	63133028	1	6
-1402	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 160 mg - EXFORGE 5 mg/160 mg, comprimé pelliculé	64065904	1	7
-1402	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 160 mg - EXFORGE 5 mg/160 mg, comprimé pelliculé	65876728	1	8
-1402	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 160 mg - EXFORGE 5 mg/160 mg, comprimé pelliculé	60037380	1	9
-1402	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 160 mg - EXFORGE 5 mg/160 mg, comprimé pelliculé	66160525	1	10
-1402	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 160 mg - EXFORGE 5 mg/160 mg, comprimé pelliculé	67818129	1	11
-1402	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 160 mg - EXFORGE 5 mg/160 mg, comprimé pelliculé	69498681	1	12
-1402	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 160 mg - EXFORGE 5 mg/160 mg, comprimé pelliculé	66024831	1	13
-1402	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 160 mg - EXFORGE 5 mg/160 mg, comprimé pelliculé	66593028	1	14
-1402	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 160 mg - EXFORGE 5 mg/160 mg, comprimé pelliculé	62034803	1	15
+1402	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 160 mg - EXFORGE 5 mg/160 mg, comprimé pelliculé	60478097	1	2
+1402	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 160 mg - EXFORGE 5 mg/160 mg, comprimé pelliculé	64727471	1	3
+1402	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 160 mg - EXFORGE 5 mg/160 mg, comprimé pelliculé	68278216	1	4
+1402	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 160 mg - EXFORGE 5 mg/160 mg, comprimé pelliculé	63133028	1	5
+1402	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 160 mg - EXFORGE 5 mg/160 mg, comprimé pelliculé	64065904	1	6
+1402	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 160 mg - EXFORGE 5 mg/160 mg, comprimé pelliculé	65876728	1	7
+1402	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 160 mg - EXFORGE 5 mg/160 mg, comprimé pelliculé	60037380	1	8
+1402	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 160 mg - EXFORGE 5 mg/160 mg, comprimé pelliculé	66160525	1	9
+1402	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 160 mg - EXFORGE 5 mg/160 mg, comprimé pelliculé	67818129	1	10
+1402	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 160 mg - EXFORGE 5 mg/160 mg, comprimé pelliculé	69498681	1	11
+1402	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 160 mg - EXFORGE 5 mg/160 mg, comprimé pelliculé	66024831	1	12
+1402	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 160 mg - EXFORGE 5 mg/160 mg, comprimé pelliculé	66593028	1	13
+1402	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 5 mg + VALSARTAN 160 mg - EXFORGE 5 mg/160 mg, comprimé pelliculé	62034803	1	14
 1403	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 10 mg + VALSARTAN 160 mg - EXFORGE 10 mg/160 mg, comprimé pelliculé	60058008	0	1
-1403	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 10 mg + VALSARTAN 160 mg - EXFORGE 10 mg/160 mg, comprimé pelliculé	60352006	1	2
-1403	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 10 mg + VALSARTAN 160 mg - EXFORGE 10 mg/160 mg, comprimé pelliculé	68806628	1	3
-1403	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 10 mg + VALSARTAN 160 mg - EXFORGE 10 mg/160 mg, comprimé pelliculé	69473009	1	4
-1403	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 10 mg + VALSARTAN 160 mg - EXFORGE 10 mg/160 mg, comprimé pelliculé	64389621	1	5
-1403	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 10 mg + VALSARTAN 160 mg - EXFORGE 10 mg/160 mg, comprimé pelliculé	63303822	1	6
-1403	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 10 mg + VALSARTAN 160 mg - EXFORGE 10 mg/160 mg, comprimé pelliculé	64930906	1	7
-1403	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 10 mg + VALSARTAN 160 mg - EXFORGE 10 mg/160 mg, comprimé pelliculé	63650876	1	8
-1403	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 10 mg + VALSARTAN 160 mg - EXFORGE 10 mg/160 mg, comprimé pelliculé	61007874	1	9
-1403	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 10 mg + VALSARTAN 160 mg - EXFORGE 10 mg/160 mg, comprimé pelliculé	60656799	1	10
-1403	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 10 mg + VALSARTAN 160 mg - EXFORGE 10 mg/160 mg, comprimé pelliculé	65265651	1	11
-1403	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 10 mg + VALSARTAN 160 mg - EXFORGE 10 mg/160 mg, comprimé pelliculé	68925283	1	12
-1403	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 10 mg + VALSARTAN 160 mg - EXFORGE 10 mg/160 mg, comprimé pelliculé	66171532	1	13
-1403	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 10 mg + VALSARTAN 160 mg - EXFORGE 10 mg/160 mg, comprimé pelliculé	68307397	1	14
-1403	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 10 mg + VALSARTAN 160 mg - EXFORGE 10 mg/160 mg, comprimé pelliculé	62852405	1	15
+1403	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 10 mg + VALSARTAN 160 mg - EXFORGE 10 mg/160 mg, comprimé pelliculé	68806628	1	2
+1403	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 10 mg + VALSARTAN 160 mg - EXFORGE 10 mg/160 mg, comprimé pelliculé	69473009	1	3
+1403	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 10 mg + VALSARTAN 160 mg - EXFORGE 10 mg/160 mg, comprimé pelliculé	64389621	1	4
+1403	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 10 mg + VALSARTAN 160 mg - EXFORGE 10 mg/160 mg, comprimé pelliculé	63303822	1	5
+1403	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 10 mg + VALSARTAN 160 mg - EXFORGE 10 mg/160 mg, comprimé pelliculé	64930906	1	6
+1403	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 10 mg + VALSARTAN 160 mg - EXFORGE 10 mg/160 mg, comprimé pelliculé	63650876	1	7
+1403	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 10 mg + VALSARTAN 160 mg - EXFORGE 10 mg/160 mg, comprimé pelliculé	61007874	1	8
+1403	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 10 mg + VALSARTAN 160 mg - EXFORGE 10 mg/160 mg, comprimé pelliculé	60656799	1	9
+1403	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 10 mg + VALSARTAN 160 mg - EXFORGE 10 mg/160 mg, comprimé pelliculé	65265651	1	10
+1403	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 10 mg + VALSARTAN 160 mg - EXFORGE 10 mg/160 mg, comprimé pelliculé	68925283	1	11
+1403	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 10 mg + VALSARTAN 160 mg - EXFORGE 10 mg/160 mg, comprimé pelliculé	66171532	1	12
+1403	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 10 mg + VALSARTAN 160 mg - EXFORGE 10 mg/160 mg, comprimé pelliculé	68307397	1	13
+1403	AMLODIPINE (BESILATE D') équivalant à AMLODIPINE 10 mg + VALSARTAN 160 mg - EXFORGE 10 mg/160 mg, comprimé pelliculé	62852405	1	14
 1404	BISACODYL 5 mg - DULCOLAX 5 mg, comprimé enrobé gastro-résistant	65323898	0	1
 1404	BISACODYL 5 mg - DULCOLAX 5 mg, comprimé enrobé gastro-résistant	66092871	1	2
 1404	BISACODYL 5 mg - DULCOLAX 5 mg, comprimé enrobé gastro-résistant	65267855	1	3
@@ -8297,8 +8238,7 @@
 1484	APREPITANT 125 mg - EMEND 125 mg, gélule	63340856	1	4
 1484	APREPITANT 125 mg - EMEND 125 mg, gélule	69018157	1	5
 1484	APREPITANT 125 mg - EMEND 125 mg, gélule	67913043	1	6
-1484	APREPITANT 125 mg - EMEND 125 mg, gélule	64986762	1	7
-1484	APREPITANT 125 mg - EMEND 125 mg, gélule	68521796	1	8
+1484	APREPITANT 125 mg - EMEND 125 mg, gélule	68521796	1	7
 1485	APREPITANT 125 mg et APREPITANT 80 mg- EMEND 125 mg, gélule et EMEND 80 mg, gélule	66824150	0	1
 1485	APREPITANT 125 mg et APREPITANT 80 mg- EMEND 125 mg, gélule et EMEND 80 mg, gélule	63439854	1	2
 1485	APREPITANT 125 mg et APREPITANT 80 mg- EMEND 125 mg, gélule et EMEND 80 mg, gélule	63703396	1	3
@@ -8397,108 +8337,94 @@
 1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	66558027	1	2
 1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	68493610	1	3
 1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	62215294	1	4
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	66028096	1	5
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	61686293	1	6
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	67336111	1	7
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	67365426	1	8
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	68529622	1	9
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	69763980	1	10
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	65265249	1	11
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	62835911	1	12
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	68854651	1	13
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	69676276	1	14
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	62879701	1	15
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	61332572	1	16
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	63164194	1	17
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	63348326	1	18
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	64035163	1	19
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	66499276	1	20
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	64834530	1	21
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	60713346	1	22
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	69315692	1	23
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	66394147	1	24
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	62414937	1	25
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	60283503	1	26
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	64726750	1	27
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	61456812	1	28
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	64140958	1	29
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	61427091	1	30
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	60984568	1	31
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	69578704	1	32
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	63038441	1	33
-1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	60556471	1	34
+1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	61686293	1	5
+1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	67336111	1	6
+1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	68529622	1	7
+1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	69763980	1	8
+1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	65265249	1	9
+1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	62835911	1	10
+1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	68854651	1	11
+1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	69676276	1	12
+1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	62879701	1	13
+1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	61332572	1	14
+1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	63164194	1	15
+1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	63348326	1	16
+1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	66499276	1	17
+1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	64834530	1	18
+1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	60713346	1	19
+1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	69315692	1	20
+1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	66394147	1	21
+1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	62414937	1	22
+1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	64726750	1	23
+1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	61456812	1	24
+1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	64140958	1	25
+1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	61427091	1	26
+1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	60984568	1	27
+1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	69578704	1	28
+1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	63038441	1	29
+1497	RIVAROXABAN 10 mg - XARELTO 10 mg, comprimé pelliculé	60556471	1	30
 1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	69800507	0	1
 1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	62870887	1	2
 1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	68216702	1	3
 1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	60503910	1	4
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	60990578	1	5
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	62028686	1	6
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	66371376	1	7
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	61559431	1	8
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	68284105	1	9
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	60030820	1	10
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	61279276	1	11
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	68945706	1	12
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	67390194	1	13
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	69159528	1	14
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	68316841	1	15
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	62818552	1	16
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	60654442	1	17
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	63062798	1	18
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	63456736	1	19
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	62547236	1	20
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	60681998	1	21
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	63266612	1	22
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	64323144	1	23
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	68525086	1	24
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	63511428	1	25
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	68007909	1	26
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	61207298	1	27
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	66482647	1	28
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	69946889	1	29
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	63905526	1	30
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	63047383	1	31
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	64290203	1	32
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	67387262	1	33
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	63186536	1	34
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	67336588	1	35
-1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	66514529	1	36
+1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	62028686	1	5
+1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	66371376	1	6
+1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	68284105	1	7
+1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	60030820	1	8
+1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	61279276	1	9
+1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	68945706	1	10
+1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	67390194	1	11
+1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	69159528	1	12
+1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	68316841	1	13
+1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	62818552	1	14
+1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	60654442	1	15
+1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	63062798	1	16
+1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	63456736	1	17
+1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	60681998	1	18
+1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	63266612	1	19
+1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	64323144	1	20
+1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	68525086	1	21
+1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	63511428	1	22
+1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	68007909	1	23
+1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	66482647	1	24
+1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	69946889	1	25
+1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	63905526	1	26
+1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	63047383	1	27
+1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	64290203	1	28
+1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	67387262	1	29
+1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	63186536	1	30
+1498	RIVAROXABAN 15 mg - XARELTO 15 mg, comprimé pelliculé	66514529	1	31
 1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	67071218	0	1
 1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	69942499	1	2
 1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	64206365	1	3
 1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	60030090	1	4
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	63270009	1	5
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	61511422	1	6
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	64917652	1	7
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	66186541	1	8
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	69845566	1	9
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	63791581	1	10
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	62391627	1	11
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	66168372	1	12
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	65471562	1	13
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	69480480	1	14
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	60645518	1	15
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	66566935	1	16
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	65463487	1	17
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	69914749	1	18
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	60474483	1	19
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	66760445	1	20
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	65386133	1	21
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	69085227	1	22
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	68737840	1	23
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	66086174	1	24
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	61087482	1	25
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	64637636	1	26
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	62971772	1	27
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	65006093	1	28
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	64388170	1	29
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	63787298	1	30
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	66262569	1	31
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	61186021	1	32
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	68492743	1	33
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	64330217	1	34
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	60908257	1	35
-1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	66050790	1	36
+1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	61511422	1	5
+1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	64917652	1	6
+1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	69845566	1	7
+1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	63791581	1	8
+1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	62391627	1	9
+1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	66168372	1	10
+1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	65471562	1	11
+1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	69480480	1	12
+1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	60645518	1	13
+1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	66566935	1	14
+1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	65463487	1	15
+1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	69914749	1	16
+1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	60474483	1	17
+1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	65386133	1	18
+1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	69085227	1	19
+1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	68737840	1	20
+1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	66086174	1	21
+1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	61087482	1	22
+1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	64637636	1	23
+1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	65006093	1	24
+1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	64388170	1	25
+1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	63787298	1	26
+1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	66262569	1	27
+1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	61186021	1	28
+1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	68492743	1	29
+1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	64330217	1	30
+1499	RIVAROXABAN 20 mg - XARELTO 20 mg, comprimé pelliculé	66050790	1	31
 1500	SITAGLIPTINE (PHOSPHATE DE) MONOHYDRATE équivalant à SITAGLIPTINE 25 mg - SITAGLIPTINE (MALATE DE) équivalant à SITAGLIPTINE 25 mg - JANUVIA 25 mg, comprimé pelliculé	68501719	0	1
 1500	SITAGLIPTINE (PHOSPHATE DE) MONOHYDRATE équivalant à SITAGLIPTINE 25 mg - SITAGLIPTINE (MALATE DE) équivalant à SITAGLIPTINE 25 mg - JANUVIA 25 mg, comprimé pelliculé	68706880	1	2
 1500	SITAGLIPTINE (PHOSPHATE DE) MONOHYDRATE équivalant à SITAGLIPTINE 25 mg - SITAGLIPTINE (MALATE DE) équivalant à SITAGLIPTINE 25 mg - JANUVIA 25 mg, comprimé pelliculé	68707174	1	3
@@ -8788,15 +8714,14 @@
 1557	RIVAROXABAN 15 mg + 20 mg - XARELTO 15 mg + 20 mg, comprimé pelliculé	60393661	0	1
 1557	RIVAROXABAN 15 mg + 20 mg - XARELTO 15 mg + 20 mg, comprimé pelliculé	67310892	1	2
 1557	RIVAROXABAN 15 mg + 20 mg - XARELTO 15 mg + 20 mg, comprimé pelliculé	63558189	1	3
-1557	RIVAROXABAN 15 mg + 20 mg - XARELTO 15 mg + 20 mg, comprimé pelliculé	68220832	1	4
-1557	RIVAROXABAN 15 mg + 20 mg - XARELTO 15 mg + 20 mg, comprimé pelliculé	65180635	1	5
-1557	RIVAROXABAN 15 mg + 20 mg - XARELTO 15 mg + 20 mg, comprimé pelliculé	65946297	1	6
-1557	RIVAROXABAN 15 mg + 20 mg - XARELTO 15 mg + 20 mg, comprimé pelliculé	65132836	1	7
-1557	RIVAROXABAN 15 mg + 20 mg - XARELTO 15 mg + 20 mg, comprimé pelliculé	64284168	1	8
-1557	RIVAROXABAN 15 mg + 20 mg - XARELTO 15 mg + 20 mg, comprimé pelliculé	62858536	1	9
-1557	RIVAROXABAN 15 mg + 20 mg - XARELTO 15 mg + 20 mg, comprimé pelliculé	67343091	1	10
-1557	RIVAROXABAN 15 mg + 20 mg - XARELTO 15 mg + 20 mg, comprimé pelliculé	63994126	1	11
-1557	RIVAROXABAN 15 mg + 20 mg - XARELTO 15 mg + 20 mg, comprimé pelliculé	61711184	1	12
+1557	RIVAROXABAN 15 mg + 20 mg - XARELTO 15 mg + 20 mg, comprimé pelliculé	65180635	1	4
+1557	RIVAROXABAN 15 mg + 20 mg - XARELTO 15 mg + 20 mg, comprimé pelliculé	65946297	1	5
+1557	RIVAROXABAN 15 mg + 20 mg - XARELTO 15 mg + 20 mg, comprimé pelliculé	65132836	1	6
+1557	RIVAROXABAN 15 mg + 20 mg - XARELTO 15 mg + 20 mg, comprimé pelliculé	64284168	1	7
+1557	RIVAROXABAN 15 mg + 20 mg - XARELTO 15 mg + 20 mg, comprimé pelliculé	62858536	1	8
+1557	RIVAROXABAN 15 mg + 20 mg - XARELTO 15 mg + 20 mg, comprimé pelliculé	67343091	1	9
+1557	RIVAROXABAN 15 mg + 20 mg - XARELTO 15 mg + 20 mg, comprimé pelliculé	63994126	1	10
+1557	RIVAROXABAN 15 mg + 20 mg - XARELTO 15 mg + 20 mg, comprimé pelliculé	61711184	1	11
 1558	TOBRAMYCINE 3 mg/mL + DEXAMETHASONE 1 mg/mL - TOBRADEX, collyre en suspension	66302120	0	1
 1558	TOBRAMYCINE 3 mg/mL + DEXAMETHASONE 1 mg/mL - TOBRADEX, collyre en suspension	66581684	1	2
 1559	ZOPICLONE 3,75 mg - IMOVANE 3,75 mg, comprimé pelliculé	61435939	0	1
@@ -8817,9 +8742,7 @@
 1565	EVEROLIMUS 0,5 mg - CERTICAN 0,5 mg, comprimé	60658711	0	1
 1566	EVEROLIMUS 0,75 mg - CERTICAN 0,75 mg, comprimé	60298932	0	1
 1567	CHLORURE DE POTASSIUM 0,15 g pour 100 mL  + GLUCOSE (MONOHYDRATE) équivalant à GLUCOSE 5 g pour 100 mL - CHLORURE DE POTASSIUM 0,15 % ET GLUCOSE 5 % VIAFLO, solution pour perfusion	66270295	0	1
-1567	CHLORURE DE POTASSIUM 0,15 g pour 100 mL  + GLUCOSE (MONOHYDRATE) équivalant à GLUCOSE 5 g pour 100 mL - CHLORURE DE POTASSIUM 0,15 % ET GLUCOSE 5 % VIAFLO, solution pour perfusion	61004305	1	2
 1568	CHLORURE DE POTASSIUM 0,3 g pour 100 mL  + GLUCOSE (MONOHYDRATE) équivalant à GLUCOSE 5 g pour 100 mL - CHLORURE DE POTASSIUM 0,3 % ET GLUCOSE 5 % VIAFLO, solution pour perfusion	66138735	0	1
-1568	CHLORURE DE POTASSIUM 0,3 g pour 100 mL  + GLUCOSE (MONOHYDRATE) équivalant à GLUCOSE 5 g pour 100 mL - CHLORURE DE POTASSIUM 0,3 % ET GLUCOSE 5 % VIAFLO, solution pour perfusion	65149198	1	2
 1569	DEXMEDETOMIDINE (CHLORHYDRATE DE) équivalant à DEXMEDETOMIDINE 100 microgrammes pour 1 mL - DEXDOR 100 microgrammes/ml, solution à diluer pour perfusion	64634939	0	1
 1569	DEXMEDETOMIDINE (CHLORHYDRATE DE) équivalant à DEXMEDETOMIDINE 100 microgrammes pour 1 mL - DEXDOR 100 microgrammes/ml, solution à diluer pour perfusion	66694664	1	2
 1569	DEXMEDETOMIDINE (CHLORHYDRATE DE) équivalant à DEXMEDETOMIDINE 100 microgrammes pour 1 mL - DEXDOR 100 microgrammes/ml, solution à diluer pour perfusion	64111166	1	3
@@ -9121,18 +9044,17 @@
 1649	RIVAROXABAN 2,5 mg - XARELTO 2,5 mg, comprimé pelliculé	63415127	0	1
 1649	RIVAROXABAN 2,5 mg - XARELTO 2,5 mg, comprimé pelliculé	64711378	1	2
 1649	RIVAROXABAN 2,5 mg - XARELTO 2,5 mg, comprimé pelliculé	62887146	1	3
-1649	RIVAROXABAN 2,5 mg - XARELTO 2,5 mg, comprimé pelliculé	61708291	1	4
-1649	RIVAROXABAN 2,5 mg - XARELTO 2,5 mg, comprimé pelliculé	67244182	1	5
-1649	RIVAROXABAN 2,5 mg - XARELTO 2,5 mg, comprimé pelliculé	60112872	1	6
-1649	RIVAROXABAN 2,5 mg - XARELTO 2,5 mg, comprimé pelliculé	65888449	1	7
-1649	RIVAROXABAN 2,5 mg - XARELTO 2,5 mg, comprimé pelliculé	65562268	1	8
-1649	RIVAROXABAN 2,5 mg - XARELTO 2,5 mg, comprimé pelliculé	63667911	1	9
-1649	RIVAROXABAN 2,5 mg - XARELTO 2,5 mg, comprimé pelliculé	62321461	1	10
-1649	RIVAROXABAN 2,5 mg - XARELTO 2,5 mg, comprimé pelliculé	64686359	1	11
-1649	RIVAROXABAN 2,5 mg - XARELTO 2,5 mg, comprimé pelliculé	63369669	1	12
-1649	RIVAROXABAN 2,5 mg - XARELTO 2,5 mg, comprimé pelliculé	62533076	1	13
-1649	RIVAROXABAN 2,5 mg - XARELTO 2,5 mg, comprimé pelliculé	66596939	1	14
-1649	RIVAROXABAN 2,5 mg - XARELTO 2,5 mg, comprimé pelliculé	60378887	1	15
+1649	RIVAROXABAN 2,5 mg - XARELTO 2,5 mg, comprimé pelliculé	67244182	1	4
+1649	RIVAROXABAN 2,5 mg - XARELTO 2,5 mg, comprimé pelliculé	60112872	1	5
+1649	RIVAROXABAN 2,5 mg - XARELTO 2,5 mg, comprimé pelliculé	65888449	1	6
+1649	RIVAROXABAN 2,5 mg - XARELTO 2,5 mg, comprimé pelliculé	65562268	1	7
+1649	RIVAROXABAN 2,5 mg - XARELTO 2,5 mg, comprimé pelliculé	63667911	1	8
+1649	RIVAROXABAN 2,5 mg - XARELTO 2,5 mg, comprimé pelliculé	62321461	1	9
+1649	RIVAROXABAN 2,5 mg - XARELTO 2,5 mg, comprimé pelliculé	64686359	1	10
+1649	RIVAROXABAN 2,5 mg - XARELTO 2,5 mg, comprimé pelliculé	63369669	1	11
+1649	RIVAROXABAN 2,5 mg - XARELTO 2,5 mg, comprimé pelliculé	62533076	1	12
+1649	RIVAROXABAN 2,5 mg - XARELTO 2,5 mg, comprimé pelliculé	66596939	1	13
+1649	RIVAROXABAN 2,5 mg - XARELTO 2,5 mg, comprimé pelliculé	60378887	1	14
 1650	ULIPRISTAL (ACETATE D') 5 mg - ESMYA 5 mg, comprimé	60529816	0	1
 1651	ARSENIC TRIOXIDE 1 mg/mL - TRISENOX 1 mg/mL, solution à diluer pour perfusion	62253245	0	1
 1651	ARSENIC TRIOXIDE 1 mg/mL - TRISENOX 1 mg/mL, solution à diluer pour perfusion	64755271	1	2
@@ -9276,8 +9198,10 @@
 1691	POSACONAZOLE 100 mg - NOXAFIL 100 mg, comprimé gastro-résistant	69380042	0	1
 1691	POSACONAZOLE 100 mg - NOXAFIL 100 mg, comprimé gastro-résistant	64512668	1	2
 1691	POSACONAZOLE 100 mg - NOXAFIL 100 mg, comprimé gastro-résistant	67433172	1	3
-1691	POSACONAZOLE 100 mg - NOXAFIL 100 mg, comprimé gastro-résistant	65381200	1	4
-1691	POSACONAZOLE 100 mg - NOXAFIL 100 mg, comprimé gastro-résistant	63689562	1	5
+1691	POSACONAZOLE 100 mg - NOXAFIL 100 mg, comprimé gastro-résistant	62595551	1	4
+1691	POSACONAZOLE 100 mg - NOXAFIL 100 mg, comprimé gastro-résistant	67631542	1	5
+1691	POSACONAZOLE 100 mg - NOXAFIL 100 mg, comprimé gastro-résistant	65381200	1	6
+1691	POSACONAZOLE 100 mg - NOXAFIL 100 mg, comprimé gastro-résistant	63689562	1	7
 1692	RACÉCADOTRIL 10 mg pour un sachet- TIORFAN 10 mg NOURRISSONS, poudre orale en sachet-dose	62804360	0	1
 1692	RACÉCADOTRIL 10 mg pour un sachet- TIORFAN 10 mg NOURRISSONS, poudre orale en sachet-dose	68503022	1	2
 1692	RACÉCADOTRIL 10 mg pour un sachet- TIORFAN 10 mg NOURRISSONS, poudre orale en sachet-dose	63489469	1	3
@@ -9388,17 +9312,16 @@
 1712	APIXABAN 2,5 mg - ELIQUIS 2,5 mg, comprimé pelliculé	61417058	1	16
 1712	APIXABAN 2,5 mg - ELIQUIS 2,5 mg, comprimé pelliculé	67288677	1	17
 1712	APIXABAN 2,5 mg - ELIQUIS 2,5 mg, comprimé pelliculé	67014391	1	18
-1712	APIXABAN 2,5 mg - ELIQUIS 2,5 mg, comprimé pelliculé	68551985	1	19
-1712	APIXABAN 2,5 mg - ELIQUIS 2,5 mg, comprimé pelliculé	64927333	1	20
-1712	APIXABAN 2,5 mg - ELIQUIS 2,5 mg, comprimé pelliculé	63022184	1	21
-1712	APIXABAN 2,5 mg - ELIQUIS 2,5 mg, comprimé pelliculé	66265704	1	22
-1712	APIXABAN 2,5 mg - ELIQUIS 2,5 mg, comprimé pelliculé	62741440	1	23
-1712	APIXABAN 2,5 mg - ELIQUIS 2,5 mg, comprimé pelliculé	61756553	1	24
-1712	APIXABAN 2,5 mg - ELIQUIS 2,5 mg, comprimé pelliculé	60150773	1	25
-1712	APIXABAN 2,5 mg - ELIQUIS 2,5 mg, comprimé pelliculé	62370394	1	26
-1712	APIXABAN 2,5 mg - ELIQUIS 2,5 mg, comprimé pelliculé	61960157	1	27
-1712	APIXABAN 2,5 mg - ELIQUIS 2,5 mg, comprimé pelliculé	66347891	1	28
-1712	APIXABAN 2,5 mg - ELIQUIS 2,5 mg, comprimé pelliculé	69927173	1	29
+1712	APIXABAN 2,5 mg - ELIQUIS 2,5 mg, comprimé pelliculé	64927333	1	19
+1712	APIXABAN 2,5 mg - ELIQUIS 2,5 mg, comprimé pelliculé	63022184	1	20
+1712	APIXABAN 2,5 mg - ELIQUIS 2,5 mg, comprimé pelliculé	66265704	1	21
+1712	APIXABAN 2,5 mg - ELIQUIS 2,5 mg, comprimé pelliculé	62741440	1	22
+1712	APIXABAN 2,5 mg - ELIQUIS 2,5 mg, comprimé pelliculé	61756553	1	23
+1712	APIXABAN 2,5 mg - ELIQUIS 2,5 mg, comprimé pelliculé	60150773	1	24
+1712	APIXABAN 2,5 mg - ELIQUIS 2,5 mg, comprimé pelliculé	62370394	1	25
+1712	APIXABAN 2,5 mg - ELIQUIS 2,5 mg, comprimé pelliculé	61960157	1	26
+1712	APIXABAN 2,5 mg - ELIQUIS 2,5 mg, comprimé pelliculé	66347891	1	27
+1712	APIXABAN 2,5 mg - ELIQUIS 2,5 mg, comprimé pelliculé	69927173	1	28
 1713	APIXABAN 5 mg - ELIQUIS 5 mg, comprimé pelliculé	61902218	0	1
 1713	APIXABAN 5 mg - ELIQUIS 5 mg, comprimé pelliculé	62613145	1	2
 1713	APIXABAN 5 mg - ELIQUIS 5 mg, comprimé pelliculé	63710907	1	3
@@ -9417,17 +9340,16 @@
 1713	APIXABAN 5 mg - ELIQUIS 5 mg, comprimé pelliculé	65445674	1	16
 1713	APIXABAN 5 mg - ELIQUIS 5 mg, comprimé pelliculé	60290298	1	17
 1713	APIXABAN 5 mg - ELIQUIS 5 mg, comprimé pelliculé	68309786	1	18
-1713	APIXABAN 5 mg - ELIQUIS 5 mg, comprimé pelliculé	60512343	1	19
-1713	APIXABAN 5 mg - ELIQUIS 5 mg, comprimé pelliculé	65619527	1	20
-1713	APIXABAN 5 mg - ELIQUIS 5 mg, comprimé pelliculé	61950693	1	21
-1713	APIXABAN 5 mg - ELIQUIS 5 mg, comprimé pelliculé	60292705	1	22
-1713	APIXABAN 5 mg - ELIQUIS 5 mg, comprimé pelliculé	65302295	1	23
-1713	APIXABAN 5 mg - ELIQUIS 5 mg, comprimé pelliculé	67090688	1	24
-1713	APIXABAN 5 mg - ELIQUIS 5 mg, comprimé pelliculé	63536890	1	25
-1713	APIXABAN 5 mg - ELIQUIS 5 mg, comprimé pelliculé	60339261	1	26
-1713	APIXABAN 5 mg - ELIQUIS 5 mg, comprimé pelliculé	65795393	1	27
-1713	APIXABAN 5 mg - ELIQUIS 5 mg, comprimé pelliculé	61923397	1	28
-1713	APIXABAN 5 mg - ELIQUIS 5 mg, comprimé pelliculé	61434214	1	29
+1713	APIXABAN 5 mg - ELIQUIS 5 mg, comprimé pelliculé	65619527	1	19
+1713	APIXABAN 5 mg - ELIQUIS 5 mg, comprimé pelliculé	61950693	1	20
+1713	APIXABAN 5 mg - ELIQUIS 5 mg, comprimé pelliculé	60292705	1	21
+1713	APIXABAN 5 mg - ELIQUIS 5 mg, comprimé pelliculé	65302295	1	22
+1713	APIXABAN 5 mg - ELIQUIS 5 mg, comprimé pelliculé	67090688	1	23
+1713	APIXABAN 5 mg - ELIQUIS 5 mg, comprimé pelliculé	63536890	1	24
+1713	APIXABAN 5 mg - ELIQUIS 5 mg, comprimé pelliculé	60339261	1	25
+1713	APIXABAN 5 mg - ELIQUIS 5 mg, comprimé pelliculé	65795393	1	26
+1713	APIXABAN 5 mg - ELIQUIS 5 mg, comprimé pelliculé	61923397	1	27
+1713	APIXABAN 5 mg - ELIQUIS 5 mg, comprimé pelliculé	61434214	1	28
 1714	DABIGATRAN ETEXILATE (MESILATE DE) équivalant à  DABIGATRAN ETEXILATE 110 mg - PRADAXA 110 mg, gélule	65570603	0	1
 1714	DABIGATRAN ETEXILATE (MESILATE DE) équivalant à  DABIGATRAN ETEXILATE 110 mg - PRADAXA 110 mg, gélule	60106104	1	2
 1714	DABIGATRAN ETEXILATE (MESILATE DE) équivalant à  DABIGATRAN ETEXILATE 110 mg - PRADAXA 110 mg, gélule	60292648	1	3
@@ -9815,14 +9737,15 @@
 1798	SUGAMMADEX SODIQUE équivalant à SUGAMMADEX 100 mg/mL - BRIDION 100 mg/ml, solution injectable	65890400	1	10
 1798	SUGAMMADEX SODIQUE équivalant à SUGAMMADEX 100 mg/mL - BRIDION 100 mg/ml, solution injectable	60822363	1	11
 1798	SUGAMMADEX SODIQUE équivalant à SUGAMMADEX 100 mg/mL - BRIDION 100 mg/ml, solution injectable	64714680	1	12
-1798	SUGAMMADEX SODIQUE équivalant à SUGAMMADEX 100 mg/mL - BRIDION 100 mg/ml, solution injectable	66742326	1	13
-1798	SUGAMMADEX SODIQUE équivalant à SUGAMMADEX 100 mg/mL - BRIDION 100 mg/ml, solution injectable	68011619	1	14
-1798	SUGAMMADEX SODIQUE équivalant à SUGAMMADEX 100 mg/mL - BRIDION 100 mg/ml, solution injectable	60929148	1	15
-1798	SUGAMMADEX SODIQUE équivalant à SUGAMMADEX 100 mg/mL - BRIDION 100 mg/ml, solution injectable	64164546	1	16
-1798	SUGAMMADEX SODIQUE équivalant à SUGAMMADEX 100 mg/mL - BRIDION 100 mg/ml, solution injectable	60488262	1	17
-1798	SUGAMMADEX SODIQUE équivalant à SUGAMMADEX 100 mg/mL - BRIDION 100 mg/ml, solution injectable	62639211	1	18
-1798	SUGAMMADEX SODIQUE équivalant à SUGAMMADEX 100 mg/mL - BRIDION 100 mg/ml, solution injectable	69533118	1	19
-1798	SUGAMMADEX SODIQUE équivalant à SUGAMMADEX 100 mg/mL - BRIDION 100 mg/ml, solution injectable	68633806	1	20
+1798	SUGAMMADEX SODIQUE équivalant à SUGAMMADEX 100 mg/mL - BRIDION 100 mg/ml, solution injectable	65180083	1	13
+1798	SUGAMMADEX SODIQUE équivalant à SUGAMMADEX 100 mg/mL - BRIDION 100 mg/ml, solution injectable	66742326	1	14
+1798	SUGAMMADEX SODIQUE équivalant à SUGAMMADEX 100 mg/mL - BRIDION 100 mg/ml, solution injectable	68011619	1	15
+1798	SUGAMMADEX SODIQUE équivalant à SUGAMMADEX 100 mg/mL - BRIDION 100 mg/ml, solution injectable	60929148	1	16
+1798	SUGAMMADEX SODIQUE équivalant à SUGAMMADEX 100 mg/mL - BRIDION 100 mg/ml, solution injectable	64164546	1	17
+1798	SUGAMMADEX SODIQUE équivalant à SUGAMMADEX 100 mg/mL - BRIDION 100 mg/ml, solution injectable	60488262	1	18
+1798	SUGAMMADEX SODIQUE équivalant à SUGAMMADEX 100 mg/mL - BRIDION 100 mg/ml, solution injectable	62639211	1	19
+1798	SUGAMMADEX SODIQUE équivalant à SUGAMMADEX 100 mg/mL - BRIDION 100 mg/ml, solution injectable	69533118	1	20
+1798	SUGAMMADEX SODIQUE équivalant à SUGAMMADEX 100 mg/mL - BRIDION 100 mg/ml, solution injectable	68633806	1	21
 1799	ESMOLOL (CHLORHYDRATE D') 10mg/mL - BREVIBLOC 10 mg/ml, solution pour perfusion	61177887	0	1
 1799	ESMOLOL (CHLORHYDRATE D') 10mg/mL - BREVIBLOC 10 mg/ml, solution pour perfusion	64343150	1	2
 1800	IBUPROFENE 400 mg - ADVILCAPS 400 mg, capsule molle	61959735	0	1
@@ -9934,12 +9857,12 @@
 1828	PAZOPANIB (CHLORHYDRATE DE) équivalant à PAZOPANIB 400 mg - VOTRIENT 400 mg, comprimé pelliculé	65056235	1	6
 1828	PAZOPANIB (CHLORHYDRATE DE) équivalant à PAZOPANIB 400 mg - VOTRIENT 400 mg, comprimé pelliculé	62086522	1	7
 1829	NÉFOPAM (CHLORHYDRATE DE) - ACUPAN, comprimé	68943687	0	1
-1829	NÉFOPAM (CHLORHYDRATE DE) - ACUPAN, comprimé	60690794	1	2
-1829	NÉFOPAM (CHLORHYDRATE DE) - ACUPAN, comprimé	66810193	1	3
-1829	NÉFOPAM (CHLORHYDRATE DE) - ACUPAN, comprimé	62781958	1	4
+1829	NÉFOPAM (CHLORHYDRATE DE) - ACUPAN, comprimé	66810193	1	2
+1829	NÉFOPAM (CHLORHYDRATE DE) - ACUPAN, comprimé	62781958	1	3
+1829	NÉFOPAM (CHLORHYDRATE DE) - ACUPAN, comprimé	60601468	1	4
 1829	NÉFOPAM (CHLORHYDRATE DE) - ACUPAN, comprimé	67731101	1	5
-1829	NÉFOPAM (CHLORHYDRATE DE) - ACUPAN, comprimé	60601468	1	6
-1829	NÉFOPAM (CHLORHYDRATE DE) - ACUPAN, comprimé	67342153	1	7
+1829	NÉFOPAM (CHLORHYDRATE DE) - ACUPAN, comprimé	67342153	1	6
+1829	NÉFOPAM (CHLORHYDRATE DE) - ACUPAN, comprimé	60690794	1	7
 1829	NÉFOPAM (CHLORHYDRATE DE) - ACUPAN, comprimé	67212932	1	8
 1830	FUMARATE DE DIMETHYLE 120 mg - TECFIDERA 120 mg, gélule gastro-résistante	63597651	0	1
 1830	FUMARATE DE DIMETHYLE 120 mg - TECFIDERA 120 mg, gélule gastro-résistante	67978055	1	2
@@ -10010,16 +9933,17 @@
 1851	TERIFLUNOMIDE 14 mg - AUBAGIO 14 mg, comprimé pelliculé	65269094	1	5
 1851	TERIFLUNOMIDE 14 mg - AUBAGIO 14 mg, comprimé pelliculé	66578962	1	6
 1851	TERIFLUNOMIDE 14 mg - AUBAGIO 14 mg, comprimé pelliculé	63297935	1	7
-1851	TERIFLUNOMIDE 14 mg - AUBAGIO 14 mg, comprimé pelliculé	63926997	1	8
-1851	TERIFLUNOMIDE 14 mg - AUBAGIO 14 mg, comprimé pelliculé	64661523	1	9
-1851	TERIFLUNOMIDE 14 mg - AUBAGIO 14 mg, comprimé pelliculé	62360400	1	10
-1851	TERIFLUNOMIDE 14 mg - AUBAGIO 14 mg, comprimé pelliculé	64015157	1	11
-1851	TERIFLUNOMIDE 14 mg - AUBAGIO 14 mg, comprimé pelliculé	62713761	1	12
-1851	TERIFLUNOMIDE 14 mg - AUBAGIO 14 mg, comprimé pelliculé	60448937	1	13
-1851	TERIFLUNOMIDE 14 mg - AUBAGIO 14 mg, comprimé pelliculé	67366026	1	14
-1851	TERIFLUNOMIDE 14 mg - AUBAGIO 14 mg, comprimé pelliculé	61921122	1	15
-1851	TERIFLUNOMIDE 14 mg - AUBAGIO 14 mg, comprimé pelliculé	67129447	1	16
-1851	TERIFLUNOMIDE 14 mg - AUBAGIO 14 mg, comprimé pelliculé	60399504	1	17
+1851	TERIFLUNOMIDE 14 mg - AUBAGIO 14 mg, comprimé pelliculé	65249864	1	8
+1851	TERIFLUNOMIDE 14 mg - AUBAGIO 14 mg, comprimé pelliculé	63926997	1	9
+1851	TERIFLUNOMIDE 14 mg - AUBAGIO 14 mg, comprimé pelliculé	64661523	1	10
+1851	TERIFLUNOMIDE 14 mg - AUBAGIO 14 mg, comprimé pelliculé	62360400	1	11
+1851	TERIFLUNOMIDE 14 mg - AUBAGIO 14 mg, comprimé pelliculé	64015157	1	12
+1851	TERIFLUNOMIDE 14 mg - AUBAGIO 14 mg, comprimé pelliculé	62713761	1	13
+1851	TERIFLUNOMIDE 14 mg - AUBAGIO 14 mg, comprimé pelliculé	60448937	1	14
+1851	TERIFLUNOMIDE 14 mg - AUBAGIO 14 mg, comprimé pelliculé	67366026	1	15
+1851	TERIFLUNOMIDE 14 mg - AUBAGIO 14 mg, comprimé pelliculé	61921122	1	16
+1851	TERIFLUNOMIDE 14 mg - AUBAGIO 14 mg, comprimé pelliculé	67129447	1	17
+1851	TERIFLUNOMIDE 14 mg - AUBAGIO 14 mg, comprimé pelliculé	60399504	1	18
 1852	FOSPHENYTOINE SODIQUE 75 mg/ml - PRODILANTIN 75 mg/ml, solution à diluer pour perfusion/solution injectable	60771794	0	1
 1852	FOSPHENYTOINE SODIQUE 75 mg/ml - PRODILANTIN 75 mg/ml, solution à diluer pour perfusion/solution injectable	63604067	1	2
 1853	IBUPROFENE 400 mg - NUROFENCAPS 400 mg, capsule molle	61471853	0	1
@@ -10100,7 +10024,8 @@
 1871	DIGOXINE 0,125 mg - HEMIGOXINE NATIVELLE 0,125 mg, comprimé	63593820	0	1
 1871	DIGOXINE 0,125 mg - HEMIGOXINE NATIVELLE 0,125 mg, comprimé	67008602	1	2
 1873	ESOMEPRAZOLE MAGNÉSIUM DIHYDRATÉ équivalent à ESOMEPRAZOLE 10 mg - INEXIUM 10 mg, granulés pour suspension buvable gastro-résistante en sachet	63451237	0	1
-1873	ESOMEPRAZOLE MAGNÉSIUM DIHYDRATÉ équivalent à ESOMEPRAZOLE 10 mg - INEXIUM 10 mg, granulés pour suspension buvable gastro-résistante en sachet	61578855	1	2
+1873	ESOMEPRAZOLE MAGNÉSIUM DIHYDRATÉ équivalent à ESOMEPRAZOLE 10 mg - INEXIUM 10 mg, granulés pour suspension buvable gastro-résistante en sachet	62013766	1	2
+1873	ESOMEPRAZOLE MAGNÉSIUM DIHYDRATÉ équivalent à ESOMEPRAZOLE 10 mg - INEXIUM 10 mg, granulés pour suspension buvable gastro-résistante en sachet	61578855	1	3
 1874	ENZALUTAMIDE 40 mg - XTANDI 40 mg, comprimé pelliculé	64093355	0	1
 1874	ENZALUTAMIDE 40 mg - XTANDI 40 mg, comprimé pelliculé	60562944	1	2
 1874	ENZALUTAMIDE 40 mg - XTANDI 40 mg, comprimé pelliculé	62233837	1	3
@@ -10334,13 +10259,13 @@
 1908	APREMILAST 30 mg - OTEZLA 30 mg, comprimé pelliculé	64453547	1	4
 1908	APREMILAST 30 mg - OTEZLA 30 mg, comprimé pelliculé	65283496	1	5
 1908	APREMILAST 30 mg - OTEZLA 30 mg, comprimé pelliculé	68268364	1	6
-1908	APREMILAST 30 mg - OTEZLA 30 mg, comprimé pelliculé	60476089	1	7
-1908	APREMILAST 30 mg - OTEZLA 30 mg, comprimé pelliculé	66847195	1	8
-1908	APREMILAST 30 mg - OTEZLA 30 mg, comprimé pelliculé	64526486	1	9
-1908	APREMILAST 30 mg - OTEZLA 30 mg, comprimé pelliculé	63414317	1	10
-1908	APREMILAST 30 mg - OTEZLA 30 mg, comprimé pelliculé	64536690	1	11
-1908	APREMILAST 30 mg - OTEZLA 30 mg, comprimé pelliculé	67018308	1	12
-1908	APREMILAST 30 mg - OTEZLA 30 mg, comprimé pelliculé	63903703	1	13
+1908	APREMILAST 30 mg - OTEZLA 30 mg, comprimé pelliculé	66847195	1	7
+1908	APREMILAST 30 mg - OTEZLA 30 mg, comprimé pelliculé	64526486	1	8
+1908	APREMILAST 30 mg - OTEZLA 30 mg, comprimé pelliculé	63414317	1	9
+1908	APREMILAST 30 mg - OTEZLA 30 mg, comprimé pelliculé	64536690	1	10
+1908	APREMILAST 30 mg - OTEZLA 30 mg, comprimé pelliculé	67018308	1	11
+1908	APREMILAST 30 mg - OTEZLA 30 mg, comprimé pelliculé	63903703	1	12
+1908	APREMILAST 30 mg - OTEZLA 30 mg, comprimé pelliculé	60476089	1	13
 1909	DEGARELIX (ACETATE DE) équivalent à DEGARELIX 80 mg - FIRMAGON 80 mg, poudre et solvant pour solution injectable	63329030	0	1
 1909	DEGARELIX (ACETATE DE) équivalent à DEGARELIX 80 mg - FIRMAGON 80 mg, poudre et solvant pour solution injectable	65505947	1	2
 1910	DEGARELIX (ACETATE DE) équivalent à DEGARELIX 120 mg - FIRMAGON 120 mg, poudre et solvant pour solution injectable	69784330	0	1
@@ -10512,31 +10437,37 @@
 1946	AZACITIDINE 300 mg - ONUREG 300 mg, comprimé pelliculé	69313175	1	4
 1946	AZACITIDINE 300 mg - ONUREG 300 mg, comprimé pelliculé	60685199	1	5
 1947	DYDROGESTERONE 10 mg - DUPHASTON 10 mg, comprimé pelliculé	64866204	0	1
-1947	DYDROGESTERONE 10 mg - DUPHASTON 10 mg, comprimé pelliculé	63792943	1	2
+1947	DYDROGESTERONE 10 mg - DUPHASTON 10 mg, comprimé pelliculé	65635111	1	2
+1947	DYDROGESTERONE 10 mg - DUPHASTON 10 mg, comprimé pelliculé	63792943	1	3
 1948	RUFINAMIDE 40 mg/ml - INOVELON 40 mg/ml, suspension buvable	62205873	0	1
 1948	RUFINAMIDE 40 mg/ml - INOVELON 40 mg/ml, suspension buvable	65690524	1	2
 1949	BRIVARACETAM 10 mg - BRIVIACT 10 mg, comprimé pelliculé	64065772	0	1
-1949	BRIVARACETAM 10 mg - BRIVIACT 10 mg, comprimé pelliculé	63607323	1	2
-1949	BRIVARACETAM 10 mg - BRIVIACT 10 mg, comprimé pelliculé	69705308	1	3
+1949	BRIVARACETAM 10 mg - BRIVIACT 10 mg, comprimé pelliculé	69657190	1	2
+1949	BRIVARACETAM 10 mg - BRIVIACT 10 mg, comprimé pelliculé	63607323	1	3
+1949	BRIVARACETAM 10 mg - BRIVIACT 10 mg, comprimé pelliculé	69705308	1	4
 1950	BRIVARACETAM 25 mg - BRIVIACT 25 mg, comprimé pelliculé	64872342	0	1
-1950	BRIVARACETAM 25 mg - BRIVIACT 25 mg, comprimé pelliculé	65905806	1	2
-1950	BRIVARACETAM 25 mg - BRIVIACT 25 mg, comprimé pelliculé	64323258	1	3
-1950	BRIVARACETAM 25 mg - BRIVIACT 25 mg, comprimé pelliculé	67759008	1	4
-1950	BRIVARACETAM 25 mg - BRIVIACT 25 mg, comprimé pelliculé	63433082	1	5
+1950	BRIVARACETAM 25 mg - BRIVIACT 25 mg, comprimé pelliculé	62597545	1	2
+1950	BRIVARACETAM 25 mg - BRIVIACT 25 mg, comprimé pelliculé	65905806	1	3
+1950	BRIVARACETAM 25 mg - BRIVIACT 25 mg, comprimé pelliculé	64323258	1	4
+1950	BRIVARACETAM 25 mg - BRIVIACT 25 mg, comprimé pelliculé	67759008	1	5
+1950	BRIVARACETAM 25 mg - BRIVIACT 25 mg, comprimé pelliculé	63433082	1	6
 1951	BRIVARACETAM 50 mg - BRIVIACT 50 mg, comprimé pelliculé	64002423	0	1
-1951	BRIVARACETAM 50 mg - BRIVIACT 50 mg, comprimé pelliculé	66805189	1	2
-1951	BRIVARACETAM 50 mg - BRIVIACT 50 mg, comprimé pelliculé	61677497	1	3
-1951	BRIVARACETAM 50 mg - BRIVIACT 50 mg, comprimé pelliculé	63887786	1	4
-1951	BRIVARACETAM 50 mg - BRIVIACT 50 mg, comprimé pelliculé	65602410	1	5
+1951	BRIVARACETAM 50 mg - BRIVIACT 50 mg, comprimé pelliculé	62908697	1	2
+1951	BRIVARACETAM 50 mg - BRIVIACT 50 mg, comprimé pelliculé	66805189	1	3
+1951	BRIVARACETAM 50 mg - BRIVIACT 50 mg, comprimé pelliculé	61677497	1	4
+1951	BRIVARACETAM 50 mg - BRIVIACT 50 mg, comprimé pelliculé	63887786	1	5
+1951	BRIVARACETAM 50 mg - BRIVIACT 50 mg, comprimé pelliculé	65602410	1	6
 1952	BRIVARACETAM 75 mg - BRIVIACT 75 mg, comprimé pelliculé	65519142	0	1
-1952	BRIVARACETAM 75 mg - BRIVIACT 75 mg, comprimé pelliculé	62659979	1	2
-1952	BRIVARACETAM 75 mg - BRIVIACT 75 mg, comprimé pelliculé	67062087	1	3
-1952	BRIVARACETAM 75 mg - BRIVIACT 75 mg, comprimé pelliculé	60632830	1	4
-1952	BRIVARACETAM 75 mg - BRIVIACT 75 mg, comprimé pelliculé	67707260	1	5
+1952	BRIVARACETAM 75 mg - BRIVIACT 75 mg, comprimé pelliculé	69571243	1	2
+1952	BRIVARACETAM 75 mg - BRIVIACT 75 mg, comprimé pelliculé	62659979	1	3
+1952	BRIVARACETAM 75 mg - BRIVIACT 75 mg, comprimé pelliculé	67062087	1	4
+1952	BRIVARACETAM 75 mg - BRIVIACT 75 mg, comprimé pelliculé	60632830	1	5
+1952	BRIVARACETAM 75 mg - BRIVIACT 75 mg, comprimé pelliculé	67707260	1	6
 1953	BRIVARACETAM 100 mg - BRIVIACT 100 mg, comprimé pelliculé	63546596	0	1
-1953	BRIVARACETAM 100 mg - BRIVIACT 100 mg, comprimé pelliculé	65528013	1	2
-1953	BRIVARACETAM 100 mg - BRIVIACT 100 mg, comprimé pelliculé	63167856	1	3
-1953	BRIVARACETAM 100 mg - BRIVIACT 100 mg, comprimé pelliculé	69411776	1	4
+1953	BRIVARACETAM 100 mg - BRIVIACT 100 mg, comprimé pelliculé	67413508	1	2
+1953	BRIVARACETAM 100 mg - BRIVIACT 100 mg, comprimé pelliculé	65528013	1	3
+1953	BRIVARACETAM 100 mg - BRIVIACT 100 mg, comprimé pelliculé	63167856	1	4
+1953	BRIVARACETAM 100 mg - BRIVIACT 100 mg, comprimé pelliculé	69411776	1	5
 1954	NALMEFENE (CHLORHYDRATE DE) équivalant à NALMEFENE 18,06 mg - SELINCRO 18 mg, comprimé pelliculé	63957761	0	1
 1954	NALMEFENE (CHLORHYDRATE DE) équivalant à NALMEFENE 18,06 mg - SELINCRO 18 mg, comprimé pelliculé	67956895	1	2
 1955	TOLVAPTAN 15 mg - JINARC 15 mg, comprimé	61666369	0	1
@@ -10553,22 +10484,27 @@
 1958	RUFINAMIDE 200 mg - INOVELON 200 mg, comprimé pelliculé	63561484	1	2
 1959	RUFINAMIDE 400 mg - INOVELON 400 mg, comprimé pelliculé	65869160	0	1
 1959	RUFINAMIDE 400 mg - INOVELON 400 mg, comprimé pelliculé	67978137	1	2
-1960	LENVATINIB (BESILATE DE) équivalent à LENVATINIB 10 mg - LENVIMA 10 mg, gélule	64456664	0	1
-1960	LENVATINIB (BESILATE DE) équivalent à LENVATINIB 10 mg - LENVIMA 10 mg, gélule	68226422	1	2
-1960	LENVATINIB (BESILATE DE) équivalent à LENVATINIB 10 mg - LENVIMA 10 mg, gélule	65277625	1	3
-1960	LENVATINIB (BESILATE DE) équivalent à LENVATINIB 10 mg - LENVIMA 10 mg, gélule	62779640	1	4
-1960	LENVATINIB (BESILATE DE) équivalent à LENVATINIB 10 mg - LENVIMA 10 mg, gélule	63440881	1	5
-1961	LENVATINIB (BESILATE DE) équivalent à LENVATINIB 4 mg - LENVIMA 4 mg, gélule	62093424	0	1
-1961	LENVATINIB (BESILATE DE) équivalent à LENVATINIB 4 mg - LENVIMA 4 mg, gélule	65543606	1	2
-1961	LENVATINIB (BESILATE DE) équivalent à LENVATINIB 4 mg - LENVIMA 4 mg, gélule	60871556	1	3
-1961	LENVATINIB (BESILATE DE) équivalent à LENVATINIB 4 mg - LENVIMA 4 mg, gélule	68881965	1	4
-1961	LENVATINIB (BESILATE DE) équivalent à LENVATINIB 4 mg - LENVIMA 4 mg, gélule	62649515	1	5
+1960	LENVATINIB (MESILATE DE) équivalent à LENVATINIB 10 mg - LENVATINIB (BESILATE DE) équivalent à LENVATINIB 10 mg - LENVIMA 10 mg, gélule	64456664	0	1
+1960	LENVATINIB (MESILATE DE) équivalent à LENVATINIB 10 mg - LENVATINIB (BESILATE DE) équivalent à LENVATINIB 10 mg - LENVIMA 10 mg, gélule	65964847	1	2
+1960	LENVATINIB (MESILATE DE) équivalent à LENVATINIB 10 mg - LENVATINIB (BESILATE DE) équivalent à LENVATINIB 10 mg - LENVIMA 10 mg, gélule	68226422	1	3
+1960	LENVATINIB (MESILATE DE) équivalent à LENVATINIB 10 mg - LENVATINIB (BESILATE DE) équivalent à LENVATINIB 10 mg - LENVIMA 10 mg, gélule	65277625	1	4
+1960	LENVATINIB (MESILATE DE) équivalent à LENVATINIB 10 mg - LENVATINIB (BESILATE DE) équivalent à LENVATINIB 10 mg - LENVIMA 10 mg, gélule	62779640	1	5
+1960	LENVATINIB (MESILATE DE) équivalent à LENVATINIB 10 mg - LENVATINIB (BESILATE DE) équivalent à LENVATINIB 10 mg - LENVIMA 10 mg, gélule	63440881	1	6
+1960	LENVATINIB (MESILATE DE) équivalent à LENVATINIB 10 mg - LENVATINIB (BESILATE DE) équivalent à LENVATINIB 10 mg - LENVIMA 10 mg, gélule	69127345	1	7
+1961	LENVATINIB (MESILATE DE) équivalent à LENVATINIB 10 mg - LENVATINIB (BESILATE DE) équivalent à LENVATINIB 4 mg - LENVIMA 4 mg, gélule	62093424	0	1
+1961	LENVATINIB (MESILATE DE) équivalent à LENVATINIB 10 mg - LENVATINIB (BESILATE DE) équivalent à LENVATINIB 4 mg - LENVIMA 4 mg, gélule	61150331	1	2
+1961	LENVATINIB (MESILATE DE) équivalent à LENVATINIB 10 mg - LENVATINIB (BESILATE DE) équivalent à LENVATINIB 4 mg - LENVIMA 4 mg, gélule	65543606	1	3
+1961	LENVATINIB (MESILATE DE) équivalent à LENVATINIB 10 mg - LENVATINIB (BESILATE DE) équivalent à LENVATINIB 4 mg - LENVIMA 4 mg, gélule	60871556	1	4
+1961	LENVATINIB (MESILATE DE) équivalent à LENVATINIB 10 mg - LENVATINIB (BESILATE DE) équivalent à LENVATINIB 4 mg - LENVIMA 4 mg, gélule	68881965	1	5
+1961	LENVATINIB (MESILATE DE) équivalent à LENVATINIB 10 mg - LENVATINIB (BESILATE DE) équivalent à LENVATINIB 4 mg - LENVIMA 4 mg, gélule	62649515	1	6
+1961	LENVATINIB (MESILATE DE) équivalent à LENVATINIB 10 mg - LENVATINIB (BESILATE DE) équivalent à LENVATINIB 4 mg - LENVIMA 4 mg, gélule	64641702	1	7
 1963	CARBOXYMALTOSE FERRIQUE équivalent à FER 50 mg/mL - FERINJECT 50 mg Fer/mL, dispersion injectable/pour perfusion	60960624	0	1
 1963	CARBOXYMALTOSE FERRIQUE équivalent à FER 50 mg/mL - FERINJECT 50 mg Fer/mL, dispersion injectable/pour perfusion	62093157	1	2
 1964	DAPAGLIFLOZINE (PROPYLENE GLYCOL DE) MONOHYDRATE équivalent à DAPAGLIFLOZINE 5 mg - DAPAGLIFLOZINE PROPANEDIOL MONOHYDRATE équivalent à DAPAGLIFLOZINE 5 mg + METFORMINE (CHLORHYDRATE DE) 1000 mg - XIGDUO 5 mg/1000 mg, comprimé pelliculé	60267506	0	1
 1964	DAPAGLIFLOZINE (PROPYLENE GLYCOL DE) MONOHYDRATE équivalent à DAPAGLIFLOZINE 5 mg - DAPAGLIFLOZINE PROPANEDIOL MONOHYDRATE équivalent à DAPAGLIFLOZINE 5 mg + METFORMINE (CHLORHYDRATE DE) 1000 mg - XIGDUO 5 mg/1000 mg, comprimé pelliculé	62685283	1	2
 1964	DAPAGLIFLOZINE (PROPYLENE GLYCOL DE) MONOHYDRATE équivalent à DAPAGLIFLOZINE 5 mg - DAPAGLIFLOZINE PROPANEDIOL MONOHYDRATE équivalent à DAPAGLIFLOZINE 5 mg + METFORMINE (CHLORHYDRATE DE) 1000 mg - XIGDUO 5 mg/1000 mg, comprimé pelliculé	60372069	1	3
-1964	DAPAGLIFLOZINE (PROPYLENE GLYCOL DE) MONOHYDRATE équivalent à DAPAGLIFLOZINE 5 mg - DAPAGLIFLOZINE PROPANEDIOL MONOHYDRATE équivalent à DAPAGLIFLOZINE 5 mg + METFORMINE (CHLORHYDRATE DE) 1000 mg - XIGDUO 5 mg/1000 mg, comprimé pelliculé	60913756	1	4
+1964	DAPAGLIFLOZINE (PROPYLENE GLYCOL DE) MONOHYDRATE équivalent à DAPAGLIFLOZINE 5 mg - DAPAGLIFLOZINE PROPANEDIOL MONOHYDRATE équivalent à DAPAGLIFLOZINE 5 mg + METFORMINE (CHLORHYDRATE DE) 1000 mg - XIGDUO 5 mg/1000 mg, comprimé pelliculé	66900445	1	4
+1964	DAPAGLIFLOZINE (PROPYLENE GLYCOL DE) MONOHYDRATE équivalent à DAPAGLIFLOZINE 5 mg - DAPAGLIFLOZINE PROPANEDIOL MONOHYDRATE équivalent à DAPAGLIFLOZINE 5 mg + METFORMINE (CHLORHYDRATE DE) 1000 mg - XIGDUO 5 mg/1000 mg, comprimé pelliculé	60913756	1	5
 1965	SACUBITRIL SODIQUE équivalent à SACUBITRIL 24 mg + VALSARTAN DISODIQUE équivalent à VALSARTAN 26 mg - ENTRESTO 24 mg/26 mg, comprimé pelliculé	65122144	0	1
 1965	SACUBITRIL SODIQUE équivalent à SACUBITRIL 24 mg + VALSARTAN DISODIQUE équivalent à VALSARTAN 26 mg - ENTRESTO 24 mg/26 mg, comprimé pelliculé	64060704	1	2
 1965	SACUBITRIL SODIQUE équivalent à SACUBITRIL 24 mg + VALSARTAN DISODIQUE équivalent à VALSARTAN 26 mg - ENTRESTO 24 mg/26 mg, comprimé pelliculé	68455392	1	3
@@ -10598,7 +10534,8 @@
 1969	BOSENTAN MONOHYDRATÉ équivalent à BOSENTAN 32 mg - TRACLEER 32 mg, comprimé dispersible	64186770	0	1
 1969	BOSENTAN MONOHYDRATÉ équivalent à BOSENTAN 32 mg - TRACLEER 32 mg, comprimé dispersible	60095679	1	2
 1970	DAPAGLIFLOZINE (PROPYLENE GLYCOL DE) MONOHYDRATE équivalent à DAPAGLIFLOZINE 5mg + METFORMINE (CHLORHYDRATE DE) 850 mg - XIGDUO 5 mg/850 mg, comprimé pelliculé	61250837	0	1
-1970	DAPAGLIFLOZINE (PROPYLENE GLYCOL DE) MONOHYDRATE équivalent à DAPAGLIFLOZINE 5mg + METFORMINE (CHLORHYDRATE DE) 850 mg - XIGDUO 5 mg/850 mg, comprimé pelliculé	67769618	1	2
+1970	DAPAGLIFLOZINE (PROPYLENE GLYCOL DE) MONOHYDRATE équivalent à DAPAGLIFLOZINE 5mg + METFORMINE (CHLORHYDRATE DE) 850 mg - XIGDUO 5 mg/850 mg, comprimé pelliculé	62577489	1	2
+1970	DAPAGLIFLOZINE (PROPYLENE GLYCOL DE) MONOHYDRATE équivalent à DAPAGLIFLOZINE 5mg + METFORMINE (CHLORHYDRATE DE) 850 mg - XIGDUO 5 mg/850 mg, comprimé pelliculé	67769618	1	3
 1971	CHOLÉCALCIFÉROL 50 000 UI - UVEDOSE 50 000 UI, solution buvable en ampoule	62104543	0	1
 1971	CHOLÉCALCIFÉROL 50 000 UI - UVEDOSE 50 000 UI, solution buvable en ampoule	65622320	1	2
 1972	MACITENTAN 10 mg - OPSUMIT 10 mg, comprimé pelliculé	64744086	0	1
@@ -10700,8 +10637,11 @@
 2015	CARBETOCINE 100  microgrammes/ml, solution injectable - PABAL 100 microgrammes/ml, solution injectable	62023123	0	1
 2015	CARBETOCINE 100  microgrammes/ml, solution injectable - PABAL 100 microgrammes/ml, solution injectable	61811170	1	2
 2016	PALBOCICLIB 100 mg - IBRANCE 100 mg, comprimé pelliculé	63255441	0	1
+2016	PALBOCICLIB 100 mg - IBRANCE 100 mg, comprimé pelliculé	69135107	1	2
 2017	PALBOCICLIB 75 mg - IBRANCE 75 mg, comprimé pelliculé	67063335	0	1
+2017	PALBOCICLIB 75 mg - IBRANCE 75 mg, comprimé pelliculé	69926744	1	2
 2018	PALBOCICLIB 125 mg - IBRANCE 125 mg, comprimé pelliculé	66552120	0	1
+2018	PALBOCICLIB 125 mg - IBRANCE 125 mg, comprimé pelliculé	67948941	1	2
 2019	SELEXIPAG 800 microgrammes - UPTRAVI 800 microgrammes, comprimé pelliculé	67667620	0	1
 2019	SELEXIPAG 800 microgrammes - UPTRAVI 800 microgrammes, comprimé pelliculé	64711428	1	2
 2020	SELEXIPAG 600 microgrammes - UPTRAVI 600 microgrammes, comprimé pelliculé	62611475	0	1
@@ -10731,15 +10671,32 @@
 2032	PREDNISOLONE (METASULFOBENZOATE SODIQUE DE) équivalent à PREDNISOLONE 5 mg - SOLUPRED 5 mg, comprimé orodispersible	62002809	0	1
 2032	PREDNISOLONE (METASULFOBENZOATE SODIQUE DE) équivalent à PREDNISOLONE 5 mg - SOLUPRED 5 mg, comprimé orodispersible	62383317	1	2
 2033	RUXOLITINIB (PHOSPHATE DE) équivalent à RUXOLITINIB 5 mg - RUXOLITINIB (HEMIFUMARATE DE) équivalent à RUXOLITINIB 5 mg - RUXOLITINIB (CHLORHYDRATE DE) équivalent à RUXOLITINIB 5 mg JAKAVI 5 mg, comprimé	65291824	0	1
-2033	RUXOLITINIB (PHOSPHATE DE) équivalent à RUXOLITINIB 5 mg - RUXOLITINIB (HEMIFUMARATE DE) équivalent à RUXOLITINIB 5 mg - RUXOLITINIB (CHLORHYDRATE DE) équivalent à RUXOLITINIB 5 mg JAKAVI 5 mg, comprimé	68735476	1	2
+2033	RUXOLITINIB (PHOSPHATE DE) équivalent à RUXOLITINIB 5 mg - RUXOLITINIB (HEMIFUMARATE DE) équivalent à RUXOLITINIB 5 mg - RUXOLITINIB (CHLORHYDRATE DE) équivalent à RUXOLITINIB 5 mg JAKAVI 5 mg, comprimé	68566211	1	2
+2033	RUXOLITINIB (PHOSPHATE DE) équivalent à RUXOLITINIB 5 mg - RUXOLITINIB (HEMIFUMARATE DE) équivalent à RUXOLITINIB 5 mg - RUXOLITINIB (CHLORHYDRATE DE) équivalent à RUXOLITINIB 5 mg JAKAVI 5 mg, comprimé	62215821	1	3
+2033	RUXOLITINIB (PHOSPHATE DE) équivalent à RUXOLITINIB 5 mg - RUXOLITINIB (HEMIFUMARATE DE) équivalent à RUXOLITINIB 5 mg - RUXOLITINIB (CHLORHYDRATE DE) équivalent à RUXOLITINIB 5 mg JAKAVI 5 mg, comprimé	68735476	1	4
 2034	PROGESTERONE 25 mg - PROGIRON 25 mg, soluton injectable	62684797	0	1
 2034	PROGESTERONE 25 mg - PROGIRON 25 mg, soluton injectable	63505902	1	2
 2035	RUXOLITINIB (PHOSPHATE DE) équivalent à RUXOLITINIB 10 mg - RUXOLITINIB (HEMIFUMARATE DE) équivalent à RUXOLITINIB 10 mg - RUXOLITINIB (CHLORHYDRATE DE) équivalent à RUXOLITINIB 10 mg - JAKAVI 10 mg, comprimé	65584250	0	1
-2035	RUXOLITINIB (PHOSPHATE DE) équivalent à RUXOLITINIB 10 mg - RUXOLITINIB (HEMIFUMARATE DE) équivalent à RUXOLITINIB 10 mg - RUXOLITINIB (CHLORHYDRATE DE) équivalent à RUXOLITINIB 10 mg - JAKAVI 10 mg, comprimé	60417557	1	2
-2035	RUXOLITINIB (PHOSPHATE DE) équivalent à RUXOLITINIB 10 mg - RUXOLITINIB (HEMIFUMARATE DE) équivalent à RUXOLITINIB 10 mg - RUXOLITINIB (CHLORHYDRATE DE) équivalent à RUXOLITINIB 10 mg - JAKAVI 10 mg, comprimé	68898128	1	3
+2035	RUXOLITINIB (PHOSPHATE DE) équivalent à RUXOLITINIB 10 mg - RUXOLITINIB (HEMIFUMARATE DE) équivalent à RUXOLITINIB 10 mg - RUXOLITINIB (CHLORHYDRATE DE) équivalent à RUXOLITINIB 10 mg - JAKAVI 10 mg, comprimé	63907096	1	2
+2035	RUXOLITINIB (PHOSPHATE DE) équivalent à RUXOLITINIB 10 mg - RUXOLITINIB (HEMIFUMARATE DE) équivalent à RUXOLITINIB 10 mg - RUXOLITINIB (CHLORHYDRATE DE) équivalent à RUXOLITINIB 10 mg - JAKAVI 10 mg, comprimé	60417557	1	3
+2035	RUXOLITINIB (PHOSPHATE DE) équivalent à RUXOLITINIB 10 mg - RUXOLITINIB (HEMIFUMARATE DE) équivalent à RUXOLITINIB 10 mg - RUXOLITINIB (CHLORHYDRATE DE) équivalent à RUXOLITINIB 10 mg - JAKAVI 10 mg, comprimé	68898128	1	4
 2036	RUXOLITINIB (PHOSPHATE DE) équivalent à RUXOLITINIB 15 mg - RUXOLITINIB (HEMIFUMARATE DE) équivalent à RUXOLITINIB 15 mg - RUXOLITINIB (CHLORHYDRATE DE) équivalent à RUXOLITINIB 15 mg - JAKAVI 15 mg, comprimé	60672974	0	1
-2036	RUXOLITINIB (PHOSPHATE DE) équivalent à RUXOLITINIB 15 mg - RUXOLITINIB (HEMIFUMARATE DE) équivalent à RUXOLITINIB 15 mg - RUXOLITINIB (CHLORHYDRATE DE) équivalent à RUXOLITINIB 15 mg - JAKAVI 15 mg, comprimé	67527077	1	2
-2036	RUXOLITINIB (PHOSPHATE DE) équivalent à RUXOLITINIB 15 mg - RUXOLITINIB (HEMIFUMARATE DE) équivalent à RUXOLITINIB 15 mg - RUXOLITINIB (CHLORHYDRATE DE) équivalent à RUXOLITINIB 15 mg - JAKAVI 15 mg, comprimé	61176988	1	3
+2036	RUXOLITINIB (PHOSPHATE DE) équivalent à RUXOLITINIB 15 mg - RUXOLITINIB (HEMIFUMARATE DE) équivalent à RUXOLITINIB 15 mg - RUXOLITINIB (CHLORHYDRATE DE) équivalent à RUXOLITINIB 15 mg - JAKAVI 15 mg, comprimé	67332091	1	2
+2036	RUXOLITINIB (PHOSPHATE DE) équivalent à RUXOLITINIB 15 mg - RUXOLITINIB (HEMIFUMARATE DE) équivalent à RUXOLITINIB 15 mg - RUXOLITINIB (CHLORHYDRATE DE) équivalent à RUXOLITINIB 15 mg - JAKAVI 15 mg, comprimé	67527077	1	3
+2036	RUXOLITINIB (PHOSPHATE DE) équivalent à RUXOLITINIB 15 mg - RUXOLITINIB (HEMIFUMARATE DE) équivalent à RUXOLITINIB 15 mg - RUXOLITINIB (CHLORHYDRATE DE) équivalent à RUXOLITINIB 15 mg - JAKAVI 15 mg, comprimé	61176988	1	4
 2037	RUXOLITINIB (PHOSPHATE DE) équivalent à RUXOLITINIB 20 mg - RUXOLITINIB (HEMIFUMARATE DE) équivalent à RUXOLITINIB 20 mg - RUXOLITINIB (CHLORHYDRATE DE) équivalent à RUXOLITINIB 20 mg - JAKAVI 20 mg, comprimé	66180136	0	1
-2037	RUXOLITINIB (PHOSPHATE DE) équivalent à RUXOLITINIB 20 mg - RUXOLITINIB (HEMIFUMARATE DE) équivalent à RUXOLITINIB 20 mg - RUXOLITINIB (CHLORHYDRATE DE) équivalent à RUXOLITINIB 20 mg - JAKAVI 20 mg, comprimé	64819311	1	2
-2037	RUXOLITINIB (PHOSPHATE DE) équivalent à RUXOLITINIB 20 mg - RUXOLITINIB (HEMIFUMARATE DE) équivalent à RUXOLITINIB 20 mg - RUXOLITINIB (CHLORHYDRATE DE) équivalent à RUXOLITINIB 20 mg - JAKAVI 20 mg, comprimé	66097815	1	3
+2037	RUXOLITINIB (PHOSPHATE DE) équivalent à RUXOLITINIB 20 mg - RUXOLITINIB (HEMIFUMARATE DE) équivalent à RUXOLITINIB 20 mg - RUXOLITINIB (CHLORHYDRATE DE) équivalent à RUXOLITINIB 20 mg - JAKAVI 20 mg, comprimé	60280418	1	2
+2037	RUXOLITINIB (PHOSPHATE DE) équivalent à RUXOLITINIB 20 mg - RUXOLITINIB (HEMIFUMARATE DE) équivalent à RUXOLITINIB 20 mg - RUXOLITINIB (CHLORHYDRATE DE) équivalent à RUXOLITINIB 20 mg - JAKAVI 20 mg, comprimé	64819311	1	3
+2037	RUXOLITINIB (PHOSPHATE DE) équivalent à RUXOLITINIB 20 mg - RUXOLITINIB (HEMIFUMARATE DE) équivalent à RUXOLITINIB 20 mg - RUXOLITINIB (CHLORHYDRATE DE) équivalent à RUXOLITINIB 20 mg - JAKAVI 20 mg, comprimé	66097815	1	4
+2038	PALIPERIDONE (PALMITATE DE) équivalent à PALIPERIDONE 175 mg - TREVICTA 175 mg, suspension injectable à libération prolongée	68924929	0	1
+2038	PALIPERIDONE (PALMITATE DE) équivalent à PALIPERIDONE 175 mg - TREVICTA 175 mg, suspension injectable à libération prolongée	69528270	1	2
+2039	PALIPERIDONE (PALMITATE DE) équivalent à PALIPERIDONE 350 mg - TREVICTA 350 mg, suspension injectable à libération prolongée	60249796	0	1
+2039	PALIPERIDONE (PALMITATE DE) équivalent à PALIPERIDONE 350 mg - TREVICTA 350 mg, suspension injectable à libération prolongée	69488979	1	2
+2040	PALIPERIDONE (PALMITATE DE) équivalent à PALIPERIDONE 263 mg - TREVICTA 263 mg, suspension injectable à libération prolongée	69642982	0	1
+2040	PALIPERIDONE (PALMITATE DE) équivalent à PALIPERIDONE 263 mg - TREVICTA 263 mg, suspension injectable à libération prolongée	69194066	1	2
+2041	PALIPERIDONE (PALMITATE DE) équivalent à PALIPERIDONE 525 mg - TREVICTA 525 mg, suspension injectable à libération prolongée	61444322	0	1
+2041	PALIPERIDONE (PALMITATE DE) équivalent à PALIPERIDONE 525 mg - TREVICTA 525 mg, suspension injectable à libération prolongée	61433863	1	2
+2042	PRUCALOPRIDE (SUCCINATE DE) équivalent à PRUCALOPRIDE 1 mg - RESOLOR 1 mg, comprimé pelliculé	69471136	0	1
+2042	PRUCALOPRIDE (SUCCINATE DE) équivalent à PRUCALOPRIDE 1 mg - RESOLOR 1 mg, comprimé pelliculé	68320188	1	2
+2043	PRUCALOPRIDE (SUCCINATE DE) équivalent à PRUCALOPRIDE 2 mg - RESOLOR 2 mg, comprimé pelliculé	63947653	0	1
+2043	PRUCALOPRIDE (SUCCINATE DE) équivalent à PRUCALOPRIDE 2 mg - RESOLOR 2 mg, comprimé pelliculé	60982108	1	2

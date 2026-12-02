@@ -60,7 +60,6 @@
 60616445	réservé à l'usage HOSPITALIER
 60618229	réservé à l'usage HOSPITALIER
 60621264	réservé à l'usage HOSPITALIER
-60622302	réservé à l'usage HOSPITALIER
 60627865	réservé à l'usage HOSPITALIER
 60635125	réservé à l'usage HOSPITALIER
 60650789	réservé à l'usage HOSPITALIER
@@ -118,6 +117,7 @@
 61201295	réservé à l'usage HOSPITALIER
 61229953	réservé à l'usage HOSPITALIER
 61234861	réservé à l'usage HOSPITALIER
+61235479	réservé à l'usage HOSPITALIER
 61256530	réservé à l'usage HOSPITALIER
 61304982	réservé à l'usage HOSPITALIER
 61308023	réservé à l'usage HOSPITALIER
@@ -300,6 +300,7 @@
 63648081	réservé à l'usage HOSPITALIER
 63665312	réservé à l'usage HOSPITALIER
 63670722	réservé à l'usage HOSPITALIER
+63671265	réservé à l'usage HOSPITALIER
 63678345	réservé à l'usage HOSPITALIER
 63680638	réservé à l'usage HOSPITALIER
 63690956	réservé à l'usage HOSPITALIER
@@ -372,6 +373,7 @@
 64576012	réservé à l'usage HOSPITALIER
 64576464	réservé à l'usage HOSPITALIER
 64586704	réservé à l'usage HOSPITALIER
+64596883	réservé à l'usage HOSPITALIER
 64604981	réservé à l'usage HOSPITALIER
 64612088	réservé à l'usage HOSPITALIER
 64613845	réservé à l'usage HOSPITALIER
@@ -459,6 +461,7 @@
 65725263	réservé à l'usage HOSPITALIER
 65751500	réservé à l'usage HOSPITALIER
 65756650	réservé à l'usage HOSPITALIER
+65775647	réservé à l'usage HOSPITALIER
 65795991	réservé à l'usage HOSPITALIER
 65806466	réservé à l'usage HOSPITALIER
 65808346	réservé à l'usage HOSPITALIER
@@ -601,7 +604,6 @@
 67665594	réservé à l'usage HOSPITALIER
 67688034	réservé à l'usage HOSPITALIER
 67693597	réservé à l'usage HOSPITALIER
-67695281	réservé à l'usage HOSPITALIER
 67705850	réservé à l'usage HOSPITALIER
 67708864	réservé à l'usage HOSPITALIER
 67712663	réservé à l'usage HOSPITALIER
@@ -614,6 +616,7 @@
 67749124	réservé à l'usage HOSPITALIER
 67757936	réservé à l'usage HOSPITALIER
 67758269	réservé à l'usage HOSPITALIER
+67770346	réservé à l'usage HOSPITALIER
 67801877	réservé à l'usage HOSPITALIER
 67823902	réservé à l'usage HOSPITALIER
 67827968	réservé à l'usage HOSPITALIER
@@ -663,6 +666,7 @@
 68437608	réservé à l'usage HOSPITALIER
 68438457	réservé à l'usage HOSPITALIER
 68439477	réservé à l'usage HOSPITALIER
+68448070	réservé à l'usage HOSPITALIER
 68452994	réservé à l'usage HOSPITALIER
 68460368	réservé à l'usage HOSPITALIER
 68468614	réservé à l'usage HOSPITALIER
@@ -702,7 +706,7 @@
 68852725	réservé à l'usage HOSPITALIER
 68856759	réservé à l'usage HOSPITALIER
 68888874	réservé à l'usage HOSPITALIER
-68930729	réservé à l'usage HOSPITALIER
+68941501	réservé à l'usage HOSPITALIER
 68942457	réservé à l'usage HOSPITALIER
 68944294	réservé à l'usage HOSPITALIER
 68961183	réservé à l'usage HOSPITALIER
@@ -830,6 +834,7 @@
 64378030	prescription réservée aux spécialistes autorisés RADIOPHARMACEUTIQUES
 64457570	prescription réservée aux spécialistes autorisés RADIOPHARMACEUTIQUES
 64499306	prescription réservée aux spécialistes autorisés RADIOPHARMACEUTIQUES
+64596883	prescription réservée aux spécialistes autorisés RADIOPHARMACEUTIQUES
 64673970	prescription réservée aux spécialistes autorisés RADIOPHARMACEUTIQUES
 64886840	prescription réservée aux spécialistes autorisés RADIOPHARMACEUTIQUES
 64974532	prescription réservée aux spécialistes autorisés RADIOPHARMACEUTIQUES
@@ -915,6 +920,7 @@
 61174492	prescription réservée aux spécialistes et services NEUROLOGIE
 61182432	prescription réservée aux spécialistes et services NEUROLOGIE
 61184700	prescription réservée aux spécialistes et services NEUROLOGIE
+61200478	prescription réservée aux spécialistes et services NEUROLOGIE
 61247556	prescription réservée aux spécialistes et services NEUROLOGIE
 61288115	prescription réservée aux spécialistes et services NEUROLOGIE
 61322336	prescription réservée aux spécialistes et services NEUROLOGIE
@@ -934,6 +940,7 @@
 61623065	prescription réservée aux spécialistes et services NEUROLOGIE
 61647575	prescription réservée aux spécialistes et services NEUROLOGIE
 61666846	prescription réservée aux spécialistes et services NEUROLOGIE
+61673367	prescription réservée aux spécialistes et services NEUROLOGIE
 61680130	prescription réservée aux spécialistes et services NEUROLOGIE
 61697585	prescription réservée aux spécialistes et services NEUROLOGIE
 61698947	prescription réservée aux spécialistes et services NEUROLOGIE
@@ -1055,7 +1062,6 @@
 64901947	prescription réservée aux spécialistes et services NEUROLOGIE
 64962170	prescription réservée aux spécialistes et services NEUROLOGIE
 64979294	prescription réservée aux spécialistes et services NEUROLOGIE
-64980720	prescription réservée aux spécialistes et services NEUROLOGIE
 65013629	prescription réservée aux spécialistes et services NEUROLOGIE
 65022418	prescription réservée aux spécialistes et services NEUROLOGIE
 65037644	prescription réservée aux spécialistes et services NEUROLOGIE
@@ -1080,6 +1086,7 @@
 65691302	prescription réservée aux spécialistes et services NEUROLOGIE
 65713115	prescription réservée aux spécialistes et services NEUROLOGIE
 65764558	prescription réservée aux spécialistes et services NEUROLOGIE
+65775647	prescription réservée aux spécialistes et services NEUROLOGIE
 65820786	prescription réservée aux spécialistes et services NEUROLOGIE
 65825598	prescription réservée aux spécialistes et services NEUROLOGIE
 65869160	prescription réservée aux spécialistes et services NEUROLOGIE
@@ -1160,6 +1167,7 @@
 67661585	prescription réservée aux spécialistes et services NEUROLOGIE
 67716786	prescription réservée aux spécialistes et services NEUROLOGIE
 67764293	prescription réservée aux spécialistes et services NEUROLOGIE
+67770346	prescription réservée aux spécialistes et services NEUROLOGIE
 67807816	prescription réservée aux spécialistes et services NEUROLOGIE
 67844330	prescription réservée aux spécialistes et services NEUROLOGIE
 67853728	prescription réservée aux spécialistes et services NEUROLOGIE
@@ -1284,6 +1292,7 @@
 61184700	prescription réservée aux spécialistes et services PEDIATRIE
 61187835	prescription réservée aux spécialistes et services PEDIATRIE
 61192750	prescription réservée aux spécialistes et services PEDIATRIE
+61200478	prescription réservée aux spécialistes et services PEDIATRIE
 61229953	prescription réservée aux spécialistes et services PEDIATRIE
 61260984	prescription réservée aux spécialistes et services PEDIATRIE
 61267669	prescription réservée aux spécialistes et services PEDIATRIE
@@ -1297,6 +1306,7 @@
 61572507	prescription réservée aux spécialistes et services PEDIATRIE
 61621908	prescription réservée aux spécialistes et services PEDIATRIE
 61623065	prescription réservée aux spécialistes et services PEDIATRIE
+61673367	prescription réservée aux spécialistes et services PEDIATRIE
 61681780	prescription réservée aux spécialistes et services PEDIATRIE
 61698947	prescription réservée aux spécialistes et services PEDIATRIE
 61736230	prescription réservée aux spécialistes et services PEDIATRIE
@@ -1335,6 +1345,7 @@
 62420687	prescription réservée aux spécialistes et services PEDIATRIE
 62430966	prescription réservée aux spécialistes et services PEDIATRIE
 62444268	prescription réservée aux spécialistes et services PEDIATRIE
+62457931	prescription réservée aux spécialistes et services PEDIATRIE
 62515797	prescription réservée aux spécialistes et services PEDIATRIE
 62516116	prescription réservée aux spécialistes et services PEDIATRIE
 62619664	prescription réservée aux spécialistes et services PEDIATRIE
@@ -1460,9 +1471,11 @@
 65675287	prescription réservée aux spécialistes et services PEDIATRIE
 65683309	prescription réservée aux spécialistes et services PEDIATRIE
 65691302	prescription réservée aux spécialistes et services PEDIATRIE
+65775647	prescription réservée aux spécialistes et services PEDIATRIE
 65801736	prescription réservée aux spécialistes et services PEDIATRIE
 65804497	prescription réservée aux spécialistes et services PEDIATRIE
 65837903	prescription réservée aux spécialistes et services PEDIATRIE
+65852428	prescription réservée aux spécialistes et services PEDIATRIE
 65864619	prescription réservée aux spécialistes et services PEDIATRIE
 65869160	prescription réservée aux spécialistes et services PEDIATRIE
 65874289	prescription réservée aux spécialistes et services PEDIATRIE
@@ -1550,6 +1563,7 @@
 67716786	prescription réservée aux spécialistes et services PEDIATRIE
 67738672	prescription réservée aux spécialistes et services PEDIATRIE
 67755508	prescription réservée aux spécialistes et services PEDIATRIE
+67770346	prescription réservée aux spécialistes et services PEDIATRIE
 67798840	prescription réservée aux spécialistes et services PEDIATRIE
 67838060	prescription réservée aux spécialistes et services PEDIATRIE
 67844330	prescription réservée aux spécialistes et services PEDIATRIE
@@ -1726,7 +1740,6 @@
 60598673	médicament nécessitant une surveillance particulière pendant le traitement
 60618161	médicament nécessitant une surveillance particulière pendant le traitement
 60620988	médicament nécessitant une surveillance particulière pendant le traitement
-60622302	médicament nécessitant une surveillance particulière pendant le traitement
 60626514	médicament nécessitant une surveillance particulière pendant le traitement
 60632111	médicament nécessitant une surveillance particulière pendant le traitement
 60635068	médicament nécessitant une surveillance particulière pendant le traitement
@@ -1820,6 +1833,7 @@
 61096104	médicament nécessitant une surveillance particulière pendant le traitement
 61099043	médicament nécessitant une surveillance particulière pendant le traitement
 61102475	médicament nécessitant une surveillance particulière pendant le traitement
+61111079	médicament nécessitant une surveillance particulière pendant le traitement
 61115985	médicament nécessitant une surveillance particulière pendant le traitement
 61117819	médicament nécessitant une surveillance particulière pendant le traitement
 61118013	médicament nécessitant une surveillance particulière pendant le traitement
@@ -1847,10 +1861,12 @@
 61184814	médicament nécessitant une surveillance particulière pendant le traitement
 61192519	médicament nécessitant une surveillance particulière pendant le traitement
 61193788	médicament nécessitant une surveillance particulière pendant le traitement
+61200478	médicament nécessitant une surveillance particulière pendant le traitement
 61210508	médicament nécessitant une surveillance particulière pendant le traitement
 61213881	médicament nécessitant une surveillance particulière pendant le traitement
 61229953	médicament nécessitant une surveillance particulière pendant le traitement
 61233389	médicament nécessitant une surveillance particulière pendant le traitement
+61235479	médicament nécessitant une surveillance particulière pendant le traitement
 61237544	médicament nécessitant une surveillance particulière pendant le traitement
 61247556	médicament nécessitant une surveillance particulière pendant le traitement
 61253089	médicament nécessitant une surveillance particulière pendant le traitement
@@ -1928,6 +1944,7 @@
 61666369	médicament nécessitant une surveillance particulière pendant le traitement
 61669899	médicament nécessitant une surveillance particulière pendant le traitement
 61673260	médicament nécessitant une surveillance particulière pendant le traitement
+61673367	médicament nécessitant une surveillance particulière pendant le traitement
 61680130	médicament nécessitant une surveillance particulière pendant le traitement
 61683518	médicament nécessitant une surveillance particulière pendant le traitement
 61684207	médicament nécessitant une surveillance particulière pendant le traitement
@@ -2131,6 +2148,7 @@
 62832598	médicament nécessitant une surveillance particulière pendant le traitement
 62848645	médicament nécessitant une surveillance particulière pendant le traitement
 62849957	médicament nécessitant une surveillance particulière pendant le traitement
+62853980	médicament nécessitant une surveillance particulière pendant le traitement
 62854032	médicament nécessitant une surveillance particulière pendant le traitement
 62867631	médicament nécessitant une surveillance particulière pendant le traitement
 62870086	médicament nécessitant une surveillance particulière pendant le traitement
@@ -2151,6 +2169,7 @@
 62934770	médicament nécessitant une surveillance particulière pendant le traitement
 62935801	médicament nécessitant une surveillance particulière pendant le traitement
 62952964	médicament nécessitant une surveillance particulière pendant le traitement
+62959994	médicament nécessitant une surveillance particulière pendant le traitement
 62960765	médicament nécessitant une surveillance particulière pendant le traitement
 62969369	médicament nécessitant une surveillance particulière pendant le traitement
 62978311	médicament nécessitant une surveillance particulière pendant le traitement
@@ -2162,7 +2181,6 @@
 63009443	médicament nécessitant une surveillance particulière pendant le traitement
 63010901	médicament nécessitant une surveillance particulière pendant le traitement
 63011177	médicament nécessitant une surveillance particulière pendant le traitement
-63012197	médicament nécessitant une surveillance particulière pendant le traitement
 63026453	médicament nécessitant une surveillance particulière pendant le traitement
 63045724	médicament nécessitant une surveillance particulière pendant le traitement
 63053030	médicament nécessitant une surveillance particulière pendant le traitement
@@ -2239,6 +2257,7 @@
 63478939	médicament nécessitant une surveillance particulière pendant le traitement
 63510618	médicament nécessitant une surveillance particulière pendant le traitement
 63519510	médicament nécessitant une surveillance particulière pendant le traitement
+63534583	médicament nécessitant une surveillance particulière pendant le traitement
 63538165	médicament nécessitant une surveillance particulière pendant le traitement
 63539616	médicament nécessitant une surveillance particulière pendant le traitement
 63549012	médicament nécessitant une surveillance particulière pendant le traitement
@@ -2259,6 +2278,7 @@
 63644453	médicament nécessitant une surveillance particulière pendant le traitement
 63644827	médicament nécessitant une surveillance particulière pendant le traitement
 63648081	médicament nécessitant une surveillance particulière pendant le traitement
+63671265	médicament nécessitant une surveillance particulière pendant le traitement
 63672488	médicament nécessitant une surveillance particulière pendant le traitement
 63673608	médicament nécessitant une surveillance particulière pendant le traitement
 63675185	médicament nécessitant une surveillance particulière pendant le traitement
@@ -2506,7 +2526,6 @@
 64962170	médicament nécessitant une surveillance particulière pendant le traitement
 64975189	médicament nécessitant une surveillance particulière pendant le traitement
 64979294	médicament nécessitant une surveillance particulière pendant le traitement
-64980720	médicament nécessitant une surveillance particulière pendant le traitement
 64981594	médicament nécessitant une surveillance particulière pendant le traitement
 64990230	médicament nécessitant une surveillance particulière pendant le traitement
 64990579	médicament nécessitant une surveillance particulière pendant le traitement
@@ -2616,6 +2635,7 @@
 65605189	médicament nécessitant une surveillance particulière pendant le traitement
 65608566	médicament nécessitant une surveillance particulière pendant le traitement
 65609052	médicament nécessitant une surveillance particulière pendant le traitement
+65618247	médicament nécessitant une surveillance particulière pendant le traitement
 65619363	médicament nécessitant une surveillance particulière pendant le traitement
 65628437	médicament nécessitant une surveillance particulière pendant le traitement
 65638805	médicament nécessitant une surveillance particulière pendant le traitement
@@ -2664,6 +2684,7 @@
 65900339	médicament nécessitant une surveillance particulière pendant le traitement
 65904501	médicament nécessitant une surveillance particulière pendant le traitement
 65909683	médicament nécessitant une surveillance particulière pendant le traitement
+65911410	médicament nécessitant une surveillance particulière pendant le traitement
 65913137	médicament nécessitant une surveillance particulière pendant le traitement
 65913265	médicament nécessitant une surveillance particulière pendant le traitement
 65918903	médicament nécessitant une surveillance particulière pendant le traitement
@@ -2726,7 +2747,6 @@
 66205899	médicament nécessitant une surveillance particulière pendant le traitement
 66207619	médicament nécessitant une surveillance particulière pendant le traitement
 66217549	médicament nécessitant une surveillance particulière pendant le traitement
-66218213	médicament nécessitant une surveillance particulière pendant le traitement
 66242285	médicament nécessitant une surveillance particulière pendant le traitement
 66242506	médicament nécessitant une surveillance particulière pendant le traitement
 66242591	médicament nécessitant une surveillance particulière pendant le traitement
@@ -2969,7 +2989,6 @@
 67557063	médicament nécessitant une surveillance particulière pendant le traitement
 67568483	médicament nécessitant une surveillance particulière pendant le traitement
 67581349	médicament nécessitant une surveillance particulière pendant le traitement
-67588728	médicament nécessitant une surveillance particulière pendant le traitement
 67597823	médicament nécessitant une surveillance particulière pendant le traitement
 67611486	médicament nécessitant une surveillance particulière pendant le traitement
 67613747	médicament nécessitant une surveillance particulière pendant le traitement
@@ -2994,7 +3013,6 @@
 67688034	médicament nécessitant une surveillance particulière pendant le traitement
 67694966	médicament nécessitant une surveillance particulière pendant le traitement
 67695203	médicament nécessitant une surveillance particulière pendant le traitement
-67695281	médicament nécessitant une surveillance particulière pendant le traitement
 67707919	médicament nécessitant une surveillance particulière pendant le traitement
 67712453	médicament nécessitant une surveillance particulière pendant le traitement
 67713231	médicament nécessitant une surveillance particulière pendant le traitement
@@ -3073,6 +3091,7 @@
 68234294	médicament nécessitant une surveillance particulière pendant le traitement
 68252132	médicament nécessitant une surveillance particulière pendant le traitement
 68269313	médicament nécessitant une surveillance particulière pendant le traitement
+68271321	médicament nécessitant une surveillance particulière pendant le traitement
 68279528	médicament nécessitant une surveillance particulière pendant le traitement
 68296050	médicament nécessitant une surveillance particulière pendant le traitement
 68307714	médicament nécessitant une surveillance particulière pendant le traitement
@@ -3087,6 +3106,7 @@
 68353583	médicament nécessitant une surveillance particulière pendant le traitement
 68353836	médicament nécessitant une surveillance particulière pendant le traitement
 68354703	médicament nécessitant une surveillance particulière pendant le traitement
+68355043	médicament nécessitant une surveillance particulière pendant le traitement
 68360453	médicament nécessitant une surveillance particulière pendant le traitement
 68364042	médicament nécessitant une surveillance particulière pendant le traitement
 68364291	médicament nécessitant une surveillance particulière pendant le traitement
@@ -3107,6 +3127,7 @@
 68438457	médicament nécessitant une surveillance particulière pendant le traitement
 68439477	médicament nécessitant une surveillance particulière pendant le traitement
 68440390	médicament nécessitant une surveillance particulière pendant le traitement
+68448070	médicament nécessitant une surveillance particulière pendant le traitement
 68452994	médicament nécessitant une surveillance particulière pendant le traitement
 68468614	médicament nécessitant une surveillance particulière pendant le traitement
 68469328	médicament nécessitant une surveillance particulière pendant le traitement
@@ -3485,7 +3506,6 @@
 64874592	prescription réservée aux spécialistes et services PSYCHIATRIE
 64898084	prescription réservée aux spécialistes et services PSYCHIATRIE
 64979294	prescription réservée aux spécialistes et services PSYCHIATRIE
-64980720	prescription réservée aux spécialistes et services PSYCHIATRIE
 65000788	prescription réservée aux spécialistes et services PSYCHIATRIE
 65013629	prescription réservée aux spécialistes et services PSYCHIATRIE
 65023242	prescription réservée aux spécialistes et services PSYCHIATRIE
@@ -3687,7 +3707,9 @@
 61176657	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 61180933	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 61193788	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
+61200478	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 61229953	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
+61235479	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 61276045	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 61310469	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 61324127	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
@@ -3727,6 +3749,7 @@
 61654274	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 61660291	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 61673260	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
+61673367	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 61683518	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 61684207	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 61687089	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
@@ -3862,6 +3885,7 @@
 63457489	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 63510618	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 63519510	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
+63534583	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 63538165	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 63549012	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 63551287	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
@@ -3875,6 +3899,7 @@
 63627532	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 63644453	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 63648081	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
+63671265	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 63672488	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 63675185	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 63678345	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
@@ -4066,6 +4091,7 @@
 65828594	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 65842918	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 65894174	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
+65911410	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 65913265	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 65918903	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 65942815	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
@@ -4209,7 +4235,6 @@
 67671540	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 67688034	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 67695203	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
-67695281	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 67707919	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 67712453	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 67713231	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
@@ -4243,6 +4268,7 @@
 68194106	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 68196114	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 68252132	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
+68271321	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 68310468	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 68318034	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 68343525	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
@@ -4256,6 +4282,7 @@
 68438457	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 68439477	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 68440390	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
+68448070	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 68468614	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 68478448	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
 68487454	prescription réservée aux spécialistes et services ONCOLOGIE MEDICALE
@@ -4432,6 +4459,7 @@
 62158605	prescription réservée aux spécialistes et services HEPATO/GASTRO-ENTEROLOGIE
 62222050	prescription réservée aux spécialistes et services HEPATO/GASTRO-ENTEROLOGIE
 62432383	prescription réservée aux spécialistes et services HEPATO/GASTRO-ENTEROLOGIE
+62457931	prescription réservée aux spécialistes et services HEPATO/GASTRO-ENTEROLOGIE
 62464897	prescription réservée aux spécialistes et services HEPATO/GASTRO-ENTEROLOGIE
 62534114	prescription réservée aux spécialistes et services HEPATO/GASTRO-ENTEROLOGIE
 62575246	prescription réservée aux spécialistes et services HEPATO/GASTRO-ENTEROLOGIE
@@ -4509,6 +4537,7 @@
 65801736	prescription réservée aux spécialistes et services HEPATO/GASTRO-ENTEROLOGIE
 65804084	prescription réservée aux spécialistes et services HEPATO/GASTRO-ENTEROLOGIE
 65837903	prescription réservée aux spécialistes et services HEPATO/GASTRO-ENTEROLOGIE
+65852428	prescription réservée aux spécialistes et services HEPATO/GASTRO-ENTEROLOGIE
 65973337	prescription réservée aux spécialistes et services HEPATO/GASTRO-ENTEROLOGIE
 65994484	prescription réservée aux spécialistes et services HEPATO/GASTRO-ENTEROLOGIE
 66004227	prescription réservée aux spécialistes et services HEPATO/GASTRO-ENTEROLOGIE
@@ -4523,6 +4552,7 @@
 66346483	prescription réservée aux spécialistes et services HEPATO/GASTRO-ENTEROLOGIE
 66502733	prescription réservée aux spécialistes et services HEPATO/GASTRO-ENTEROLOGIE
 66691223	prescription réservée aux spécialistes et services HEPATO/GASTRO-ENTEROLOGIE
+66709721	prescription réservée aux spécialistes et services HEPATO/GASTRO-ENTEROLOGIE
 66716580	prescription réservée aux spécialistes et services HEPATO/GASTRO-ENTEROLOGIE
 66874153	prescription réservée aux spécialistes et services HEPATO/GASTRO-ENTEROLOGIE
 66896769	prescription réservée aux spécialistes et services HEPATO/GASTRO-ENTEROLOGIE
@@ -4668,7 +4698,6 @@
 64874592	prescription réservée aux spécialistes et services GERIATRIE
 64898084	prescription réservée aux spécialistes et services GERIATRIE
 64979294	prescription réservée aux spécialistes et services GERIATRIE
-64980720	prescription réservée aux spécialistes et services GERIATRIE
 65254676	prescription réservée aux spécialistes et services GERIATRIE
 65347835	prescription réservée aux spécialistes et services GERIATRIE
 65485074	prescription réservée aux spécialistes et services GERIATRIE
@@ -4729,10 +4758,8 @@
 60401236	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 60549797	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 60570108	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
-60650426	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 60664365	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 60727755	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
-60749100	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 60966449	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 61125958	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 61166549	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
@@ -4747,20 +4774,17 @@
 62331391	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 62428488	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 62448341	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
-62483399	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 62538194	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 62617147	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 62689787	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 62712912	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 62756314	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 62854032	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
-63011177	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 63066273	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 63450352	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 63914596	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 64036190	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 64052814	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
-64102427	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 64156624	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 64205548	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 64316662	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
@@ -4777,19 +4801,16 @@
 65086919	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 65196244	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 65214799	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
-65329591	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 65669398	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 65675287	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 65766872	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 65871581	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
-65913137	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 65953612	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 65986587	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 66192829	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 66263258	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 66311151	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 66435544	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
-66457697	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 66531208	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 66553998	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 66610050	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
@@ -4801,13 +4822,11 @@
 67079617	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 67088616	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 67096189	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
-67112526	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 67185086	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 67298244	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 67649597	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 67716786	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 67724733	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
-67877476	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 67933658	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 67945023	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 67968207	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
@@ -4816,7 +4835,6 @@
 68060865	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 68097237	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 68178899	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
-68195838	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 68337700	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 68377082	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
 68787170	prescription réservée aux spécialistes et services ENDOCRINOLOGIE
@@ -4842,6 +4860,7 @@
 61420887	prescription initiale hospitalière
 61767418	prescription initiale hospitalière
 61952616	prescription initiale hospitalière
+62078326	prescription initiale hospitalière
 62083608	prescription initiale hospitalière
 62258872	prescription initiale hospitalière
 62404505	prescription initiale hospitalière
@@ -4859,7 +4878,10 @@
 64441527	prescription initiale hospitalière
 64699513	prescription initiale hospitalière
 64837010	prescription initiale hospitalière
+65709857	prescription initiale hospitalière
 66071126	prescription initiale hospitalière
+66220926	prescription initiale hospitalière
+66416654	prescription initiale hospitalière
 66510865	prescription initiale hospitalière
 66788028	prescription initiale hospitalière
 66887122	prescription initiale hospitalière
@@ -4873,15 +4895,14 @@
 68575185	prescription initiale hospitalière
 68577204	prescription initiale hospitalière
 68818769	prescription initiale hospitalière
+68901318	prescription initiale hospitalière
 69028781	prescription initiale hospitalière
 69332371	prescription initiale hospitalière
 60290273	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
 60368028	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
 60549797	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
-60650426	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
 60664365	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
 60727755	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
-60749100	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
 61125958	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
 61166549	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
 61462270	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
@@ -4891,7 +4912,6 @@
 62225235	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
 62428488	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
 62448341	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
-62483399	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
 62538194	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
 62617147	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
 62689787	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
@@ -4910,15 +4930,12 @@
 65086919	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
 65196244	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
 65214799	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
-65329591	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
 65669398	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
 65675287	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
-65913137	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
 65953612	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
 66192829	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
 66263258	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
 66311151	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
-66457697	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
 66531208	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
 66610050	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
 66623496	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
@@ -4926,7 +4943,6 @@
 66883241	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
 67050131	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
 67079617	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
-67112526	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
 67716786	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
 67724733	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
 67933658	prescription réservée aux spécialistes et services MALADIES METABOLIQUES
@@ -5078,6 +5094,7 @@
 62420687	prescription réservée aux spécialistes et services MEDECINE INTERNE
 62432383	prescription réservée aux spécialistes et services MEDECINE INTERNE
 62444268	prescription réservée aux spécialistes et services MEDECINE INTERNE
+62457931	prescription réservée aux spécialistes et services MEDECINE INTERNE
 62464897	prescription réservée aux spécialistes et services MEDECINE INTERNE
 62480378	prescription réservée aux spécialistes et services MEDECINE INTERNE
 62496101	prescription réservée aux spécialistes et services MEDECINE INTERNE
@@ -5107,6 +5124,7 @@
 62867631	prescription réservée aux spécialistes et services MEDECINE INTERNE
 62886076	prescription réservée aux spécialistes et services MEDECINE INTERNE
 62892314	prescription réservée aux spécialistes et services MEDECINE INTERNE
+62959994	prescription réservée aux spécialistes et services MEDECINE INTERNE
 62960765	prescription réservée aux spécialistes et services MEDECINE INTERNE
 62975984	prescription réservée aux spécialistes et services MEDECINE INTERNE
 62997144	prescription réservée aux spécialistes et services MEDECINE INTERNE
@@ -5293,6 +5311,7 @@
 65825598	prescription réservée aux spécialistes et services MEDECINE INTERNE
 65835628	prescription réservée aux spécialistes et services MEDECINE INTERNE
 65837903	prescription réservée aux spécialistes et services MEDECINE INTERNE
+65852428	prescription réservée aux spécialistes et services MEDECINE INTERNE
 65864619	prescription réservée aux spécialistes et services MEDECINE INTERNE
 65881305	prescription réservée aux spécialistes et services MEDECINE INTERNE
 65909683	prescription réservée aux spécialistes et services MEDECINE INTERNE
@@ -5316,7 +5335,6 @@
 66185667	prescription réservée aux spécialistes et services MEDECINE INTERNE
 66198173	prescription réservée aux spécialistes et services MEDECINE INTERNE
 66217549	prescription réservée aux spécialistes et services MEDECINE INTERNE
-66218213	prescription réservée aux spécialistes et services MEDECINE INTERNE
 66242285	prescription réservée aux spécialistes et services MEDECINE INTERNE
 66253470	prescription réservée aux spécialistes et services MEDECINE INTERNE
 66260155	prescription réservée aux spécialistes et services MEDECINE INTERNE
@@ -5348,6 +5366,7 @@
 66661714	prescription réservée aux spécialistes et services MEDECINE INTERNE
 66671459	prescription réservée aux spécialistes et services MEDECINE INTERNE
 66691223	prescription réservée aux spécialistes et services MEDECINE INTERNE
+66709721	prescription réservée aux spécialistes et services MEDECINE INTERNE
 66716580	prescription réservée aux spécialistes et services MEDECINE INTERNE
 66719612	prescription réservée aux spécialistes et services MEDECINE INTERNE
 66720194	prescription réservée aux spécialistes et services MEDECINE INTERNE
@@ -5522,11 +5541,9 @@
 60966449	prescription réservée aux spécialistes et services DIABETOLOGIE
 61614600	prescription réservée aux spécialistes et services DIABETOLOGIE
 61640118	prescription réservée aux spécialistes et services DIABETOLOGIE
-63011177	prescription réservée aux spécialistes et services DIABETOLOGIE
 63066273	prescription réservée aux spécialistes et services DIABETOLOGIE
 63914596	prescription réservée aux spécialistes et services DIABETOLOGIE
 64036190	prescription réservée aux spécialistes et services DIABETOLOGIE
-64102427	prescription réservée aux spécialistes et services DIABETOLOGIE
 64205548	prescription réservée aux spécialistes et services DIABETOLOGIE
 64363384	prescription réservée aux spécialistes et services DIABETOLOGIE
 64364739	prescription réservée aux spécialistes et services DIABETOLOGIE
@@ -5545,12 +5562,10 @@
 67649597	prescription réservée aux spécialistes et services DIABETOLOGIE
 67716786	prescription réservée aux spécialistes et services DIABETOLOGIE
 67724733	prescription réservée aux spécialistes et services DIABETOLOGIE
-67877476	prescription réservée aux spécialistes et services DIABETOLOGIE
 67968207	prescription réservée aux spécialistes et services DIABETOLOGIE
 68045233	prescription réservée aux spécialistes et services DIABETOLOGIE
 68097237	prescription réservée aux spécialistes et services DIABETOLOGIE
 68178899	prescription réservée aux spécialistes et services DIABETOLOGIE
-68195838	prescription réservée aux spécialistes et services DIABETOLOGIE
 68788824	prescription réservée aux spécialistes et services DIABETOLOGIE
 68990053	prescription réservée aux spécialistes et services DIABETOLOGIE
 69033757	prescription réservée aux spécialistes et services DIABETOLOGIE
@@ -5605,7 +5620,6 @@
 61681780	prescription initiale hospitalière annuelle
 61707595	prescription initiale hospitalière annuelle
 61708715	prescription initiale hospitalière annuelle
-61715282	prescription initiale hospitalière annuelle
 61724662	prescription initiale hospitalière annuelle
 61748503	prescription initiale hospitalière annuelle
 61760740	prescription initiale hospitalière annuelle
@@ -5625,7 +5639,6 @@
 62015062	prescription initiale hospitalière annuelle
 62039227	prescription initiale hospitalière annuelle
 62051172	prescription initiale hospitalière annuelle
-62056415	prescription initiale hospitalière annuelle
 62070450	prescription initiale hospitalière annuelle
 62130958	prescription initiale hospitalière annuelle
 62137714	prescription initiale hospitalière annuelle
@@ -5989,6 +6002,7 @@
 61054849	prescription initiale hospitalière semestrielle
 61092077	prescription initiale hospitalière semestrielle
 61099043	prescription initiale hospitalière semestrielle
+61111079	prescription initiale hospitalière semestrielle
 61136381	prescription initiale hospitalière semestrielle
 61184814	prescription initiale hospitalière semestrielle
 61217812	prescription initiale hospitalière semestrielle
@@ -6041,6 +6055,7 @@
 62758831	prescription initiale hospitalière semestrielle
 62809489	prescription initiale hospitalière semestrielle
 62820471	prescription initiale hospitalière semestrielle
+62853980	prescription initiale hospitalière semestrielle
 62915211	prescription initiale hospitalière semestrielle
 62981909	prescription initiale hospitalière semestrielle
 62984481	prescription initiale hospitalière semestrielle
@@ -6078,6 +6093,7 @@
 63779682	prescription initiale hospitalière semestrielle
 63818797	prescription initiale hospitalière semestrielle
 63834189	prescription initiale hospitalière semestrielle
+63859922	prescription initiale hospitalière semestrielle
 63894229	prescription initiale hospitalière semestrielle
 63898099	prescription initiale hospitalière semestrielle
 63931834	prescription initiale hospitalière semestrielle
@@ -6141,6 +6157,7 @@
 65539020	prescription initiale hospitalière semestrielle
 65584058	prescription initiale hospitalière semestrielle
 65587061	prescription initiale hospitalière semestrielle
+65618247	prescription initiale hospitalière semestrielle
 65628437	prescription initiale hospitalière semestrielle
 65639871	prescription initiale hospitalière semestrielle
 65652210	prescription initiale hospitalière semestrielle
@@ -6226,6 +6243,7 @@
 68294455	prescription initiale hospitalière semestrielle
 68307714	prescription initiale hospitalière semestrielle
 68330403	prescription initiale hospitalière semestrielle
+68355043	prescription initiale hospitalière semestrielle
 68381052	prescription initiale hospitalière semestrielle
 68388716	prescription initiale hospitalière semestrielle
 68495604	prescription initiale hospitalière semestrielle
@@ -6504,7 +6522,6 @@
 69998003	prescription limitée à 12 semaines
 60047182	prescription limitée à 4 semaines
 60059081	prescription limitée à 4 semaines
-60075370	prescription limitée à 4 semaines
 60108518	prescription limitée à 4 semaines
 60179839	prescription limitée à 4 semaines
 60186584	prescription limitée à 4 semaines
@@ -6655,6 +6672,7 @@
 63864524	prescription limitée à 4 semaines
 63918395	prescription limitée à 4 semaines
 63930084	prescription limitée à 4 semaines
+63970958	prescription limitée à 4 semaines
 64119540	prescription limitée à 4 semaines
 64127380	prescription limitée à 4 semaines
 64156738	prescription limitée à 4 semaines
@@ -6722,6 +6740,7 @@
 65821685	prescription limitée à 4 semaines
 65870700	prescription limitée à 4 semaines
 65874289	prescription limitée à 4 semaines
+65880064	prescription limitée à 4 semaines
 65883886	prescription limitée à 4 semaines
 65904024	prescription limitée à 4 semaines
 66002735	prescription limitée à 4 semaines
@@ -6799,6 +6818,7 @@
 67976474	prescription limitée à 4 semaines
 68001856	prescription limitée à 4 semaines
 68055124	prescription limitée à 4 semaines
+68065061	prescription limitée à 4 semaines
 68065346	prescription limitée à 4 semaines
 68108025	prescription limitée à 4 semaines
 68127381	prescription limitée à 4 semaines
@@ -6925,7 +6945,6 @@
 60535915	prescription réservée aux spécialistes et services HEMATOLOGIE
 60569173	prescription réservée aux spécialistes et services HEMATOLOGIE
 60589496	prescription réservée aux spécialistes et services HEMATOLOGIE
-60622302	prescription réservée aux spécialistes et services HEMATOLOGIE
 60626514	prescription réservée aux spécialistes et services HEMATOLOGIE
 60632111	prescription réservée aux spécialistes et services HEMATOLOGIE
 60635068	prescription réservée aux spécialistes et services HEMATOLOGIE
@@ -7099,7 +7118,6 @@
 62990388	prescription réservée aux spécialistes et services HEMATOLOGIE
 62990833	prescription réservée aux spécialistes et services HEMATOLOGIE
 63010901	prescription réservée aux spécialistes et services HEMATOLOGIE
-63012197	prescription réservée aux spécialistes et services HEMATOLOGIE
 63028422	prescription réservée aux spécialistes et services HEMATOLOGIE
 63053030	prescription réservée aux spécialistes et services HEMATOLOGIE
 63055444	prescription réservée aux spécialistes et services HEMATOLOGIE
@@ -7136,6 +7154,7 @@
 63445939	prescription réservée aux spécialistes et services HEMATOLOGIE
 63457489	prescription réservée aux spécialistes et services HEMATOLOGIE
 63510618	prescription réservée aux spécialistes et services HEMATOLOGIE
+63534583	prescription réservée aux spécialistes et services HEMATOLOGIE
 63538165	prescription réservée aux spécialistes et services HEMATOLOGIE
 63551287	prescription réservée aux spécialistes et services HEMATOLOGIE
 63562134	prescription réservée aux spécialistes et services HEMATOLOGIE
@@ -7325,6 +7344,7 @@
 65842918	prescription réservée aux spécialistes et services HEMATOLOGIE
 65864619	prescription réservée aux spécialistes et services HEMATOLOGIE
 65894174	prescription réservée aux spécialistes et services HEMATOLOGIE
+65911410	prescription réservée aux spécialistes et services HEMATOLOGIE
 65918903	prescription réservée aux spécialistes et services HEMATOLOGIE
 65919841	prescription réservée aux spécialistes et services HEMATOLOGIE
 65938521	prescription réservée aux spécialistes et services HEMATOLOGIE
@@ -7458,7 +7478,6 @@
 67671540	prescription réservée aux spécialistes et services HEMATOLOGIE
 67675236	prescription réservée aux spécialistes et services HEMATOLOGIE
 67694966	prescription réservée aux spécialistes et services HEMATOLOGIE
-67695281	prescription réservée aux spécialistes et services HEMATOLOGIE
 67713231	prescription réservée aux spécialistes et services HEMATOLOGIE
 67725963	prescription réservée aux spécialistes et services HEMATOLOGIE
 67758269	prescription réservée aux spécialistes et services HEMATOLOGIE
@@ -7483,6 +7502,7 @@
 68194106	prescription réservée aux spécialistes et services HEMATOLOGIE
 68196114	prescription réservée aux spécialistes et services HEMATOLOGIE
 68252132	prescription réservée aux spécialistes et services HEMATOLOGIE
+68271321	prescription réservée aux spécialistes et services HEMATOLOGIE
 68310468	prescription réservée aux spécialistes et services HEMATOLOGIE
 68318034	prescription réservée aux spécialistes et services HEMATOLOGIE
 68335311	prescription réservée aux spécialistes et services HEMATOLOGIE
@@ -7738,6 +7758,7 @@
 62848645	prescription réservée aux spécialistes et services CARDIOLOGIE
 62867631	prescription réservée aux spécialistes et services CARDIOLOGIE
 62892314	prescription réservée aux spécialistes et services CARDIOLOGIE
+62959994	prescription réservée aux spécialistes et services CARDIOLOGIE
 62997144	prescription réservée aux spécialistes et services CARDIOLOGIE
 62997831	prescription réservée aux spécialistes et services CARDIOLOGIE
 63092880	prescription réservée aux spécialistes et services CARDIOLOGIE
@@ -8264,6 +8285,7 @@
 68856759	réservé à l'usage en situation d'urgence selon l'article R5121-96 du code de la santé publique
 68886446	réservé à l'usage en situation d'urgence selon l'article R5121-96 du code de la santé publique
 68888874	réservé à l'usage en situation d'urgence selon l'article R5121-96 du code de la santé publique
+68941501	réservé à l'usage en situation d'urgence selon l'article R5121-96 du code de la santé publique
 68942457	réservé à l'usage en situation d'urgence selon l'article R5121-96 du code de la santé publique
 68968587	réservé à l'usage en situation d'urgence selon l'article R5121-96 du code de la santé publique
 68986795	réservé à l'usage en situation d'urgence selon l'article R5121-96 du code de la santé publique
@@ -8392,7 +8414,6 @@
 64874592	prescription réservée aux médecins spécialistes ou qualifiés en médecine générale titulaires de la capacité de gérontologie
 64898084	prescription réservée aux médecins spécialistes ou qualifiés en médecine générale titulaires de la capacité de gérontologie
 64979294	prescription réservée aux médecins spécialistes ou qualifiés en médecine générale titulaires de la capacité de gérontologie
-64980720	prescription réservée aux médecins spécialistes ou qualifiés en médecine générale titulaires de la capacité de gérontologie
 65254676	prescription réservée aux médecins spécialistes ou qualifiés en médecine générale titulaires de la capacité de gérontologie
 65347835	prescription réservée aux médecins spécialistes ou qualifiés en médecine générale titulaires de la capacité de gérontologie
 65505954	prescription réservée aux médecins spécialistes ou qualifiés en médecine générale titulaires de la capacité de gérontologie
@@ -8549,7 +8570,6 @@
 64898084	prescription initiale annuelle réservée à certains spécialistes
 64901947	prescription initiale annuelle réservée à certains spécialistes
 64979294	prescription initiale annuelle réservée à certains spécialistes
-64980720	prescription initiale annuelle réservée à certains spécialistes
 65013629	prescription initiale annuelle réservée à certains spécialistes
 65254676	prescription initiale annuelle réservée à certains spécialistes
 65347835	prescription initiale annuelle réservée à certains spécialistes
@@ -8934,7 +8954,6 @@
 61447770	renouvellement de la prescription réservé aux spécialistes en HEPATO/GASTRO-ENTEROLOGIE
 61952616	renouvellement de la prescription réservé aux spécialistes en HEPATO/GASTRO-ENTEROLOGIE
 62304120	renouvellement de la prescription réservé aux spécialistes en HEPATO/GASTRO-ENTEROLOGIE
-62457931	renouvellement de la prescription réservé aux spécialistes en HEPATO/GASTRO-ENTEROLOGIE
 62832598	renouvellement de la prescription réservé aux spécialistes en HEPATO/GASTRO-ENTEROLOGIE
 62983550	renouvellement de la prescription réservé aux spécialistes en HEPATO/GASTRO-ENTEROLOGIE
 63485353	renouvellement de la prescription réservé aux spécialistes en HEPATO/GASTRO-ENTEROLOGIE
@@ -8944,12 +8963,10 @@
 64911770	renouvellement de la prescription réservé aux spécialistes en HEPATO/GASTRO-ENTEROLOGIE
 65074589	renouvellement de la prescription réservé aux spécialistes en HEPATO/GASTRO-ENTEROLOGIE
 65235067	renouvellement de la prescription réservé aux spécialistes en HEPATO/GASTRO-ENTEROLOGIE
-65852428	renouvellement de la prescription réservé aux spécialistes en HEPATO/GASTRO-ENTEROLOGIE
 65896314	renouvellement de la prescription réservé aux spécialistes en HEPATO/GASTRO-ENTEROLOGIE
 66544554	renouvellement de la prescription réservé aux spécialistes en HEPATO/GASTRO-ENTEROLOGIE
 66554616	renouvellement de la prescription réservé aux spécialistes en HEPATO/GASTRO-ENTEROLOGIE
 66687082	renouvellement de la prescription réservé aux spécialistes en HEPATO/GASTRO-ENTEROLOGIE
-66709721	renouvellement de la prescription réservé aux spécialistes en HEPATO/GASTRO-ENTEROLOGIE
 67423566	renouvellement de la prescription réservé aux spécialistes en HEPATO/GASTRO-ENTEROLOGIE
 67911925	renouvellement de la prescription réservé aux spécialistes en HEPATO/GASTRO-ENTEROLOGIE
 68535739	renouvellement de la prescription réservé aux spécialistes en HEPATO/GASTRO-ENTEROLOGIE
@@ -8969,7 +8986,6 @@
 61483122	renouvellement de la prescription réservé aux spécialistes en MEDECINE INTERNE
 62304120	renouvellement de la prescription réservé aux spécialistes en MEDECINE INTERNE
 62343034	renouvellement de la prescription réservé aux spécialistes en MEDECINE INTERNE
-62457931	renouvellement de la prescription réservé aux spécialistes en MEDECINE INTERNE
 62751438	renouvellement de la prescription réservé aux spécialistes en MEDECINE INTERNE
 62832598	renouvellement de la prescription réservé aux spécialistes en MEDECINE INTERNE
 63428039	renouvellement de la prescription réservé aux spécialistes en MEDECINE INTERNE
@@ -8982,13 +8998,11 @@
 64911770	renouvellement de la prescription réservé aux spécialistes en MEDECINE INTERNE
 65074589	renouvellement de la prescription réservé aux spécialistes en MEDECINE INTERNE
 65235067	renouvellement de la prescription réservé aux spécialistes en MEDECINE INTERNE
-65852428	renouvellement de la prescription réservé aux spécialistes en MEDECINE INTERNE
 65896314	renouvellement de la prescription réservé aux spécialistes en MEDECINE INTERNE
 65992266	renouvellement de la prescription réservé aux spécialistes en MEDECINE INTERNE
 66544554	renouvellement de la prescription réservé aux spécialistes en MEDECINE INTERNE
 66554616	renouvellement de la prescription réservé aux spécialistes en MEDECINE INTERNE
 66687082	renouvellement de la prescription réservé aux spécialistes en MEDECINE INTERNE
-66709721	renouvellement de la prescription réservé aux spécialistes en MEDECINE INTERNE
 66848183	renouvellement de la prescription réservé aux spécialistes en MEDECINE INTERNE
 67423566	renouvellement de la prescription réservé aux spécialistes en MEDECINE INTERNE
 68499606	renouvellement de la prescription réservé aux spécialistes en MEDECINE INTERNE
@@ -9059,6 +9073,7 @@
 66082489	prescription réservée aux spécialistes et services OPHTALMOLOGIE
 66112231	prescription réservée aux spécialistes et services OPHTALMOLOGIE
 66146931	prescription réservée aux spécialistes et services OPHTALMOLOGIE
+66199439	prescription réservée aux spécialistes et services OPHTALMOLOGIE
 66421434	prescription réservée aux spécialistes et services OPHTALMOLOGIE
 66691223	prescription réservée aux spécialistes et services OPHTALMOLOGIE
 66716580	prescription réservée aux spécialistes et services OPHTALMOLOGIE
@@ -9108,6 +9123,7 @@
 60889547	renouvellement de la prescription réservé aux spécialistes en ONCOLOGIE MEDICALE
 60926629	renouvellement de la prescription réservé aux spécialistes en ONCOLOGIE MEDICALE
 60973899	renouvellement de la prescription réservé aux spécialistes en ONCOLOGIE MEDICALE
+61111079	renouvellement de la prescription réservé aux spécialistes en ONCOLOGIE MEDICALE
 61136381	renouvellement de la prescription réservé aux spécialistes en ONCOLOGIE MEDICALE
 61184814	renouvellement de la prescription réservé aux spécialistes en ONCOLOGIE MEDICALE
 61237544	renouvellement de la prescription réservé aux spécialistes en ONCOLOGIE MEDICALE
@@ -9128,6 +9144,7 @@
 62343034	renouvellement de la prescription réservé aux spécialistes en ONCOLOGIE MEDICALE
 62751438	renouvellement de la prescription réservé aux spécialistes en ONCOLOGIE MEDICALE
 62820471	renouvellement de la prescription réservé aux spécialistes en ONCOLOGIE MEDICALE
+62853980	renouvellement de la prescription réservé aux spécialistes en ONCOLOGIE MEDICALE
 63054335	renouvellement de la prescription réservé aux spécialistes en ONCOLOGIE MEDICALE
 63150294	renouvellement de la prescription réservé aux spécialistes en ONCOLOGIE MEDICALE
 63212461	renouvellement de la prescription réservé aux spécialistes en ONCOLOGIE MEDICALE
@@ -9162,6 +9179,7 @@
 65117670	renouvellement de la prescription réservé aux spécialistes en ONCOLOGIE MEDICALE
 65235067	renouvellement de la prescription réservé aux spécialistes en ONCOLOGIE MEDICALE
 65379092	renouvellement de la prescription réservé aux spécialistes en ONCOLOGIE MEDICALE
+65618247	renouvellement de la prescription réservé aux spécialistes en ONCOLOGIE MEDICALE
 65628437	renouvellement de la prescription réservé aux spécialistes en ONCOLOGIE MEDICALE
 65652210	renouvellement de la prescription réservé aux spécialistes en ONCOLOGIE MEDICALE
 65724841	renouvellement de la prescription réservé aux spécialistes en ONCOLOGIE MEDICALE
@@ -9189,6 +9207,7 @@
 68135773	renouvellement de la prescription réservé aux spécialistes en ONCOLOGIE MEDICALE
 68228291	renouvellement de la prescription réservé aux spécialistes en ONCOLOGIE MEDICALE
 68307714	renouvellement de la prescription réservé aux spécialistes en ONCOLOGIE MEDICALE
+68355043	renouvellement de la prescription réservé aux spécialistes en ONCOLOGIE MEDICALE
 68388716	renouvellement de la prescription réservé aux spécialistes en ONCOLOGIE MEDICALE
 68495604	renouvellement de la prescription réservé aux spécialistes en ONCOLOGIE MEDICALE
 68535739	renouvellement de la prescription réservé aux spécialistes en ONCOLOGIE MEDICALE
@@ -9269,6 +9288,7 @@
 62403086	prescription réservée aux spécialistes et services RHUMATOLOGIE
 62412256	prescription réservée aux spécialistes et services RHUMATOLOGIE
 62420687	prescription réservée aux spécialistes et services RHUMATOLOGIE
+62457931	prescription réservée aux spécialistes et services RHUMATOLOGIE
 62464897	prescription réservée aux spécialistes et services RHUMATOLOGIE
 62497388	prescription réservée aux spécialistes et services RHUMATOLOGIE
 62516116	prescription réservée aux spécialistes et services RHUMATOLOGIE
@@ -9369,6 +9389,7 @@
 65739590	prescription réservée aux spécialistes et services RHUMATOLOGIE
 65774591	prescription réservée aux spécialistes et services RHUMATOLOGIE
 65837903	prescription réservée aux spécialistes et services RHUMATOLOGIE
+65852428	prescription réservée aux spécialistes et services RHUMATOLOGIE
 65864619	prescription réservée aux spécialistes et services RHUMATOLOGIE
 65881305	prescription réservée aux spécialistes et services RHUMATOLOGIE
 65973337	prescription réservée aux spécialistes et services RHUMATOLOGIE
@@ -9384,7 +9405,6 @@
 66170398	prescription réservée aux spécialistes et services RHUMATOLOGIE
 66178765	prescription réservée aux spécialistes et services RHUMATOLOGIE
 66217549	prescription réservée aux spécialistes et services RHUMATOLOGIE
-66218213	prescription réservée aux spécialistes et services RHUMATOLOGIE
 66253470	prescription réservée aux spécialistes et services RHUMATOLOGIE
 66291777	prescription réservée aux spécialistes et services RHUMATOLOGIE
 66297328	prescription réservée aux spécialistes et services RHUMATOLOGIE
@@ -9472,7 +9492,6 @@
 69847318	prescription réservée aux spécialistes et services RHUMATOLOGIE
 69875545	prescription réservée aux spécialistes et services RHUMATOLOGIE
 69949390	prescription réservée aux spécialistes et services RHUMATOLOGIE
-60075370	délivrance fractionnée de 7 jours
 60179839	délivrance fractionnée de 7 jours
 60204573	délivrance fractionnée de 7 jours
 60282999	délivrance fractionnée de 7 jours
@@ -9679,6 +9698,7 @@
 60998856	prescription initiale réservée à certains spécialistes
 61045978	prescription initiale réservée à certains spécialistes
 61087240	prescription initiale réservée à certains spécialistes
+61111079	prescription initiale réservée à certains spécialistes
 61139833	prescription initiale réservée à certains spécialistes
 61144346	prescription initiale réservée à certains spécialistes
 61184814	prescription initiale réservée à certains spécialistes
@@ -9745,10 +9765,12 @@
 62753777	prescription initiale réservée à certains spécialistes
 62820471	prescription initiale réservée à certains spécialistes
 62832598	prescription initiale réservée à certains spécialistes
+62853980	prescription initiale réservée à certains spécialistes
 62867631	prescription initiale réservée à certains spécialistes
 62872308	prescription initiale réservée à certains spécialistes
 62892314	prescription initiale réservée à certains spécialistes
 62899611	prescription initiale réservée à certains spécialistes
+62959994	prescription initiale réservée à certains spécialistes
 62983550	prescription initiale réservée à certains spécialistes
 62997144	prescription initiale réservée à certains spécialistes
 63009443	prescription initiale réservée à certains spécialistes
@@ -9855,6 +9877,7 @@
 65591063	prescription initiale réservée à certains spécialistes
 65593826	prescription initiale réservée à certains spécialistes
 65599341	prescription initiale réservée à certains spécialistes
+65618247	prescription initiale réservée à certains spécialistes
 65628437	prescription initiale réservée à certains spécialistes
 65652210	prescription initiale réservée à certains spécialistes
 65658665	prescription initiale réservée à certains spécialistes
@@ -9942,6 +9965,7 @@
 68296050	prescription initiale réservée à certains spécialistes
 68307714	prescription initiale réservée à certains spécialistes
 68319944	prescription initiale réservée à certains spécialistes
+68355043	prescription initiale réservée à certains spécialistes
 68380153	prescription initiale réservée à certains spécialistes
 68388716	prescription initiale réservée à certains spécialistes
 68428420	prescription initiale réservée à certains spécialistes
@@ -10053,6 +10077,7 @@
 61082122	prescription réservée aux spécialistes et services DERMATOLOGIE
 61187835	prescription réservée aux spécialistes et services DERMATOLOGIE
 61192750	prescription réservée aux spécialistes et services DERMATOLOGIE
+61200478	prescription réservée aux spécialistes et services DERMATOLOGIE
 61320748	prescription réservée aux spécialistes et services DERMATOLOGIE
 61339773	prescription réservée aux spécialistes et services DERMATOLOGIE
 61365985	prescription réservée aux spécialistes et services DERMATOLOGIE
@@ -10084,6 +10109,7 @@
 62412256	prescription réservée aux spécialistes et services DERMATOLOGIE
 62420687	prescription réservée aux spécialistes et services DERMATOLOGIE
 62444268	prescription réservée aux spécialistes et services DERMATOLOGIE
+62457931	prescription réservée aux spécialistes et services DERMATOLOGIE
 62464897	prescription réservée aux spécialistes et services DERMATOLOGIE
 62497388	prescription réservée aux spécialistes et services DERMATOLOGIE
 62515797	prescription réservée aux spécialistes et services DERMATOLOGIE
@@ -10183,6 +10209,7 @@
 65620419	prescription réservée aux spécialistes et services DERMATOLOGIE
 65804497	prescription réservée aux spécialistes et services DERMATOLOGIE
 65837903	prescription réservée aux spécialistes et services DERMATOLOGIE
+65852428	prescription réservée aux spécialistes et services DERMATOLOGIE
 65864619	prescription réservée aux spécialistes et services DERMATOLOGIE
 65957169	prescription réservée aux spécialistes et services DERMATOLOGIE
 65973337	prescription réservée aux spécialistes et services DERMATOLOGIE
@@ -10335,6 +10362,7 @@
 60709020	renouvellement de la prescription réservé aux spécialistes en HEMATOLOGIE
 60889547	renouvellement de la prescription réservé aux spécialistes en HEMATOLOGIE
 60926629	renouvellement de la prescription réservé aux spécialistes en HEMATOLOGIE
+61111079	renouvellement de la prescription réservé aux spécialistes en HEMATOLOGIE
 61136381	renouvellement de la prescription réservé aux spécialistes en HEMATOLOGIE
 61184814	renouvellement de la prescription réservé aux spécialistes en HEMATOLOGIE
 61237544	renouvellement de la prescription réservé aux spécialistes en HEMATOLOGIE
@@ -10355,6 +10383,7 @@
 62343034	renouvellement de la prescription réservé aux spécialistes en HEMATOLOGIE
 62751438	renouvellement de la prescription réservé aux spécialistes en HEMATOLOGIE
 62820471	renouvellement de la prescription réservé aux spécialistes en HEMATOLOGIE
+62853980	renouvellement de la prescription réservé aux spécialistes en HEMATOLOGIE
 63054335	renouvellement de la prescription réservé aux spécialistes en HEMATOLOGIE
 63150294	renouvellement de la prescription réservé aux spécialistes en HEMATOLOGIE
 63212461	renouvellement de la prescription réservé aux spécialistes en HEMATOLOGIE
@@ -10389,6 +10418,7 @@
 65117670	renouvellement de la prescription réservé aux spécialistes en HEMATOLOGIE
 65235067	renouvellement de la prescription réservé aux spécialistes en HEMATOLOGIE
 65379092	renouvellement de la prescription réservé aux spécialistes en HEMATOLOGIE
+65618247	renouvellement de la prescription réservé aux spécialistes en HEMATOLOGIE
 65628437	renouvellement de la prescription réservé aux spécialistes en HEMATOLOGIE
 65652210	renouvellement de la prescription réservé aux spécialistes en HEMATOLOGIE
 65724841	renouvellement de la prescription réservé aux spécialistes en HEMATOLOGIE
@@ -10415,6 +10445,7 @@
 68135773	renouvellement de la prescription réservé aux spécialistes en HEMATOLOGIE
 68228291	renouvellement de la prescription réservé aux spécialistes en HEMATOLOGIE
 68307714	renouvellement de la prescription réservé aux spécialistes en HEMATOLOGIE
+68355043	renouvellement de la prescription réservé aux spécialistes en HEMATOLOGIE
 68388716	renouvellement de la prescription réservé aux spécialistes en HEMATOLOGIE
 68495604	renouvellement de la prescription réservé aux spécialistes en HEMATOLOGIE
 68535739	renouvellement de la prescription réservé aux spécialistes en HEMATOLOGIE
@@ -10645,6 +10676,7 @@
 61182724	prescription hospitalière
 61189195	prescription hospitalière
 61193788	prescription hospitalière
+61200478	prescription hospitalière
 61206641	prescription hospitalière
 61215042	prescription hospitalière
 61226028	prescription hospitalière
@@ -10699,6 +10731,7 @@
 61648467	prescription hospitalière
 61654274	prescription hospitalière
 61673260	prescription hospitalière
+61673367	prescription hospitalière
 61673965	prescription hospitalière
 61680479	prescription hospitalière
 61683518	prescription hospitalière
@@ -10882,7 +10915,6 @@
 62990833	prescription hospitalière
 62994632	prescription hospitalière
 62997831	prescription hospitalière
-63012197	prescription hospitalière
 63012514	prescription hospitalière
 63022907	prescription hospitalière
 63030672	prescription hospitalière
@@ -10946,6 +10978,7 @@
 63501366	prescription hospitalière
 63510618	prescription hospitalière
 63513482	prescription hospitalière
+63534583	prescription hospitalière
 63538165	prescription hospitalière
 63549012	prescription hospitalière
 63571521	prescription hospitalière
@@ -11283,6 +11316,7 @@
 65870700	prescription hospitalière
 65894174	prescription hospitalière
 65905051	prescription hospitalière
+65911410	prescription hospitalière
 65913265	prescription hospitalière
 65918903	prescription hospitalière
 65919841	prescription hospitalière
@@ -11576,6 +11610,7 @@
 68225911	prescription hospitalière
 68250156	prescription hospitalière
 68252641	prescription hospitalière
+68271321	prescription hospitalière
 68272672	prescription hospitalière
 68291320	prescription hospitalière
 68292358	prescription hospitalière
@@ -11805,7 +11840,6 @@
 69903585	prescription hospitalière
 69919835	prescription hospitalière
 69921291	prescription hospitalière
-69931556	prescription hospitalière
 69935992	prescription hospitalière
 69941194	prescription hospitalière
 69945545	prescription hospitalière
@@ -11837,14 +11871,12 @@
 61952616	renouvellement de la prescription réservé aux spécialistes en PEDIATRIE
 62039227	renouvellement de la prescription réservé aux spécialistes en PEDIATRIE
 62313468	renouvellement de la prescription réservé aux spécialistes en PEDIATRIE
-62457931	renouvellement de la prescription réservé aux spécialistes en PEDIATRIE
 62832598	renouvellement de la prescription réservé aux spécialistes en PEDIATRIE
 62983550	renouvellement de la prescription réservé aux spécialistes en PEDIATRIE
 63618451	renouvellement de la prescription réservé aux spécialistes en PEDIATRIE
 64336907	renouvellement de la prescription réservé aux spécialistes en PEDIATRIE
 64376734	renouvellement de la prescription réservé aux spécialistes en PEDIATRIE
 64530919	renouvellement de la prescription réservé aux spécialistes en PEDIATRIE
-65852428	renouvellement de la prescription réservé aux spécialistes en PEDIATRIE
 66173348	renouvellement de la prescription réservé aux spécialistes en PEDIATRIE
 66848183	renouvellement de la prescription réservé aux spécialistes en PEDIATRIE
 67911925	renouvellement de la prescription réservé aux spécialistes en PEDIATRIE
@@ -12161,17 +12193,13 @@
 62206181	prescription réservée aux spécialistes CHIRURGIE CARDIAQUE
 60205159	renouvellement de la prescription réservé aux spécialistes en DERMATOLOGIE
 60627865	renouvellement de la prescription réservé aux spécialistes en DERMATOLOGIE
-62457931	renouvellement de la prescription réservé aux spécialistes en DERMATOLOGIE
-65852428	renouvellement de la prescription réservé aux spécialistes en DERMATOLOGIE
 65992266	renouvellement de la prescription réservé aux spécialistes en DERMATOLOGIE
 69150269	renouvellement de la prescription réservé aux spécialistes en DERMATOLOGIE
 69596271	renouvellement de la prescription réservé aux spécialistes en DERMATOLOGIE
 60205159	renouvellement de la prescription réservé aux spécialistes en RHUMATOLOGIE
 60627865	renouvellement de la prescription réservé aux spécialistes en RHUMATOLOGIE
 60787186	renouvellement de la prescription réservé aux spécialistes en RHUMATOLOGIE
-62457931	renouvellement de la prescription réservé aux spécialistes en RHUMATOLOGIE
 64530919	renouvellement de la prescription réservé aux spécialistes en RHUMATOLOGIE
-65852428	renouvellement de la prescription réservé aux spécialistes en RHUMATOLOGIE
 68092884	renouvellement de la prescription réservé aux spécialistes en RHUMATOLOGIE
 69858631	renouvellement de la prescription réservé aux spécialistes en RHUMATOLOGIE
 61139833	prescription réservée aux spécialistes et services NEUROPSYCHIATRIE
@@ -12453,6 +12481,7 @@
 60211183	liste I
 60212424	liste I
 60213914	liste I
+60214247	liste I
 60214350	liste I
 60215018	liste I
 60216127	liste I
@@ -12527,7 +12556,6 @@
 60282789	liste I
 60284142	liste I
 60284377	liste I
-60284516	liste I
 60286296	liste I
 60286346	liste I
 60287206	liste I
@@ -12896,7 +12924,6 @@
 60620988	liste I
 60621264	liste I
 60621442	liste I
-60622302	liste I
 60623831	liste I
 60624171	liste I
 60625647	liste I
@@ -13455,6 +13482,7 @@
 61109509	liste I
 61109911	liste I
 61110397	liste I
+61111079	liste I
 61111385	liste I
 61111556	liste I
 61111570	liste I
@@ -13569,6 +13597,7 @@
 61197904	liste I
 61198803	liste I
 61200414	liste I
+61200478	liste I
 61200510	liste I
 61200859	liste I
 61201249	liste I
@@ -13604,6 +13633,7 @@
 61232102	liste I
 61233389	liste I
 61234861	liste I
+61235479	liste I
 61235810	liste I
 61236257	liste I
 61237448	liste I
@@ -14086,6 +14116,7 @@
 61671836	liste I
 61672151	liste I
 61673260	liste I
+61673367	liste I
 61673399	liste I
 61673424	liste I
 61673680	liste I
@@ -14147,7 +14178,6 @@
 61711184	liste I
 61712585	liste I
 61713388	liste I
-61713477	liste I
 61714127	liste I
 61714383	liste I
 61715154	liste I
@@ -14233,7 +14263,6 @@
 61789941	liste I
 61791198	liste I
 61792923	liste I
-61794949	liste I
 61796551	liste I
 61797226	liste I
 61798869	liste I
@@ -14371,6 +14400,7 @@
 61921510	liste I
 61923059	liste I
 61923340	liste I
+61923397	liste I
 61923493	liste I
 61923511	liste I
 61924200	liste I
@@ -14416,7 +14446,6 @@
 61955498	liste I
 61955523	liste I
 61955644	liste I
-61956276	liste I
 61956319	liste I
 61957549	liste I
 61958462	liste I
@@ -14424,6 +14453,7 @@
 61958925	liste I
 61959265	liste I
 61960118	liste I
+61960157	liste I
 61961476	liste I
 61962350	liste I
 61962699	liste I
@@ -14553,6 +14583,7 @@
 62071552	liste I
 62075038	liste I
 62076503	liste I
+62078326	liste I
 62078365	liste I
 62079435	liste I
 62079531	liste I
@@ -14780,6 +14811,7 @@
 62286576	liste I
 62286964	liste I
 62287824	liste I
+62290457	liste I
 62290927	liste I
 62292771	liste I
 62293332	liste I
@@ -15104,6 +15136,7 @@
 62595850	liste I
 62597050	liste I
 62597239	liste I
+62597545	liste I
 62597926	liste I
 62598280	liste I
 62599329	liste I
@@ -15125,6 +15158,7 @@
 62611660	liste I
 62611895	liste I
 62612837	liste I
+62613145	liste I
 62614667	liste I
 62615406	liste I
 62615559	liste I
@@ -15333,6 +15367,7 @@
 62806062	liste I
 62806411	liste I
 62806614	liste I
+62807029	liste I
 62808088	liste I
 62809489	liste I
 62809635	liste I
@@ -15381,6 +15416,7 @@
 62851214	liste I
 62851449	liste I
 62852526	liste I
+62853980	liste I
 62854032	liste I
 62854527	liste I
 62856453	liste I
@@ -15442,6 +15478,7 @@
 62904987	liste I
 62905911	liste I
 62907143	liste I
+62908697	liste I
 62912304	liste I
 62913185	liste I
 62914611	liste I
@@ -15495,6 +15532,7 @@
 62952964	liste I
 62953322	liste I
 62955775	liste I
+62959994	liste I
 62960231	liste I
 62960765	liste I
 62961098	liste I
@@ -15558,7 +15596,6 @@
 63011070	liste I
 63011177	liste I
 63011444	liste I
-63012197	liste I
 63012514	liste I
 63017696	liste I
 63018531	liste I
@@ -15878,6 +15915,7 @@
 63313930	liste I
 63313994	liste I
 63314092	liste I
+63314847	liste I
 63316225	liste I
 63318030	liste I
 63318475	liste I
@@ -15925,6 +15963,7 @@
 63366057	liste I
 63367401	liste I
 63367821	liste I
+63368528	liste I
 63369053	liste I
 63369480	liste I
 63369594	liste I
@@ -16111,6 +16150,7 @@
 63527336	liste I
 63529910	liste I
 63531498	liste I
+63534583	liste I
 63535151	liste I
 63536698	liste I
 63538165	liste I
@@ -16133,13 +16173,11 @@
 63556149	liste I
 63558075	liste I
 63558577	liste I
-63559394	liste I
 63560165	liste I
 63561242	liste I
 63562134	liste I
 63563250	liste I
 63564053	liste I
-63564797	liste I
 63564808	liste I
 63565244	liste I
 63566111	liste I
@@ -16199,6 +16237,7 @@
 63610757	liste I
 63610885	liste I
 63611923	liste I
+63612719	liste I
 63615576	liste I
 63617876	liste I
 63618451	liste I
@@ -16232,6 +16271,7 @@
 63647104	liste I
 63647467	liste I
 63648081	liste I
+63649055	liste I
 63650748	liste I
 63650876	liste I
 63652083	liste I
@@ -16249,6 +16289,7 @@
 63667263	liste I
 63669727	liste I
 63670380	liste I
+63671265	liste I
 63671347	liste I
 63672488	liste I
 63673608	liste I
@@ -16420,6 +16461,7 @@
 63857729	liste I
 63857992	liste I
 63859865	liste I
+63859922	liste I
 63861752	liste I
 63862669	liste I
 63864524	liste I
@@ -16836,6 +16878,7 @@
 64255608	liste I
 64256749	liste I
 64256891	liste I
+64257623	liste I
 64260345	liste I
 64260929	liste I
 64264685	liste I
@@ -16989,6 +17032,7 @@
 64392560	liste I
 64393420	liste I
 64394668	liste I
+64394718	liste I
 64395332	liste I
 64395866	liste I
 64395923	liste I
@@ -17053,6 +17097,7 @@
 64444441	liste I
 64445027	liste I
 64445956	liste I
+64446079	liste I
 64447081	liste I
 64448518	liste I
 64449755	liste I
@@ -17216,6 +17261,7 @@
 64593766	liste I
 64595144	liste I
 64596029	liste I
+64596883	liste I
 64597615	liste I
 64598514	liste I
 64599178	liste I
@@ -17606,6 +17652,7 @@
 64922489	liste I
 64925631	liste I
 64926466	liste I
+64927333	liste I
 64928570	liste I
 64929099	liste I
 64930226	liste I
@@ -17676,7 +17723,6 @@
 64979294	liste I
 64979305	liste I
 64980414	liste I
-64980720	liste I
 64981594	liste I
 64982194	liste I
 64983143	liste I
@@ -18403,7 +18449,9 @@
 65616495	liste I
 65617572	liste I
 65618215	liste I
+65618247	liste I
 65619363	liste I
+65619527	liste I
 65620419	liste I
 65620522	liste I
 65620892	liste I
@@ -18517,6 +18565,7 @@
 65707219	liste I
 65708666	liste I
 65708755	liste I
+65709857	liste I
 65711858	liste I
 65713115	liste I
 65714530	liste I
@@ -18590,6 +18639,7 @@
 65773258	liste I
 65773429	liste I
 65774591	liste I
+65775647	liste I
 65775864	liste I
 65776902	liste I
 65777420	liste I
@@ -18605,6 +18655,7 @@
 65787731	liste I
 65788737	liste I
 65793983	liste I
+65795393	liste I
 65795735	liste I
 65795991	liste I
 65796011	liste I
@@ -18719,6 +18770,7 @@
 65908097	liste I
 65909683	liste I
 65910283	liste I
+65911410	liste I
 65912665	liste I
 65913137	liste I
 65913265	liste I
@@ -18819,6 +18871,7 @@
 65993012	liste I
 65993400	liste I
 65993464	liste I
+65994274	liste I
 65994484	liste I
 65995643	liste I
 65998504	liste I
@@ -18887,6 +18940,7 @@
 66057308	liste I
 66057945	liste I
 66058449	liste I
+66060208	liste I
 66061826	liste I
 66063364	liste I
 66063738	liste I
@@ -18996,6 +19050,7 @@
 66158136	liste I
 66158474	liste I
 66159149	liste I
+66159996	liste I
 66160525	liste I
 66160831	liste I
 66161755	liste I
@@ -19045,6 +19100,7 @@
 66197477	liste I
 66198173	liste I
 66198796	liste I
+66199439	liste I
 66202052	liste I
 66202611	liste I
 66202636	liste I
@@ -19063,11 +19119,11 @@
 66216027	liste I
 66216486	liste I
 66217549	liste I
-66218213	liste I
 66219105	liste I
 66219621	liste I
 66219710	liste I
 66220723	liste I
+66220926	liste I
 66221750	liste I
 66223317	liste I
 66224312	liste I
@@ -19208,6 +19264,7 @@
 66346693	liste I
 66346960	liste I
 66347126	liste I
+66347891	liste I
 66349230	liste I
 66351224	liste I
 66351548	liste I
@@ -19223,6 +19280,7 @@
 66367100	liste I
 66367812	liste I
 66368704	liste I
+66369464	liste I
 66369763	liste I
 66369877	liste I
 66369891	liste I
@@ -19280,9 +19338,11 @@
 66409371	liste I
 66410690	liste I
 66411408	liste I
+66411493	liste I
 66412702	liste I
 66415335	liste I
 66415794	liste I
+66416654	liste I
 66417119	liste I
 66418655	liste I
 66421434	liste I
@@ -19988,6 +20048,7 @@
 67107098	liste I
 67107269	liste I
 67108093	liste I
+67111869	liste I
 67112526	liste I
 67113350	liste I
 67114096	liste I
@@ -20282,7 +20343,6 @@
 67370131	liste I
 67373259	liste I
 67377300	liste I
-67379949	liste I
 67381131	liste I
 67382735	liste I
 67383303	liste I
@@ -20331,6 +20391,7 @@
 67411667	liste I
 67412121	liste I
 67413458	liste I
+67413508	liste I
 67415085	liste I
 67415847	liste I
 67416486	liste I
@@ -20376,6 +20437,7 @@
 67459306	liste I
 67459644	liste I
 67460027	liste I
+67461595	liste I
 67461691	liste I
 67461944	liste I
 67463468	liste I
@@ -20501,7 +20563,6 @@
 67586588	liste I
 67587238	liste I
 67587245	liste I
-67588728	liste I
 67588742	liste I
 67590960	liste I
 67591667	liste I
@@ -20621,7 +20682,6 @@
 67694966	liste I
 67695203	liste I
 67695228	liste I
-67695281	liste I
 67696401	liste I
 67696579	liste I
 67697019	liste I
@@ -20725,6 +20785,7 @@
 67768231	liste I
 67769625	liste I
 67770143	liste I
+67770346	liste I
 67771398	liste I
 67771569	liste I
 67772596	liste I
@@ -21243,6 +21304,7 @@
 68269975	liste I
 68270422	liste I
 68270924	liste I
+68271321	liste I
 68272672	liste I
 68274043	liste I
 68278216	liste I
@@ -21343,6 +21405,7 @@
 68353989	liste I
 68354386	liste I
 68354703	liste I
+68355043	liste I
 68355716	liste I
 68355730	liste I
 68355755	liste I
@@ -21460,6 +21523,7 @@
 68445366	liste I
 68446571	liste I
 68447292	liste I
+68448070	liste I
 68448202	liste I
 68451230	liste I
 68452994	liste I
@@ -21834,8 +21898,10 @@
 68789399	liste I
 68789755	liste I
 68790394	liste I
+68790750	liste I
 68791304	liste I
 68791941	liste I
+68792491	liste I
 68795701	liste I
 68796205	liste I
 68799977	liste I
@@ -21939,6 +22005,7 @@
 68895395	liste I
 68896821	liste I
 68900650	liste I
+68901318	liste I
 68901873	liste I
 68902879	liste I
 68903408	liste I
@@ -21948,6 +22015,7 @@
 68906518	liste I
 68906660	liste I
 68906742	liste I
+68908750	liste I
 68909592	liste I
 68912300	liste I
 68913719	liste I
@@ -21966,7 +22034,6 @@
 68927786	liste I
 68929381	liste I
 68930145	liste I
-68930729	liste I
 68931126	liste I
 68932534	liste I
 68932559	liste I
@@ -21977,6 +22044,7 @@
 68937321	liste I
 68937339	liste I
 68937442	liste I
+68941501	liste I
 68942820	liste I
 68943331	liste I
 68943502	liste I
@@ -22277,6 +22345,7 @@
 69211366	liste I
 69211811	liste I
 69213011	liste I
+69213812	liste I
 69214070	liste I
 69214519	liste I
 69214818	liste I
@@ -22691,6 +22760,7 @@
 69567729	liste I
 69568222	liste I
 69570312	liste I
+69571243	liste I
 69571802	liste I
 69572441	liste I
 69575220	liste I
@@ -22771,6 +22841,7 @@
 69654116	liste I
 69656583	liste I
 69656722	liste I
+69657190	liste I
 69658075	liste I
 69658214	liste I
 69659914	liste I
@@ -22881,6 +22952,7 @@
 69753527	liste I
 69754337	liste I
 69756861	liste I
+69758307	liste I
 69758944	liste I
 69759672	liste I
 69761794	liste I
@@ -22989,6 +23061,7 @@
 69854234	liste I
 69854405	liste I
 69854597	liste I
+69854864	liste I
 69855350	liste I
 69855425	liste I
 69855489	liste I
@@ -23073,7 +23146,6 @@
 69925400	liste I
 69928332	liste I
 69930924	liste I
-69931556	liste I
 69931595	liste I
 69934919	liste I
 69935063	liste I
@@ -23154,7 +23226,6 @@
 60034085	prescription en toutes lettres sur ordonnance sécurisée
 60041560	prescription en toutes lettres sur ordonnance sécurisée
 60059081	prescription en toutes lettres sur ordonnance sécurisée
-60075370	prescription en toutes lettres sur ordonnance sécurisée
 60108518	prescription en toutes lettres sur ordonnance sécurisée
 60152411	prescription en toutes lettres sur ordonnance sécurisée
 60162494	prescription en toutes lettres sur ordonnance sécurisée
@@ -23703,6 +23774,7 @@
 60914235	liste II
 60920487	liste II
 60929194	liste II
+60930912	liste II
 60940721	liste II
 60945259	liste II
 60947025	liste II
@@ -24253,7 +24325,6 @@
 65033286	liste II
 65054729	liste II
 65058282	liste II
-65065017	liste II
 65078623	liste II
 65094360	liste II
 65097011	liste II
@@ -24350,6 +24421,7 @@
 65739672	liste II
 65741417	liste II
 65765546	liste II
+65769968	liste II
 65777648	liste II
 65789433	liste II
 65805841	liste II
@@ -24403,6 +24475,7 @@
 66153192	liste II
 66154593	liste II
 66167509	liste II
+66177154	liste II
 66179148	liste II
 66187344	liste II
 66189217	liste II
@@ -24871,7 +24944,6 @@
 69973217	liste II
 60047182	stupéfiants
 60059081	stupéfiants
-60075370	stupéfiants
 60108518	stupéfiants
 60179839	stupéfiants
 60209645	stupéfiants
@@ -24990,6 +25062,7 @@
 63814140	stupéfiants
 63860433	stupéfiants
 63930084	stupéfiants
+63970958	stupéfiants
 64119540	stupéfiants
 64127380	stupéfiants
 64211191	stupéfiants
@@ -25038,6 +25111,7 @@
 65795468	stupéfiants
 65821685	stupéfiants
 65874289	stupéfiants
+65880064	stupéfiants
 65904024	stupéfiants
 66002735	stupéfiants
 66016628	stupéfiants
@@ -25110,6 +25184,7 @@
 67986059	stupéfiants
 68001856	stupéfiants
 68057730	stupéfiants
+68065061	stupéfiants
 68065346	stupéfiants
 68104646	stupéfiants
 68108025	stupéfiants
@@ -25285,7 +25360,6 @@
 60508302	prescription réservée aux médecins compétents en maladie du sang
 60535915	prescription réservée aux médecins compétents en maladie du sang
 60589496	prescription réservée aux médecins compétents en maladie du sang
-60622302	prescription réservée aux médecins compétents en maladie du sang
 60632111	prescription réservée aux médecins compétents en maladie du sang
 60664059	prescription réservée aux médecins compétents en maladie du sang
 60672974	prescription réservée aux médecins compétents en maladie du sang
@@ -25333,7 +25407,6 @@
 62721911	prescription réservée aux médecins compétents en maladie du sang
 62893964	prescription réservée aux médecins compétents en maladie du sang
 62990388	prescription réservée aux médecins compétents en maladie du sang
-63012197	prescription réservée aux médecins compétents en maladie du sang
 63057114	prescription réservée aux médecins compétents en maladie du sang
 63101048	prescription réservée aux médecins compétents en maladie du sang
 63239234	prescription réservée aux médecins compétents en maladie du sang
@@ -25343,6 +25416,7 @@
 63302229	prescription réservée aux médecins compétents en maladie du sang
 63365222	prescription réservée aux médecins compétents en maladie du sang
 63412501	prescription réservée aux médecins compétents en maladie du sang
+63534583	prescription réservée aux médecins compétents en maladie du sang
 63631648	prescription réservée aux médecins compétents en maladie du sang
 63672488	prescription réservée aux médecins compétents en maladie du sang
 63696471	prescription réservée aux médecins compétents en maladie du sang
@@ -25411,6 +25485,7 @@
 65803349	prescription réservée aux médecins compétents en maladie du sang
 65828594	prescription réservée aux médecins compétents en maladie du sang
 65842918	prescription réservée aux médecins compétents en maladie du sang
+65911410	prescription réservée aux médecins compétents en maladie du sang
 65919841	prescription réservée aux médecins compétents en maladie du sang
 65974243	prescription réservée aux médecins compétents en maladie du sang
 65987486	prescription réservée aux médecins compétents en maladie du sang
@@ -25466,6 +25541,7 @@
 68004140	prescription réservée aux médecins compétents en maladie du sang
 68093737	prescription réservée aux médecins compétents en maladie du sang
 68115906	prescription réservée aux médecins compétents en maladie du sang
+68271321	prescription réservée aux médecins compétents en maladie du sang
 68318034	prescription réservée aux médecins compétents en maladie du sang
 68364042	prescription réservée aux médecins compétents en maladie du sang
 68379069	prescription réservée aux médecins compétents en maladie du sang
@@ -25508,12 +25584,10 @@
 60966449	prescription réservée aux médecins compétents en NUTRITION
 61614600	prescription réservée aux médecins compétents en NUTRITION
 61640118	prescription réservée aux médecins compétents en NUTRITION
-63011177	prescription réservée aux médecins compétents en NUTRITION
 63066273	prescription réservée aux médecins compétents en NUTRITION
 63112361	prescription réservée aux médecins compétents en NUTRITION
 63914596	prescription réservée aux médecins compétents en NUTRITION
 64036190	prescription réservée aux médecins compétents en NUTRITION
-64102427	prescription réservée aux médecins compétents en NUTRITION
 64205548	prescription réservée aux médecins compétents en NUTRITION
 64363384	prescription réservée aux médecins compétents en NUTRITION
 64364739	prescription réservée aux médecins compétents en NUTRITION
@@ -25530,11 +25604,9 @@
 67185086	prescription réservée aux médecins compétents en NUTRITION
 67298244	prescription réservée aux médecins compétents en NUTRITION
 67649597	prescription réservée aux médecins compétents en NUTRITION
-67877476	prescription réservée aux médecins compétents en NUTRITION
 67968207	prescription réservée aux médecins compétents en NUTRITION
 68097237	prescription réservée aux médecins compétents en NUTRITION
 68178899	prescription réservée aux médecins compétents en NUTRITION
-68195838	prescription réservée aux médecins compétents en NUTRITION
 68788824	prescription réservée aux médecins compétents en NUTRITION
 69033757	prescription réservée aux médecins compétents en NUTRITION
 69935063	prescription réservée aux médecins compétents en NUTRITION
@@ -26108,7 +26180,6 @@
 66961409	prescription nécessitant la signature annuelle par le médecin et la patiente d'une attestation d'information
 67443608	prescription nécessitant la signature annuelle par le médecin et la patiente d'une attestation d'information
 67552319	prescription nécessitant la signature annuelle par le médecin et la patiente d'une attestation d'information
-67588728	prescription nécessitant la signature annuelle par le médecin et la patiente d'une attestation d'information
 67655493	prescription nécessitant la signature annuelle par le médecin et la patiente d'une attestation d'information
 67684580	prescription nécessitant la signature annuelle par le médecin et la patiente d'une attestation d'information
 67941726	prescription nécessitant la signature annuelle par le médecin et la patiente d'une attestation d'information
@@ -26181,7 +26252,6 @@
 67443608	délivrance ne pouvant se faire qu'après vérification de l'attestation co-signée
 67468312	délivrance ne pouvant se faire qu'après vérification de l'attestation co-signée
 67552319	délivrance ne pouvant se faire qu'après vérification de l'attestation co-signée
-67588728	délivrance ne pouvant se faire qu'après vérification de l'attestation co-signée
 67623734	délivrance ne pouvant se faire qu'après vérification de l'attestation co-signée
 67655493	délivrance ne pouvant se faire qu'après vérification de l'attestation co-signée
 67658315	délivrance ne pouvant se faire qu'après vérification de l'attestation co-signée
@@ -26551,8 +26621,6 @@
 64530919	renouvellement de la prescription réservé aux spécialistes en GENETIQUE MEDICALE
 68092884	renouvellement de la prescription réservé aux spécialistes en GENETIQUE MEDICALE
 69966525	renouvellement de la prescription réservé aux spécialistes en GENETIQUE MEDICALE
-62457931	renouvellement de la prescription réservé aux spécialistes en ALLERGOLOGIE
-65852428	renouvellement de la prescription réservé aux spécialistes en ALLERGOLOGIE
 60051647	renouvellement de la prescription réservé aux spécialistes en DIABETOLOGIE
 60446726	renouvellement de la prescription réservé aux spécialistes en DIABETOLOGIE
 61429758	renouvellement de la prescription réservé aux spécialistes en DIABETOLOGIE
@@ -26578,6 +26646,7 @@
 67696725	à ne prendre que sur instructions des autorités compétentes
 69564327	à ne prendre que sur instructions des autorités compétentes
 60279939	médicament soumis à prescription médicale, en attente de notification de la Blue Box
+61673367	médicament soumis à prescription médicale, en attente de notification de la Blue Box
 62464897	médicament soumis à prescription médicale, en attente de notification de la Blue Box
 67439093	médicament soumis à prescription médicale, en attente de notification de la Blue Box
 68968587	prescription limitée à 2 jours
@@ -26715,6 +26784,9 @@
 66328396	les premières administrations doivent être effectuées en milieu hospitalier
 67568483	les premières administrations doivent être effectuées en milieu hospitalier
 61420887	prescription initiale annuelle réservée aux spécialistes et services CARDIOLOGIE
+62078326	prescription initiale annuelle réservée aux spécialistes et services CARDIOLOGIE
+65709857	prescription initiale annuelle réservée aux spécialistes et services CARDIOLOGIE
+66220926	prescription initiale annuelle réservée aux spécialistes et services CARDIOLOGIE
 60007565	renouvellement non restreint
 60018444	renouvellement non restreint
 60034085	renouvellement non restreint
@@ -26821,6 +26893,7 @@
 62051172	renouvellement non restreint
 62066808	renouvellement non restreint
 62069359	renouvellement non restreint
+62078326	renouvellement non restreint
 62104529	renouvellement non restreint
 62107685	renouvellement non restreint
 62121489	renouvellement non restreint
@@ -26916,6 +26989,7 @@
 63791738	renouvellement non restreint
 63812730	renouvellement non restreint
 63814140	renouvellement non restreint
+63859922	renouvellement non restreint
 63892609	renouvellement non restreint
 63918395	renouvellement non restreint
 63930084	renouvellement non restreint
@@ -27013,6 +27087,7 @@
 65675166	renouvellement non restreint
 65685993	renouvellement non restreint
 65691302	renouvellement non restreint
+65709857	renouvellement non restreint
 65731907	renouvellement non restreint
 65738008	renouvellement non restreint
 65745718	renouvellement non restreint
@@ -27039,6 +27114,7 @@
 66164274	renouvellement non restreint
 66169524	renouvellement non restreint
 66209488	renouvellement non restreint
+66220926	renouvellement non restreint
 66273327	renouvellement non restreint
 66325208	renouvellement non restreint
 66352529	renouvellement non restreint
@@ -27330,7 +27406,9 @@
 61176657	prescription réservée aux médecins compétents en CANCEROLOGIE
 61180933	prescription réservée aux médecins compétents en CANCEROLOGIE
 61193788	prescription réservée aux médecins compétents en CANCEROLOGIE
+61200478	prescription réservée aux médecins compétents en CANCEROLOGIE
 61229953	prescription réservée aux médecins compétents en CANCEROLOGIE
+61235479	prescription réservée aux médecins compétents en CANCEROLOGIE
 61276045	prescription réservée aux médecins compétents en CANCEROLOGIE
 61310469	prescription réservée aux médecins compétents en CANCEROLOGIE
 61324127	prescription réservée aux médecins compétents en CANCEROLOGIE
@@ -27369,6 +27447,7 @@
 61654274	prescription réservée aux médecins compétents en CANCEROLOGIE
 61660291	prescription réservée aux médecins compétents en CANCEROLOGIE
 61673260	prescription réservée aux médecins compétents en CANCEROLOGIE
+61673367	prescription réservée aux médecins compétents en CANCEROLOGIE
 61683518	prescription réservée aux médecins compétents en CANCEROLOGIE
 61684207	prescription réservée aux médecins compétents en CANCEROLOGIE
 61687089	prescription réservée aux médecins compétents en CANCEROLOGIE
@@ -27500,6 +27579,7 @@
 63457489	prescription réservée aux médecins compétents en CANCEROLOGIE
 63510618	prescription réservée aux médecins compétents en CANCEROLOGIE
 63519510	prescription réservée aux médecins compétents en CANCEROLOGIE
+63534583	prescription réservée aux médecins compétents en CANCEROLOGIE
 63538165	prescription réservée aux médecins compétents en CANCEROLOGIE
 63549012	prescription réservée aux médecins compétents en CANCEROLOGIE
 63551287	prescription réservée aux médecins compétents en CANCEROLOGIE
@@ -27513,6 +27593,7 @@
 63627532	prescription réservée aux médecins compétents en CANCEROLOGIE
 63644453	prescription réservée aux médecins compétents en CANCEROLOGIE
 63648081	prescription réservée aux médecins compétents en CANCEROLOGIE
+63671265	prescription réservée aux médecins compétents en CANCEROLOGIE
 63672488	prescription réservée aux médecins compétents en CANCEROLOGIE
 63675185	prescription réservée aux médecins compétents en CANCEROLOGIE
 63678345	prescription réservée aux médecins compétents en CANCEROLOGIE
@@ -27698,6 +27779,7 @@
 65828594	prescription réservée aux médecins compétents en CANCEROLOGIE
 65842918	prescription réservée aux médecins compétents en CANCEROLOGIE
 65894174	prescription réservée aux médecins compétents en CANCEROLOGIE
+65911410	prescription réservée aux médecins compétents en CANCEROLOGIE
 65913265	prescription réservée aux médecins compétents en CANCEROLOGIE
 65918903	prescription réservée aux médecins compétents en CANCEROLOGIE
 65942815	prescription réservée aux médecins compétents en CANCEROLOGIE
@@ -27836,7 +27918,6 @@
 67671540	prescription réservée aux médecins compétents en CANCEROLOGIE
 67688034	prescription réservée aux médecins compétents en CANCEROLOGIE
 67695203	prescription réservée aux médecins compétents en CANCEROLOGIE
-67695281	prescription réservée aux médecins compétents en CANCEROLOGIE
 67707919	prescription réservée aux médecins compétents en CANCEROLOGIE
 67712453	prescription réservée aux médecins compétents en CANCEROLOGIE
 67713231	prescription réservée aux médecins compétents en CANCEROLOGIE
@@ -27870,6 +27951,7 @@
 68194106	prescription réservée aux médecins compétents en CANCEROLOGIE
 68196114	prescription réservée aux médecins compétents en CANCEROLOGIE
 68252132	prescription réservée aux médecins compétents en CANCEROLOGIE
+68271321	prescription réservée aux médecins compétents en CANCEROLOGIE
 68310468	prescription réservée aux médecins compétents en CANCEROLOGIE
 68318034	prescription réservée aux médecins compétents en CANCEROLOGIE
 68343525	prescription réservée aux médecins compétents en CANCEROLOGIE
@@ -27883,6 +27965,7 @@
 68438457	prescription réservée aux médecins compétents en CANCEROLOGIE
 68439477	prescription réservée aux médecins compétents en CANCEROLOGIE
 68440390	prescription réservée aux médecins compétents en CANCEROLOGIE
+68448070	prescription réservée aux médecins compétents en CANCEROLOGIE
 68468614	prescription réservée aux médecins compétents en CANCEROLOGIE
 68478448	prescription réservée aux médecins compétents en CANCEROLOGIE
 68487454	prescription réservée aux médecins compétents en CANCEROLOGIE
@@ -28014,6 +28097,7 @@
 61971520	prescription réservée aux spécialistes et services ALLERGOLOGIE
 62401391	prescription réservée aux spécialistes et services ALLERGOLOGIE
 62444268	prescription réservée aux spécialistes et services ALLERGOLOGIE
+62457931	prescription réservée aux spécialistes et services ALLERGOLOGIE
 62515797	prescription réservée aux spécialistes et services ALLERGOLOGIE
 62877141	prescription réservée aux spécialistes et services ALLERGOLOGIE
 63094493	prescription réservée aux spécialistes et services ALLERGOLOGIE
@@ -28031,6 +28115,7 @@
 65134723	prescription réservée aux spécialistes et services ALLERGOLOGIE
 65161930	prescription réservée aux spécialistes et services ALLERGOLOGIE
 65804497	prescription réservée aux spécialistes et services ALLERGOLOGIE
+65852428	prescription réservée aux spécialistes et services ALLERGOLOGIE
 65864619	prescription réservée aux spécialistes et services ALLERGOLOGIE
 66004227	prescription réservée aux spécialistes et services ALLERGOLOGIE
 66080171	prescription réservée aux spécialistes et services ALLERGOLOGIE
@@ -28088,6 +28173,7 @@
 60709020	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
 60889547	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
 60926629	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
+61111079	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
 61136381	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
 61184814	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
 61237544	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
@@ -28106,6 +28192,7 @@
 62304120	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
 62316578	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
 62820471	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
+62853980	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
 63054335	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
 63150294	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
 63212461	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
@@ -28139,6 +28226,7 @@
 65117670	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
 65235067	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
 65379092	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
+65618247	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
 65628437	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
 65652210	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
 65724841	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
@@ -28165,6 +28253,7 @@
 68135773	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
 68228291	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
 68307714	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
+68355043	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
 68388716	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
 68495604	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
 68535739	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
@@ -28184,11 +28273,22 @@
 69832939	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
 69871956	renouvellement de la prescription réservé aux médecins compétents en CANCEROLOGIE
 60215018	prescription réservée aux spécialistes en ENDOCRINOLOGIE - DIABETOLOGIE - NUTRITION
+60650426	prescription réservée aux spécialistes en ENDOCRINOLOGIE - DIABETOLOGIE - NUTRITION
+60749100	prescription réservée aux spécialistes en ENDOCRINOLOGIE - DIABETOLOGIE - NUTRITION
+62483399	prescription réservée aux spécialistes en ENDOCRINOLOGIE - DIABETOLOGIE - NUTRITION
 62616141	prescription réservée aux spécialistes en ENDOCRINOLOGIE - DIABETOLOGIE - NUTRITION
 62775154	prescription réservée aux spécialistes en ENDOCRINOLOGIE - DIABETOLOGIE - NUTRITION
+63011177	prescription réservée aux spécialistes en ENDOCRINOLOGIE - DIABETOLOGIE - NUTRITION
 63519510	prescription réservée aux spécialistes en ENDOCRINOLOGIE - DIABETOLOGIE - NUTRITION
+64102427	prescription réservée aux spécialistes en ENDOCRINOLOGIE - DIABETOLOGIE - NUTRITION
+65329591	prescription réservée aux spécialistes en ENDOCRINOLOGIE - DIABETOLOGIE - NUTRITION
+65913137	prescription réservée aux spécialistes en ENDOCRINOLOGIE - DIABETOLOGIE - NUTRITION
 66071126	prescription réservée aux spécialistes en ENDOCRINOLOGIE - DIABETOLOGIE - NUTRITION
+66457697	prescription réservée aux spécialistes en ENDOCRINOLOGIE - DIABETOLOGIE - NUTRITION
 67104020	prescription réservée aux spécialistes en ENDOCRINOLOGIE - DIABETOLOGIE - NUTRITION
+67112526	prescription réservée aux spécialistes en ENDOCRINOLOGIE - DIABETOLOGIE - NUTRITION
+67877476	prescription réservée aux spécialistes en ENDOCRINOLOGIE - DIABETOLOGIE - NUTRITION
+68195838	prescription réservée aux spécialistes en ENDOCRINOLOGIE - DIABETOLOGIE - NUTRITION
 68292358	prescription réservée aux spécialistes en ENDOCRINOLOGIE - DIABETOLOGIE - NUTRITION
 68452994	prescription réservée aux spécialistes en ENDOCRINOLOGIE - DIABETOLOGIE - NUTRITION
 68773605	prescription réservée aux spécialistes en ENDOCRINOLOGIE - DIABETOLOGIE - NUTRITION
@@ -28335,6 +28435,7 @@
 63897481	prescription sur ordonnance sécurisée
 63919440	prescription sur ordonnance sécurisée
 63930084	prescription sur ordonnance sécurisée
+63970958	prescription sur ordonnance sécurisée
 64067620	prescription sur ordonnance sécurisée
 64142852	prescription sur ordonnance sécurisée
 64211191	prescription sur ordonnance sécurisée
@@ -28373,6 +28474,7 @@
 65565474	prescription sur ordonnance sécurisée
 65821614	prescription sur ordonnance sécurisée
 65874289	prescription sur ordonnance sécurisée
+65880064	prescription sur ordonnance sécurisée
 65982507	prescription sur ordonnance sécurisée
 66002735	prescription sur ordonnance sécurisée
 66016628	prescription sur ordonnance sécurisée
@@ -28419,6 +28521,7 @@
 67873887	prescription sur ordonnance sécurisée
 67928173	prescription sur ordonnance sécurisée
 68055697	prescription sur ordonnance sécurisée
+68065061	prescription sur ordonnance sécurisée
 68065346	prescription sur ordonnance sécurisée
 68075899	prescription sur ordonnance sécurisée
 68108025	prescription sur ordonnance sécurisée

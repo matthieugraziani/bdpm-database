@@ -2,7 +2,7 @@
 62869109	A 313 50 000 U.I., capsule molle	capsule molle	orale	Autorisation active	Procédure nationale	Commercialisée	07/07/1997			 PHARMA DEVELOPPEMENT	Non
 69103878	A.D.N. BOIRON, degré de dilution compris entre 4CH et 30CH ou entre 8DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	14/10/2021			 BOIRON	Non
 61876780	ABACAVIR ARROW 300 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure décentralisée	Commercialisée	22/10/2019			 ARROW GENERIQUES	Non
-63797011	ABACAVIR SANDOZ 300 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure décentralisée	Commercialisée	30/12/2016			 SANDOZ	Non
+63797011	ABACAVIR SANDOZ 300 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure décentralisée	Non commercialisée	30/12/2016	Warning disponibilité		 SANDOZ	Non
 62401060	ABACAVIR VIATRIS 300 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure décentralisée	Commercialisée	21/02/2018			 VIATRIS SANTE	Non
 68257528	ABACAVIR/LAMIVUDINE ACCORD 600 mg/300 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation archivée	Procédure nationale	Non commercialisée	16/03/2017	Warning disponibilité		 ACCORD HEALTHCARE FRANCE	Non
 62828870	ABACAVIR/LAMIVUDINE ARROW 600 mg/300 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	15/12/2017			 ARROW GENERIQUES	Non
@@ -113,7 +113,6 @@
 65900339	ACETATE DE CYPROTERONE ARROW 100 mg, comprimé sécable	comprimé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	11/09/2008			 ARROW GENERIQUES	Non
 67552319	ACETATE DE CYPROTERONE ARROW 50 mg, comprimé sécable	comprimé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	11/09/2008			 ARROW GENERIQUES	Non
 60899178	ACETATE DE CYPROTERONE EG 100 mg, comprimé sécable	comprimé sécable	orale	Autorisation abrogée	Procédure nationale	Non commercialisée	28/07/2005	Warning disponibilité		 EG LABO - LABORATOIRES EUROGENERICS	Non
-67588728	ACETATE DE CYPROTERONE EG 50 mg, comprimé sécable	comprimé sécable	orale	Autorisation abrogée	Procédure nationale	Non commercialisée	30/09/2003	Warning disponibilité		 EG LABO - LABORATOIRES EUROGENERICS	Non
 67443608	ACETATE DE CYPROTERONE TEVA 100 mg, comprimé sécable	comprimé sécable	orale	Autorisation abrogée	Procédure nationale	Non commercialisée	26/10/2007	Warning disponibilité		 TEVA SANTE	Non
 69243168	ACETATE DE TERLIPRESSINE EVER PHARMA 0,2 mg/ml, solution injectable	solution injectable	intraveineuse	Autorisation active	Procédure décentralisée	Commercialisée	03/04/2017			 EVER VALINJECT (AUTRICHE)	Non
 69773711	ACETICUM ACIDUM BOIRON, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	18/09/2013			 BOIRON	Non
@@ -318,8 +317,11 @@
 68943687	ACUPAN, comprimé	comprimé	orale	Autorisation active	Procédure nationale	Commercialisée	03/11/1980			 BIOCODEX	Non
 68535415	ACUSPOT 5%, gel	gel	cutanée	Autorisation active	Procédure nationale	Commercialisée	02/04/2021			 GALDERMA INTERNATIONAL	Non
 60365651	ACVYBRA 60 mg, solution injectable en seringue préremplie	solution injectable	sous-cutanée	Autorisation active	Procédure centralisée	Commercialisée	17/11/2025		EU/1/25/1983	 REDDY HOLDING (ALLEMAGNE)	Oui
+65769968	ADAFLEX 0,5 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	07/12/2023			 AGB-PHARMA (SUEDE)	Non
 67474429	ADAFLEX 1 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	07/12/2023			 AGB-PHARMA (SUEDE)	Non
 63820563	ADAFLEX 2 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	07/12/2023			 AGB-PHARMA (SUEDE)	Non
+60930912	ADAFLEX 3 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	07/12/2023			 AGB-PHARMA (SUEDE)	Non
+66177154	ADAFLEX 4 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	07/12/2023			 AGB-PHARMA (SUEDE)	Non
 66266560	ADAFLEX 5 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	07/12/2023			 AGB-PHARMA (SUEDE)	Non
 62004984	ADAKVEO 10 mg/mL, solution à diluer pour perfusion	solution à diluer pour perfusion	intraveineuse	Autorisation retirée	Procédure centralisée	Non commercialisée	28/10/2020	Alerte	EU/1/20/1476	 NOVARTIS EUROPHARM (IRLANDE)	Oui
 65099368	ADAPALENE TEVA 0,1 POUR CENT, crème	crème	cutanée	Autorisation active	Procédure nationale	Commercialisée	05/07/2010			 TEVA SANTE	Non
@@ -410,16 +412,16 @@
 67316525	AETOXISCLEROL 1 % (20 mg/2 mL), solution injectable	solution injectable	intraveineuse	Autorisation active	Procédure nationale	Commercialisée	29/05/2017			 KREUSSLER & CO ALLEMAGNE	Non
 64920036	AETOXISCLEROL 2 % (40 mg/2 mL), solution injectable	solution injectable	intraveineuse	Autorisation active	Procédure nationale	Commercialisée	24/07/1996			 KREUSSLER & CO ALLEMAGNE	Non
 68080800	AETOXISCLEROL 3 % (60 mg/2 mL), solution injectable	solution injectable	intraveineuse	Autorisation active	Procédure nationale	Commercialisée	24/07/1996			 KREUSSLER & CO ALLEMAGNE	Non
-64201368	AFINITOR 10 mg, comprimés	comprimé	orale	Autorisation active	Procédure centralisée	Commercialisée	03/08/2009		EU/1/09/538	 NOVARTIS EUROPHARM (IRLANDE)	Non
+64201368	AFINITOR 10 mg, comprimé	comprimé	orale	Autorisation active	Procédure centralisée	Commercialisée	03/08/2009		EU/1/09/538	 NOVARTIS EUROPHARM (IRLANDE)	Non
 62142469	AFINITOR 2,5 mg, comprimé	comprimé	orale	Autorisation active	Procédure centralisée	Commercialisée	18/12/2012		EU/1/09/538	 NOVARTIS EUROPHARM (IRLANDE)	Non
-69867865	AFINITOR 5 mg, comprimés	comprimé	orale	Autorisation active	Procédure centralisée	Commercialisée	03/08/2009		EU/1/09/538	 NOVARTIS EUROPHARM (IRLANDE)	Non
+69867865	AFINITOR 5 mg, comprimé	comprimé	orale	Autorisation active	Procédure centralisée	Commercialisée	03/08/2009		EU/1/09/538	 NOVARTIS EUROPHARM (IRLANDE)	Non
 65262071	AFIVEG 40 mg/mL, solution injectable en seringue préremplie	solution injectable	intravitréenne	Autorisation active	Procédure centralisée	Commercialisée	18/08/2025		EU/1/25/1965	 STADA ARZNEIMITTEL AG	Oui
 60833559	AFLAVIS 1 mg/mL, collyre en solution	collyre en solution	ophtalmique	Autorisation active	Procédure décentralisée	Commercialisée	25/02/2019			 LABORATOIRES DOLIAGE DEVELOPPEMENT	Non
 63409366	AFQLIR 40 mg/mL, solution injectable en seringue préremplie	solution injectable	intravitréenne	Autorisation active	Procédure centralisée	Commercialisée	13/11/2024		EU/1/24/1867	 SANDOZ (AUTRICHE)	Oui
 61906519	AFSTYLA 1000 UI, poudre et solvant pour solution injectable	poudre et  solvant pour solution injectable	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	04/01/2017		EU/1/16/1158	 CSL BEHRING (ALLEMAGNE)	Non
-60944716	AFSTYLA 1500 UI, poudre et solvant pour solution injectable	poudre et  solvant pour solution injectable	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	04/01/2017		EU/1/16/1158	 CSL BEHRING (ALLEMAGNE)	Non
+60944716	AFSTYLA 1500 UI, poudre et solvant pour solution injectable	poudre et  solvant pour solution injectable	intraveineuse	Autorisation active	Procédure centralisée	Non commercialisée	04/01/2017	Warning disponibilité	EU/1/16/1158	 CSL BEHRING (ALLEMAGNE)	Non
 64477690	AFSTYLA 2000 UI, poudre et solvant pour solution injectable	poudre et  solvant pour solution injectable	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	04/01/2017		EU/1/16/1158	 CSL BEHRING (ALLEMAGNE)	Non
-66216027	AFSTYLA 250 UI, poudre et solvant pour solution injectable	poudre et  solvant pour solution injectable	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	04/01/2017		EU/1/16/1158	 CSL BEHRING (ALLEMAGNE)	Non
+66216027	AFSTYLA 250 UI, poudre et solvant pour solution injectable	poudre et  solvant pour solution injectable	intraveineuse	Autorisation active	Procédure centralisée	Non commercialisée	04/01/2017	Warning disponibilité	EU/1/16/1158	 CSL BEHRING (ALLEMAGNE)	Non
 61411315	AFSTYLA 2500 UI, poudre et solvant pour solution injectable	poudre et  solvant pour solution injectable	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	04/01/2017		EU/1/16/1158	 CSL BEHRING (ALLEMAGNE)	Non
 64280351	AFSTYLA 3000 UI, poudre et solvant pour solution injectable	poudre et  solvant pour solution injectable	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	04/01/2017		EU/1/16/1158	 CSL BEHRING (ALLEMAGNE)	Non
 67710662	AFSTYLA 500 UI, poudre et solvant pour solution injectable	poudre et  solvant pour solution injectable	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	04/01/2017		EU/1/16/1158	 CSL BEHRING (ALLEMAGNE)	Non
@@ -605,11 +607,9 @@
 60880110	ALONEST 1,5 mg/mL, solution pour pulvérisation nasale	solution pour pulvérisation	nasale	Autorisation active	Procédure nationale	Commercialisée	21/06/2019			 VIATRIS MEDICAL	Non
 62725176	ALOPEXY 2 %, solution pour application cutanée	solution pour application	cutanée	Autorisation active	Procédure nationale	Commercialisée	16/12/1987			 PIERRE FABRE MEDICAMENT	Non
 69301899	ALOPEXY 50 mg/ml, solution pour application cutanée	solution pour application	cutanée	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	16/05/2005			 PIERRE FABRE MEDICAMENT	Non
-62744504	ALOPLASTINE, pâte pour application locale	pâte pour application	cutanée	Autorisation archivée	Procédure nationale	Non commercialisée	28/05/1996	Warning disponibilité		 LABORATOIRES MACORS	Non
 60994733	ALOSTIL 2 %, solution pour application cutanée	solution pour application	cutanée	Autorisation active	Procédure nationale	Commercialisée	24/12/1986			 KENVUE FRANCE	Non
 69250554	ALOSTIL 5 %, mousse pour application cutanée en flacon pressurisé	mousse pour application	cutanée	Autorisation active	Procédure décentralisée	Commercialisée	26/11/2012			 KENVUE FRANCE	Non
 65068102	ALOSTIL 5 %, solution pour application cutanée	solution pour application	cutanée	Autorisation active	Procédure nationale	Commercialisée	28/11/1995			 KENVUE FRANCE	Non
-61794949	ALOXI 250 microgrammes, solution injectable	solution injectable	intraveineuse	Autorisation active	Procédure centralisée	Non commercialisée	22/03/2005	Warning disponibilité	EU/1/04/306	 HELSINN BIREX PHARMACEUTICALS	Non
 66862795	ALPHACAINE N, solution injectable à usage dentaire	solution injectable pour usage dentaire	dentaire	Autorisation active	Procédure nationale	Commercialisée	12/12/1980			 DENTSPLY SIRONA FRANCE	Non
 69602201	ALPHACAINE SP, solution injectable à usage dentaire	solution injectable pour usage dentaire	dentaire	Autorisation active	Procédure nationale	Commercialisée	10/05/1982			 DENTSPLY SIRONA FRANCE	Non
 68451230	ALPHAGAN 0,2 % (2mg/ml), collyre en solution	collyre en solution	ophtalmique	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	20/01/1998			 ABBVIE	Non
@@ -741,6 +741,7 @@
 67745624	AMIODARONE BIOGARAN 200 mg, comprimé sécable	comprimé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	11/02/2000			 BIOGARAN	Non
 65865831	AMIODARONE CRISTERS 200 mg, comprimé sécable	comprimé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	09/02/2000			 CRISTERS	Non
 64820751	AMIODARONE EG 200 mg, comprimé sécable	comprimé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	29/03/2000			 EG LABO - LABORATOIRES EUROGENERICS	Non
+60214247	AMIODARONE EVOLUGEN 200 mg, comprimé sécable	comprimé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	05/03/2024			 EVOLUPHARM	Non
 60177044	AMIODARONE SUN 200 mg, comprimé sécable	comprimé sécable	orale	Autorisation abrogée	Procédure nationale	Non commercialisée	12/03/2001	Warning disponibilité		 SUN PHARMA FRANCE	Non
 60932824	AMIODARONE TEVA 200 mg, comprimé sécable	comprimé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	12/03/2001			 TEVA SANTE	Non
 60441622	AMIODARONE VIATRIS 200 mg, comprimé sécable	comprimé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	05/12/1997			 VIATRIS SANTE	Non
@@ -947,7 +948,7 @@
 66426958	AMOXICILLINE/ACIDE CLAVULANIQUE ARROW LAB 1 g/125 mg, poudre pour suspension buvable en sachet-dose (rapport amoxicilline/acide clavulanique: 8/1)	poudre pour suspension buvable	orale	Autorisation active	Procédure décentralisée	Commercialisée	04/08/2023			 ARROW GENERIQUES	Non
 60428977	AMOXICILLINE/ACIDE CLAVULANIQUE ARROW LAB 100 mg/12,5 mg par mL ENFANTS, poudre pour suspension buvable en flacon (rapport amoxicilline/acide clavulanique : 8/1)	poudre pour suspension buvable	orale	Autorisation active	Procédure nationale	Commercialisée	06/07/2018			 ARROW GENERIQUES	Non
 66335031	AMOXICILLINE/ACIDE CLAVULANIQUE ARROW LAB 100 mg/12,5 mg par mL NOURRISSONS, poudre pour suspension buvable en flacon (rapport amoxicilline/acide clavulanique : 8/1)	poudre pour suspension buvable	orale	Autorisation active	Procédure nationale	Commercialisée	06/07/2018			 ARROW GENERIQUES	Non
-64176281	AMOXICILLINE/ACIDE CLAVULANIQUE BGR 1 g/125 mg, poudre pour suspension buvable en sachet-dose (Rapport amoxicilline/acide clavulanique : 8/1)	poudre pour suspension buvable	orale	Autorisation active	Procédure nationale	Non commercialisée	09/11/2006	Warning disponibilité		 BIOGARAN	Non
+64176281	AMOXICILLINE/ACIDE CLAVULANIQUE BGR 1 g/125 mg, poudre pour suspension buvable en sachet-dose (Rapport amoxicilline/acide clavulanique : 8/1)	poudre pour suspension buvable	orale	Autorisation active	Procédure nationale	Commercialisée	09/11/2006			 BIOGARAN	Non
 61817344	AMOXICILLINE/ACIDE CLAVULANIQUE BGR 100 mg/12,5 mg par ml ENFANTS, poudre pour suspension buvable en flacon (Rapport amoxicilline/acide clavulanique : 8/1)	poudre pour suspension buvable	orale	Autorisation active	Procédure nationale	Non commercialisée	09/11/2006	Warning disponibilité		 BIOGARAN	Non
 67835655	AMOXICILLINE/ACIDE CLAVULANIQUE BGR 100 mg/12,5 mg par ml NOURRISSONS, poudre pour suspension buvable en flacon (Rapport amoxicilline/acide clavulanique : 8/1)	poudre pour suspension buvable	orale	Autorisation active	Procédure nationale	Non commercialisée	09/11/2006	Warning disponibilité		 BIOGARAN	Non
 66921126	AMOXICILLINE/ACIDE CLAVULANIQUE BGR 500 mg/62,5 mg ADULTES, comprimé pelliculé (Rapport amoxicilline/acide clavulanique : 8/1)	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Non commercialisée	09/11/2006	Warning disponibilité		 BIOGARAN	Non
@@ -1029,9 +1030,9 @@
 69060099	ANANDRON 150 mg, comprimé	comprimé	orale	Autorisation active	Procédure nationale	Commercialisée	05/04/1990			 CHEPLAPHARM ARZNEIMITTEL (ALLEMAGNE)	Non
 67541333	ANANDRON 50 mg, comprimé	comprimé	orale	Autorisation active	Procédure nationale	Non commercialisée	02/07/1986	Warning disponibilité		 CHEPLAPHARM ARZNEIMITTEL (ALLEMAGNE)	Non
 61545645	ANANTHERUM MURICATUM BOIRON, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	13/08/2013			 BOIRON	Non
-62031508	ANAPEN 150 microgrammes/0,3 ml, solution injectable en seringue préremplie	solution injectable	intramusculaire	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	27/03/2003			 BIOPROJET	Non
-62538162	ANAPEN 300 microgrammes/0,3 ml, solution injectable en seringue préremplie	solution injectable	intramusculaire	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	27/03/2003			 BIOPROJET	Non
-66223317	ANAPEN 500 microgrammes/0,3 mL, solution injectable en seringue préremplie	solution injectable	intramusculaire	Autorisation active	Procédure décentralisée	Commercialisée	20/11/2018			 BIOPROJET	Non
+62031508	ANAPEN 150 microgrammes/0,3 ml, solution injectable en seringue préremplie	solution injectable	intramusculaire	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	27/03/2003			 BIOPROJET PHARMA (FRANCE)	Non
+62538162	ANAPEN 300 microgrammes/0,3 ml, solution injectable en seringue préremplie	solution injectable	intramusculaire	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	27/03/2003			 BIOPROJET PHARMA (FRANCE)	Non
+66223317	ANAPEN 500 microgrammes/0,3 mL, solution injectable en seringue préremplie	solution injectable	intramusculaire	Autorisation active	Procédure décentralisée	Commercialisée	20/11/2018			 BIOPROJET PHARMA (FRANCE)	Non
 60002283	ANASTROZOLE ACCORD 1 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	28/10/2010			 ACCORD HEALTHCARE FRANCE	Non
 69997905	ANASTROZOLE ARROW 1 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Non commercialisée	27/03/2009	Warning disponibilité		 ARROW GENERIQUES	Non
 64163818	ANASTROZOLE ARROW LAB 1 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	07/12/2020			 EUGIA PHARMA (MALTA) (MALTE)	Non
@@ -1092,7 +1093,7 @@
 63362984	ANTIMONIUM CRUDUM BOIRON, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	23/07/2010			 BOIRON	Non
 64947930	ANTIMONIUM CRUDUM LEHNING, degré de dilution compris entre 3CH et 30CH ou entre 6DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	23/07/2010			 LEHNING	Non
 64926911	ANTIMONIUM IODATUM BOIRON, degré de dilution compris entre 3CH et 30CH ou entre 6DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	01/08/2011			 BOIRON	Non
-63727600	ANTIMONIUM METALLICUM 6DH WELEDA, solution injectable	solution injectable	sous-cutanée	Autorisation active	Procédure nationale	Commercialisée	30/07/2021			 WELEDA	Non
+63727600	ANTIMONIUM METALLICUM 6DH WELEDA, solution injectable	solution injectable	sous-cutanée	Autorisation abrogée	Procédure nationale	Non commercialisée	30/07/2021	Warning disponibilité		 WELEDA	Non
 63459294	ANTIMONIUM METALLICUM BOIRON, degré de dilution compris entre 3CH et 30CH ou entre 5DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	18/09/2013			 BOIRON	Non
 63340475	ANTIMONIUM METALLICUM WELEDA, degré de dilution compris entre 3CH et 30CH ou entre 5DH et 60DH	 solution et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	18/09/2013			 WELEDA	Non
 69967680	ANTIMONIUM SULFURATUM AUREUM BOIRON, degré de dilution compris entre 3CH à 30CH et 5DH à 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	10/10/2016			 BOIRON	Non
@@ -1118,6 +1119,25 @@
 63145087	APIS MELLIFICA WELEDA, degré de dilution compris entre 4CH et 30CH ou entre 8DH et 60DH	 crème et solution et granules et poudre	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	12/04/2019			 WELEDA	Non
 63585460	APIUM DULCE BOIRON, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	03/04/2015			 BOIRON	Non
 68620399	APIUM GRAVEOLENS BOIRON, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	19/09/2013			 BOIRON	Non
+62613145	APIXABAN ACCORD 5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Commercialisée	23/07/2020		EU/1/20/1458	 ACCORD HEALTHCARE (ESPAGNE)	Non
+65994274	APIXABAN ALMUS 2,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	08/07/2025			 ALMUS FRANCE	Non
+66411493	APIXABAN ALMUS 5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	08/07/2025			 ALMUS FRANCE	Non
+69213812	APIXABAN ARROW 2,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	01/03/2023			 ARROW GENERIQUES	Non
+62290457	APIXABAN ARROW 5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	01/03/2023			 ARROW GENERIQUES	Non
+63314847	APIXABAN BIOGARAN 2,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	26/04/2022			 BIOGARAN	Non
+67111869	APIXABAN BIOGARAN 5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	26/04/2022			 BIOGARAN	Non
+69758307	APIXABAN EG 2,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	17/01/2022			 EG LABO - LABORATOIRES EUROGENERICS	Non
+66369464	APIXABAN EG 5 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure décentralisée	Commercialisée	17/01/2022			 EG LABO - LABORATOIRES EUROGENERICS	Non
+66060208	APIXABAN EVOLUGEN 2,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	26/03/2026			 EVOLUPHARM	Non
+69854864	APIXABAN EVOLUGEN 5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	26/03/2026			 EVOLUPHARM	Non
+64257623	APIXABAN KRKA 2,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	11/07/2022			 KRKA (SLOVENIE)	Non
+68908750	APIXABAN KRKA 5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	11/07/2022			 KRKA (SLOVENIE)	Non
+64927333	APIXABAN SANDOZ 2,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	27/07/2021			 SANDOZ	Non
+65619527	APIXABAN SANDOZ 5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	27/07/2021			 SANDOZ	Non
+61960157	APIXABAN ZENTIVA 2,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	16/07/2024			 ZENTIVA FRANCE	Non
+65795393	APIXABAN ZENTIVA 5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	16/07/2024			 ZENTIVA FRANCE	Non
+66347891	APIXABAN ZYDUS 2,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	24/06/2022			 ZYDUS FRANCE	Non
+61923397	APIXABAN ZYDUS 5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	24/06/2022			 ZYDUS FRANCE	Non
 62594218	APOCYNUM CANNABINUM BOIRON, degré de dilution compris entre 3CH et 30CH ou entre 6DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	03/04/2015			 BOIRON	Non
 64630264	APOKINON 30 mg/3 ml (1 %), solution injectable en stylo pré-rempli	solution injectable	sous-cutanée	Autorisation active	Procédure nationale	Commercialisée	16/03/1995			 AGUETTANT	Non
 68598209	APOKINON 5 mg/ml, solution pour perfusion	solution pour perfusion	sous-cutanée	Autorisation active	Procédure nationale	Commercialisée	23/11/2010			 AGUETTANT	Non
@@ -1209,7 +1229,6 @@
 61405223	ARANESP 80 microgrammes, solution injectable en seringue préremplie	solution injectable	intraveineuse;sous-cutanée	Autorisation active	Procédure centralisée	Commercialisée	08/06/2001		EU/1/01/185	 AMGEN EUROPE	Non
 69485666	ARANESP 80 microgrammes, solution injectable en stylo prérempli	solution injectable	sous-cutanée	Autorisation active	Procédure centralisée	Commercialisée	28/02/2005		EU/1/01/185	 AMGEN EUROPE	Non
 62780055	ARAVA 10 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Commercialisée	02/09/1999		EU/1/99/118	 SANOFI AVENTIS (ALLEMAGNE)	Non
-66218213	ARAVA 100 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Non commercialisée	02/09/1999	Warning disponibilité	EU/1/99/118	 SANOFI AVENTIS (ALLEMAGNE)	Non
 65739590	ARAVA 20 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Commercialisée	02/09/1999		EU/1/99/118	 SANOFI AVENTIS (ALLEMAGNE)	Non
 67526000	ARBUTUS UNEDO BOIRON, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	25/02/2019			 BOIRON	Non
 64384738	ARCALION 200 mg, comprimé enrobé	comprimé enrobé	orale	Autorisation active	Procédure nationale	Commercialisée	28/08/1996			 LES LABORATOIRES SERVIER	Non
@@ -1523,7 +1542,6 @@
 69320216	ATORVASTATINE SUN 10 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation abrogée	Procédure décentralisée	Non commercialisée	28/10/2014	Warning disponibilité		 SUN PHARMA FRANCE	Non
 66595171	ATORVASTATINE SUN 20 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation abrogée	Procédure décentralisée	Non commercialisée	28/10/2014	Warning disponibilité		 SUN PHARMA FRANCE	Non
 62019370	ATORVASTATINE SUN 40 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation abrogée	Procédure décentralisée	Non commercialisée	28/10/2014	Warning disponibilité		 SUN PHARMA FRANCE	Non
-67379949	ATORVASTATINE SUN 80 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation abrogée	Procédure décentralisée	Non commercialisée	28/10/2014	Warning disponibilité		 SUN PHARMA FRANCE	Non
 66012462	ATORVASTATINE TEVA 10 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	31/10/2024			 TEVA (PAYS-BAS)	Non
 60874050	ATORVASTATINE TEVA 20 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure décentralisée	Commercialisée	31/10/2024			 TEVA (PAYS-BAS)	Non
 66938976	ATORVASTATINE TEVA 40 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure décentralisée	Commercialisée	31/10/2024			 TEVA (PAYS-BAS)	Non
@@ -2159,6 +2177,7 @@
 68978414	BISOPROLOL ZENTIVA LAB 5 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	22/05/2012			 ZENTIVA FRANCE	Non
 61374863	BISOPROLOL ZYDUS 10 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Non commercialisée	03/03/2003	Warning disponibilité		 ZYDUS FRANCE	Non
 69585499	BISOPROLOL ZYDUS FRANCE 1,25 mg, comprimé	comprimé	orale	Autorisation active	Procédure nationale	Commercialisée	22/12/2010			 ZYDUS FRANCE	Non
+62959994	BISOPROLOL ZYDUS FRANCE 10 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	20/11/2025			 ZYDUS FRANCE	Non
 61836960	BISOPROLOL ZYDUS FRANCE 2,50 mg, comprimé sécable	comprimé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	22/12/2010			 ZYDUS FRANCE	Non
 62702836	BISOPROLOL ZYDUS FRANCE 5 mg, comprimé sécable	comprimé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	22/12/2010			 ZYDUS FRANCE	Non
 65739633	BISOPROLOL/HYDROCHLOROTHIAZIDE ARROW 10 mg/6,25 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Non commercialisée	08/03/2010	Warning disponibilité		 ARROW GENERIQUES	Non
@@ -2201,8 +2220,8 @@
 62003633	BLINCYTO 38,5 microgrammes, poudre pour solution à diluer et solution pour solution pour perfusion	poudre à diluer à diluer et  solution pour solution pour perfusion	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	23/11/2015		EU/1/15/1047	 AMGEN EUROPE	Non
 61797183	BLISSEL 50 microgrammes/g, gel vaginal	gel	vaginale	Autorisation active	Procédure décentralisée	Commercialisée	05/11/2010			 ITALFARMACO (ESPAGNE)	Non
 60295135	BOCEAL, solution pour pulvérisation buccale	solution pour pulvérisation	voie buccale autre	Autorisation active	Procédure nationale	Commercialisée	07/07/2020			 BOIRON	Non
-60707788	BOCOUTURE 100 unités, poudre pour solution injectable	poudre pour solution injectable	intramusculaire	Autorisation active	Procédure décentralisée	Commercialisée	01/12/2016			 MERZ THERAPEUTICS	Non
-61592762	BOCOUTURE 50 unités, poudre pour solution injectable	poudre pour solution injectable	intramusculaire	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	15/09/2010			 MERZ THERAPEUTICS	Non
+60707788	BOCOUTURE 100 unités, poudre pour solution injectable	poudre pour solution injectable	intramusculaire	Autorisation active	Procédure décentralisée	Commercialisée	01/12/2016			 MERZ PHARMACEUTICALS (ALLEMAGNE)	Non
+61592762	BOCOUTURE 50 unités, poudre pour solution injectable	poudre pour solution injectable	intramusculaire	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	15/09/2010			 MERZ PHARMACEUTICALS (ALLEMAGNE)	Non
 61615684	BOEY 1400 unités, poudre pour solution injectable	poudre pour solution injectable	intramusculaire	Autorisation active	Procédure centralisée	Commercialisée	15/07/2026		EU/1/26/2044	 ABBVIE (IRLANDE)	Oui
 61626307	BOLDO BOIRON, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	15/06/2009			 BOIRON	Non
 64800229	BOLDO LEHNING, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	15/06/2009			 LEHNING	Non
@@ -2260,6 +2279,9 @@
 60666804	BOSUTINIB EG 100 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	31/01/2024			 EG LABO - LABORATOIRES EUROGENERICS	Non
 68388716	BOSUTINIB EG 400 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	31/01/2024			 EG LABO - LABORATOIRES EUROGENERICS	Non
 61270163	BOSUTINIB EG 500 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	31/01/2024			 EG LABO - LABORATOIRES EUROGENERICS	Non
+62853980	BOSUTINIB SANDOZ 100 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	22/07/2025			 SANDOZ	Non
+68355043	BOSUTINIB SANDOZ 400 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	22/07/2025			 SANDOZ	Non
+61111079	BOSUTINIB SANDOZ 500 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	22/07/2025			 SANDOZ	Non
 64186642	BOSUTINIB TEVA 100 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	09/09/2024			 TEVA SANTE	Non
 67057460	BOSUTINIB TEVA 400 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	09/09/2024			 TEVA SANTE	Non
 68758635	BOSUTINIB ZENTIVA 100 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	14/02/2024			 ZENTIVA FRANCE	Non
@@ -2311,6 +2333,11 @@
 65832913	BRINZOLAMIDE/TIMOLOL BIOGARAN 10 mg/mL + 5 mg/mL, collyre en suspension	collyre en suspension	ophtalmique	Autorisation active	Procédure nationale	Commercialisée	29/11/2023			 BIOGARAN	Non
 68162770	BRINZOLAMIDE/TIMOLOL EG 10 mg/5 mg par mL, collyre en suspension	collyre en suspension	ophtalmique	Autorisation active	Procédure décentralisée	Non commercialisée	13/01/2020	Warning disponibilité		 EG LABO - LABORATOIRES EUROGENERICS	Non
 65506814	BRINZOLAMIDE/TIMOLOL VIATRIS 10 mg/5 mg par mL, collyre en suspension	collyre en suspension	ophtalmique	Autorisation active	Procédure décentralisée	Commercialisée	10/01/2020			 VIATRIS SANTE	Non
+69657190	BRIVARACETAM BIOGARAN 10 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	03/08/2026			 BIOGARAN	Non
+67413508	BRIVARACETAM BIOGARAN 100 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	03/08/2026			 BIOGARAN	Non
+62597545	BRIVARACETAM BIOGARAN 25 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	03/08/2026			 BIOGARAN	Non
+62908697	BRIVARACETAM BIOGARAN 50 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	03/08/2026			 BIOGARAN	Non
+69571243	BRIVARACETAM BIOGARAN 75 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	03/08/2026			 BIOGARAN	Non
 63607323	BRIVARACETAM TEVA 10 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	22/04/2025			 TEVA (PAYS-BAS)	Non
 65528013	BRIVARACETAM TEVA 100 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	22/04/2025			 TEVA (PAYS-BAS)	Non
 64323258	BRIVARACETAM TEVA 25 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	22/04/2025			 TEVA (PAYS-BAS)	Non
@@ -2466,7 +2493,6 @@
 60406016	CABAZITAXEL EVER PHARMA 10 mg/ml, solution à diluer pour perfusion	solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure décentralisée	Commercialisée	03/08/2020			 EVER VALINJECT (AUTRICHE)	Non
 60004505	CABAZITAXEL REDDY PHARMA 60 mg, solution à diluer et solvant pour solution pour perfusion	solution à diluer et  solvant pour solution pour perfusion	intraveineuse	Autorisation abrogée	Procédure décentralisée	Non commercialisée	18/06/2020	Warning disponibilité		 REDDY PHARMA	Non
 60160881	CABAZITAXEL TEVA PHARMA 10 mg/mL, solution à diluer pour perfusion	solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure décentralisée	Commercialisée	19/07/2022			 TEVA (PAYS-BAS)	Non
-67695281	CABAZITAXEL TEVA SANTE 10 mg/mL, solution à diluer pour perfusion	solution à diluer pour perfusion	intraveineuse	Autorisation archivée	Procédure décentralisée	Non commercialisée	19/08/2020	Warning disponibilité		 TEVA (PAYS-BAS)	Non
 63010901	CABAZITAXEL TILLOMED 60 mg, solution à diluer et solvant pour solution pour perfusion	solution à diluer et  solvant pour solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure décentralisée	Commercialisée	29/11/2022			 TILLOMED PHARMA (ALLEMAGNE)	Non
 68850261	CABAZITAXEL VIATRIS 20 mg/ml, solution à diluer pour perfusion	solution à diluer pour perfusion	intraveineuse	Autorisation abrogée	Procédure de reconnaissance mutuelle	Non commercialisée	13/04/2022	Warning disponibilité		 VIATRIS SANTE	Non
 69159439	CABAZITAXEL ZENTIVA 20 mg/mL, solution à diluer pour perfusion	solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure décentralisée	Commercialisée	06/07/2021			 ZENTIVA FRANCE	Non
@@ -2610,7 +2636,7 @@
 62929435	CANDESARTAN EVOLUGEN 4 mg, comprimé sécable	comprimé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	31/10/2012			 EVOLUPHARM	Non
 69594377	CANDESARTAN EVOLUGEN 8 mg, comprimé sécable	comprimé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	27/09/2012			 EVOLUPHARM	Non
 66329046	CANDESARTAN HCS 16 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	11/04/2012			 HCS (BELGIQUE)	Non
-66751688	CANDESARTAN HCS 32 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	11/04/2012			 HCS (BELGIQUE)	Non
+66751688	CANDESARTAN HCS 32 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Non commercialisée	11/04/2012	Warning disponibilité		 HCS (BELGIQUE)	Non
 60927706	CANDESARTAN HCS 4 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	11/04/2012			 HCS (BELGIQUE)	Non
 64358070	CANDESARTAN HCS 8 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	11/04/2012			 HCS (BELGIQUE)	Non
 62679533	CANDESARTAN SANDOZ 16 mg, comprimé sécable	comprimé sécable	orale	Autorisation active	Procédure décentralisée	Commercialisée	09/10/2009			 SANDOZ	Non
@@ -2645,7 +2671,7 @@
 63677631	CANDESARTAN/HYDROCHLOROTHIAZIDE EG LABO 8 mg/12,5 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	15/02/2012			 EG LABO - LABORATOIRES EUROGENERICS	Non
 66194303	CANDESARTAN/HYDROCHLOROTHIAZIDE EVOLUGEN 16 mg/12,5 mg, comprimé	comprimé	orale	Autorisation active	Procédure nationale	Commercialisée	23/04/2015			 EVOLUPHARM	Non
 60981426	CANDESARTAN/HYDROCHLOROTHIAZIDE EVOLUGEN 8 mg/12,5 mg, comprimé	comprimé	orale	Autorisation active	Procédure nationale	Commercialisée	23/04/2015			 EVOLUPHARM	Non
-64456899	CANDESARTAN/HYDROCHLOROTHIAZIDE HCS 16 mg/12,5 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	02/05/2011			 HCS (BELGIQUE)	Non
+64456899	CANDESARTAN/HYDROCHLOROTHIAZIDE HCS 16 mg/12,5 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Non commercialisée	02/05/2011	Warning disponibilité		 HCS (BELGIQUE)	Non
 66525995	CANDESARTAN/HYDROCHLOROTHIAZIDE HCS 8 mg/12,5 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	02/05/2011			 HCS (BELGIQUE)	Non
 60512090	CANDESARTAN/HYDROCHLOROTHIAZIDE SANDOZ 16 mg/12,5 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	27/07/2010			 SANDOZ	Non
 66617034	CANDESARTAN/HYDROCHLOROTHIAZIDE SANDOZ 8 mg/12,5 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	27/07/2010			 SANDOZ	Non
@@ -2746,7 +2772,7 @@
 67300325	CARBOSYMAG, gélule	gélule et  gélule	orale	Autorisation active	Procédure nationale	Commercialisée	21/12/1998			 GRIMBERG	Non
 62093157	CARBOXYMALTOSE FERRIQUE SANDOZ 50 mg/mL, dispersion injectable / pour perfusion	dispersion injectable ou pour perfusion	intraveineuse	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	12/06/2025			 SANDOZ	Non
 61426630	CARBOXYMALTOSE FERRIQUE TEVA 50 mg/mL, dispersion injectable/pour perfusion	dispersion injectable ou pour perfusion	intraveineuse	Autorisation active	Procédure décentralisée	Commercialisée	03/07/2024			 TEVA (PAYS-BAS)	Non
-66087080	CARBOXYMALTOSE FERRIQUE VIATRIS 50 mg/mL, dispersion injectable/pour perfusion	solution injectable pour perfusion	intraveineuse;voie extracorporelle autre	Autorisation active	Procédure décentralisée	Commercialisée	26/12/2024			 VIATRIS SANTE	Non
+66087080	CARBOXYMALTOSE FERRIQUE VIATRIS 50 mg/mL, dispersion injectable/pour perfusion	dispersion injectable ou pour perfusion	intraveineuse;voie extracorporelle autre	Autorisation active	Procédure décentralisée	Commercialisée	26/12/2024			 VIATRIS SANTE	Non
 63162282	CARDENSIEL 1,25 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	04/01/2000			 MERCK SANTE	Non
 66351548	CARDENSIEL 10 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	04/01/2000			 MERCK SANTE	Non
 60077574	CARDENSIEL 2,5 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	04/01/2000			 MERCK SANTE	Non
@@ -2832,7 +2858,7 @@
 69153393	CASTOR EQUI BOIRON, degré de dilution compris entre 4CH et 30CH ou entre 8DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	13/05/2020			 BOIRON	Non
 65658213	CASTOR EQUI BOIRON, pommade	pommade	cutanée	Autorisation active	Procédure nationale	Commercialisée	11/05/2020			 BOIRON	Non
 68678872	CATAPRESSAN 0,15 mg, comprimé sécable	comprimé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	03/07/1989			 GLENWOOD GMBH PHARMAZEUTISCHE ERZEUGNISSE	Non
-64256681	CATAPRESSAN 0,15 mg/ml, solution injectable	solution injectable	intramusculaire;intraveineuse	Autorisation active	Procédure nationale	Commercialisée	01/12/1986			 GLENWOOD GMBH PHARMAZEUTISCHE ERZEUGNISSE	Non
+64256681	CATAPRESSAN 150 microgrammes/1 mL, solution injectable	solution injectable	intramusculaire;intraveineuse	Autorisation active	Procédure nationale	Commercialisée	01/12/1986			 GLENWOOD GMBH PHARMAZEUTISCHE ERZEUGNISSE	Non
 62736105	CATIOLANZE 50 microgrammes/mL, collyre en émulsion	collyre en émulsion	ophtalmique	Autorisation active	Procédure centralisée	Commercialisée	15/11/2023		EU/1/23/1763	 SANTEN OY	Non
 68378686	CAULOPHYLLUM THALICTROIDES BOIRON, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	30/12/2010			 BOIRON	Non
 65307253	CAULOPHYLLUM THALICTROIDES LEHNING, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	26/10/2010			 LEHNING	Non
@@ -3243,7 +3269,6 @@
 65958239	CIALIS 2,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Commercialisée	20/06/2007		EU/1/02/237	 ELI LILLY NEDERLAND BV (PAY-BAS)	Non
 69226514	CIALIS 20 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Commercialisée	12/11/2002		EU/1/02/237	 ELI LILLY NEDERLAND BV (PAY-BAS)	Non
 68937321	CIALIS 5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Commercialisée	20/06/2007		EU/1/02/237	 ELI LILLY NEDERLAND BV (PAY-BAS)	Non
-63559394	CIBACENE 10 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation abrogée	Procédure nationale	Non commercialisée	29/06/1990	Warning disponibilité		 MEDA PHARMA	Non
 61591226	CIBADREX 10 mg/12,5 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	20/07/1992			 VIATRIS MEDICAL	Non
 64135391	CIBINQO 100 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Commercialisée	09/12/2021		EU/1/21/1593	 PFIZER EUROPE MA EEIG (BELGIQUE)	Non
 69533805	CIBINQO 200 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Commercialisée	09/12/2021		EU/1/21/1593	 PFIZER EUROPE MA EEIG (BELGIQUE)	Non
@@ -3574,7 +3599,7 @@
 69326728	COFFEA CRUDA LEHNING, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	29/12/2009			 LEHNING	Non
 69938052	COFFEA TOSTA BOIRON, dégré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	01/12/2016			 BOIRON	Non
 65183478	COFFEA TOSTA WELEDA, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	granules et  crème et  solution en gouttes en gouttes	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	01/12/2016			 WELEDA	Non
-68762014	COGYR 2 mg, comprimé	comprimé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Non commercialisée	22/06/1988	Warning disponibilité		 LES LABORATOIRES SERVIER	Non
+68762014	COGYR 2 mg, comprimé	comprimé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	22/06/1988			 LES LABORATOIRES SERVIER	Non
 66545186	COGYR 4 mg, comprimé sécable	comprimé sécable	orale	Autorisation active	Procédure de reconnaissance mutuelle	Non commercialisée	22/06/1988	Warning disponibilité		 LES LABORATOIRES SERVIER	Non
 66485102	COGYR 8 mg, comprimé	comprimé	orale	Autorisation active	Procédure nationale	Non commercialisée	16/12/2003	Warning disponibilité		 LES LABORATOIRES SERVIER	Non
 60743994	COKENZEN 16 mg/12,5 mg, comprimé sécable	comprimé sécable	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	16/11/2000			 CHEPLAPHARM ARZNEIMITTEL (ALLEMAGNE)	Non
@@ -3875,6 +3900,7 @@
 61492018	DABIGATRAN ETEXILATE EG LABO 110 mg, gélule	gélule	orale	Autorisation active	Procédure décentralisée	Commercialisée	16/09/2022			 EG LABO - LABORATOIRES EUROGENERICS	Non
 62154642	DABIGATRAN ETEXILATE EG LABO 150 mg, gélule	gélule	orale	Autorisation active	Procédure décentralisée	Commercialisée	16/09/2022			 EG LABO - LABORATOIRES EUROGENERICS	Non
 68570512	DABIGATRAN ETEXILATE EG LABO 75 mg, gélule	gélule	orale	Autorisation active	Procédure décentralisée	Commercialisée	16/09/2022			 EG LABO - LABORATOIRES EUROGENERICS	Non
+62807029	DABIGATRAN ETEXILATE TEVA 110 mg, gélule	gélule	orale	Autorisation active	Procédure centralisée	Commercialisée	19/02/2024		EU/1/23/1769	 TEVA (ALLEMAGNE)	Non
 63793251	DABIGATRAN ETEXILATE VIATRIS SANTE 110 mg, gélule	gélule	orale	Autorisation active	Procédure décentralisée	Commercialisée	18/01/2024			 VIATRIS SANTE	Non
 66449914	DABIGATRAN ETEXILATE VIATRIS SANTE 150 mg, gélule	gélule	orale	Autorisation active	Procédure décentralisée	Commercialisée	18/01/2024			 VIATRIS SANTE	Non
 62666315	DABIGATRAN ETEXILATE VIATRIS SANTE 75 mg, gélule	gélule	orale	Autorisation active	Procédure décentralisée	Commercialisée	18/01/2024			 VIATRIS SANTE	Non
@@ -3905,8 +3931,8 @@
 60442980	DAFALGANHOP 1000 mg, comprimé effervescent	comprimé effervescent(e)	orale	Autorisation active	Procédure nationale	Commercialisée	25/08/2010			 UPSA	Non
 66745016	DAFALGANTABS 1000 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	11/06/2018			 UPSA	Non
 66617130	DAFLON 1000 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	27/10/2016			 LES LABORATOIRES SERVIER	Non
-60064527	DAFLON 500 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Autorisation d'importation parallèle	Commercialisée	13/08/2015			 DIFARMED (ESPAGNE)	Non
 60491130	DAFLON 500 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	18/04/1986			 LES LABORATOIRES SERVIER	Non
+60064527	DAFLON 500 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation abrogée	Autorisation d'importation parallèle	Non commercialisée	13/08/2015	Warning disponibilité		 DIFARMED (ESPAGNE)	Non
 67372837	DAFLON 500 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation abrogée	Autorisation d'importation parallèle	Non commercialisée	20/04/2021	Warning disponibilité		 BB FARMA (ITALIE)	Non
 63941294	DAILY, comprimé enrobé	comprimé enrobé et  comprimé enrobé et  comprimé enrobé	orale	Autorisation active	Procédure nationale	Commercialisée	21/02/2002			 PIERRE FABRE MEDICAMENT	Non
 68414260	DAIVOBET 50 microgrammes/0,5 mg/g, gel	gel	cutanée	Autorisation active	Procédure décentralisée	Commercialisée	30/10/2008			 LEO PHARMA A/S (DANEMARK)	Non
@@ -3981,6 +4007,7 @@
 60047225	DARZALEX 1800 mg, solution injectable	solution injectable	sous-cutanée	Autorisation active	Procédure centralisée	Commercialisée	03/06/2020		EU/1/16/1101	 JANSSEN CILAG INTERNATIONAL NV	Non
 67352140	DARZALEX 20 mg/mL, solution à diluer pour perfusion	solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	20/05/2016		EU/1/16/1101	 JANSSEN CILAG INTERNATIONAL NV	Non
 60202743	DASATINIB ACCORD HEALTHCARE 100 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Commercialisée	26/07/2024		EU/1/24/1839	 ACCORD HEALTHCARE (ESPAGNE)	Non
+65618247	DASATINIB ACCORD HEALTHCARE 20 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Commercialisée	26/07/2024		EU/1/24/1839	 ACCORD HEALTHCARE (ESPAGNE)	Non
 68715769	DASATINIB ACCORD HEALTHCARE 50 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Commercialisée	26/07/2024		EU/1/24/1839	 ACCORD HEALTHCARE (ESPAGNE)	Non
 67898926	DASATINIB ACCORD HEALTHCARE 70 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Commercialisée	26/07/2024		EU/1/24/1839	 ACCORD HEALTHCARE (ESPAGNE)	Non
 63054335	DASATINIB BIOGARAN 100 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	13/01/2021			 BIOGARAN	Non
@@ -4137,7 +4164,7 @@
 69361309	DESARENA 0,1 %/2,5 %, gel	gel	cutanée	Autorisation active	Procédure décentralisée	Commercialisée	24/05/2023			 LABORATOIRES MEDGEN	Non
 69342796	DESCOVY 200 mg/10 mg, comprime pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Non commercialisée	21/04/2016	Warning disponibilité	EU/1/16/1099	 GILEAD SCIENCES IRELAND UC (IRLANDE)	Non
 66325208	DESCOVY 200 mg/25 mg, comprime pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Non commercialisée	21/04/2016	Warning disponibilité	EU/1/16/1099	 GILEAD SCIENCES IRELAND UC (IRLANDE)	Non
-68537836	DESFERAL 500 mg, poudre et solvant pour solution injectable	poudre et  solvant pour solution injectable	intramusculaire;intrapéritonéale;intraveineuse;sous-cutanée	Autorisation active	Procédure nationale	Commercialisée	18/09/1997			 MITEM PHARMA	Non
+68537836	DESFERAL 500 mg, poudre pour solution injectable	poudre pour solution injectable	intramusculaire;intrapéritonéale;intraveineuse;sous-cutanée	Autorisation active	Procédure nationale	Commercialisée	18/09/1997			 MITEM PHARMA	Non
 63931930	DESFLURANE PIRAMAL 100 %, liquide pour inhalation par vapeur	liquide pour inhalation par vapeur	inhalée	Autorisation active	Procédure décentralisée	Commercialisée	07/12/2016			 PIRAMAL CRITICAL CARE (PAYS-BAS)	Non
 60438793	DESINTEX, comprimé enrobé	comprimé enrobé	orale	Autorisation active	Procédure nationale	Commercialisée	12/09/1996			 RICHARD	Non
 62125473	DESINTEX, solution buvable en ampoule	solution buvable	orale	Autorisation active	Procédure nationale	Commercialisée	25/09/1995			 RICHARD	Non
@@ -4162,13 +4189,13 @@
 69723039	DESLORATADINE VIATRIS 5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	15/02/2013			 VIATRIS SANTE	Non
 66503041	DESLORATADINE ZENTIVA 0,5 mg/ml, solution buvable	solution buvable	orale	Autorisation active	Procédure nationale	Commercialisée	19/09/2011			 ZENTIVA FRANCE	Non
 65723604	DESLORATADINE ZENTIVA 5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	19/09/2011			 ZENTIVA FRANCE	Non
-68165033	DESLORATADINE ZYDUS 5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Non commercialisée	28/12/2012	Warning disponibilité		 ZYDUS FRANCE	Non
+68165033	DESLORATADINE ZYDUS 5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	28/12/2012			 ZYDUS FRANCE	Non
 60338978	DESMOPRESSINE BIOGARAN 120 microgrammes, comprimé sublingual	comprimé	sublinguale	Autorisation active	Procédure décentralisée	Commercialisée	19/07/2023			 BIOGARAN	Non
 64727382	DESMOPRESSINE BIOGARAN 240 microgrammes, comprimé sublingual	comprimé	sublinguale	Autorisation active	Procédure décentralisée	Commercialisée	19/07/2023			 BIOGARAN	Non
 64685392	DESMOPRESSINE BIOGARAN 60 microgrammes, comprimé sublingual	comprimé	sublinguale	Autorisation active	Procédure décentralisée	Commercialisée	19/07/2023			 BIOGARAN	Non
-67310718	DESMOPRESSINE EG 120 microgrammes, comprimé sublingual	comprimé	sublinguale	Autorisation active	Procédure décentralisée	Commercialisée	19/07/2023			 EG LABO - LABORATOIRES EUROGENERICS	Non
-64471869	DESMOPRESSINE EG 240 microgrammes, comprimé sublingual	comprimé	sublinguale	Autorisation active	Procédure décentralisée	Commercialisée	19/07/2023			 EG LABO - LABORATOIRES EUROGENERICS	Non
-69836880	DESMOPRESSINE EG 60 microgrammes, comprimé sublingual	comprimé	sublinguale	Autorisation active	Procédure décentralisée	Commercialisée	19/07/2023			 EG LABO - LABORATOIRES EUROGENERICS	Non
+67310718	DESMOPRESSINE EG 120 microgrammes, comprimé sublingual	comprimé	sublinguale	Autorisation active	Procédure décentralisée	Non commercialisée	19/07/2023	Warning disponibilité		 EG LABO - LABORATOIRES EUROGENERICS	Non
+64471869	DESMOPRESSINE EG 240 microgrammes, comprimé sublingual	comprimé	sublinguale	Autorisation active	Procédure décentralisée	Non commercialisée	19/07/2023	Warning disponibilité		 EG LABO - LABORATOIRES EUROGENERICS	Non
+69836880	DESMOPRESSINE EG 60 microgrammes, comprimé sublingual	comprimé	sublinguale	Autorisation active	Procédure décentralisée	Non commercialisée	19/07/2023	Warning disponibilité		 EG LABO - LABORATOIRES EUROGENERICS	Non
 61596554	DESMOPRESSINE SANDOZ  240 microgrammes, comprimé sublingual	comprimé	sublinguale	Autorisation active	Procédure décentralisée	Commercialisée	21/06/2023			 SANDOZ	Non
 68095745	DESMOPRESSINE SANDOZ 120 microgrammes, comprimé sublingual	comprimé	sublinguale	Autorisation active	Procédure décentralisée	Commercialisée	21/06/2023			 SANDOZ	Non
 68591296	DESMOPRESSINE SANDOZ 60 microgrammes, comprimé sublingual	comprimé	sublinguale	Autorisation active	Procédure décentralisée	Commercialisée	21/06/2023			 SANDOZ	Non
@@ -4498,7 +4525,6 @@
 66585953	DOMPERIDONE TEVA 10 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	28/07/2003			 TEVA SANTE	Non
 69139269	DOMPERIDONE VIATRIS 10 mg, comprimé orodispersible	comprimé orodispersible	orale	Autorisation active	Procédure nationale	Non commercialisée	07/11/2007	Warning disponibilité		 VIATRIS SANTE	Non
 66398576	DOMPERIDONE VIATRIS 10 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	28/07/2003			 VIATRIS SANTE	Non
-65065017	DOMPERIDONE ZENTIVA 10 mg, comprimé orodispersible	comprimé orodispersible	orale	Autorisation abrogée	Procédure nationale	Non commercialisée	11/02/2010	Warning disponibilité		 ZENTIVA FRANCE	Non
 68054595	DOMPERIDONE ZYDUS 10 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	26/03/2004			 ZYDUS FRANCE	Non
 69311110	DONASERT 52 mg (20 microgrammes/24 heures), dispositif intra-utérin	dispositif	intra-utérine	Autorisation active	Procédure nationale	Commercialisée	20/06/2018			 GEDEON RICHTER ( HONGRIE)	Non
 61094391	DONEPEZIL ARROW 10 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	03/05/2018			 ARROW GENERIQUES	Non
@@ -4550,7 +4576,7 @@
 69244971	DOTAREM 0,5 mmol/mL, solution injectable	solution injectable	intraveineuse	Autorisation active	Procédure nationale	Commercialisée	08/03/1989			 GUERBET	Non
 63078350	DOTAREM 0,5 mmol/mL, solution injectable en seringue pré-remplie	solution injectable	intraveineuse	Autorisation active	Procédure nationale	Commercialisée	13/02/1995			 GUERBET	Non
 67301231	DOVATO 50 mg/300 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Commercialisée	01/07/2019		EU/1/19/1370	 VIIV HEALTHCARE (PAYS-BAS)	Non
-63915869	DOVPRELA 200 mg, comprimé	comprimé	orale	Autorisation active	Procédure centralisée	Commercialisée	31/07/2020		EU/1/20/1437	 MYLAN IRE HEALTHCARE (IRLANDE)	Oui
+63915869	DOVPRELA 200 mg, comprimé	comprimé	orale	Autorisation active	Procédure centralisée	Commercialisée	31/07/2020		EU/1/20/1437	 VIATRIS HEALTHCARE (IRLANDE)	Oui
 65525280	DOXAZOSINE ARROW LP 8 mg, comprimé à libération prolongée	comprimé à libération prolongée	orale	Autorisation active	Procédure décentralisée	Commercialisée	12/12/2011			 ARROW GENERIQUES	Non
 61689364	DOXAZOSINE SUBSTIPHARM LP 4 mg, comprimé à libération prolongée	comprimé à libération prolongée	orale	Autorisation active	Procédure décentralisée	Commercialisée	05/07/2013			 SUBSTIPHARM	Non
 66978789	DOXAZOSINE SUBSTIPHARM LP 8 mg, comprimé à libération prolongée	comprimé à libération prolongée	orale	Autorisation active	Procédure décentralisée	Commercialisée	12/12/2011			 SUBSTIPHARM	Non
@@ -4577,7 +4603,7 @@
 60019329	DOXYLAMINE CRISTERS 15 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	22/12/2016			 CRISTERS	Non
 68781121	DOXYLAMINE EG LABO 15 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	21/01/2016			 EG LABO - LABORATOIRES EUROGENERICS	Non
 67698929	DOXYLAMINE KRKA 15 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure décentralisée	Commercialisée	07/09/2018			 KRKA (SLOVENIE)	Non
-66011467	DOXYLAMINE SANDOZ CONSEIL 15 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	27/09/2012			 SANDOZ	Non
+66011467	DOXYLAMINE SANDOZ CONSEIL 15 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure nationale	Non commercialisée	27/09/2012	Warning disponibilité		 SANDOZ	Non
 67657117	DOXYLAMINE TEVA CONSEIL 15 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	06/09/2012			 TEVA SANTE	Non
 66335825	DOXYLAMINE VIATRIS CONSEIL 15 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	16/11/2012			 VIATRIS SANTE	Non
 67453787	DOXYLAMINE ZENTIVA CONSEIL 15 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	07/12/2016			 ZENTIVA FRANCE	Non
@@ -4814,9 +4840,11 @@
 60025403	EFFERALGAN 1000 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	12/08/2004			 UPSA	Non
 64796108	EFFERALGAN 150 mg, poudre effervescente pour solution buvable en sachet	poudre effervescent(e) pour solution buvable	orale	Autorisation active	Procédure nationale	Commercialisée	07/10/1986			 UPSA	Non
 64675665	EFFERALGAN 150 mg, suppositoire	suppositoire	rectale	Autorisation active	Procédure nationale	Commercialisée	05/09/1984			 UPSA	Non
+63798241	EFFERALGAN 200 mg, suspension buvable en sachet édulcorée au maltitol liquide et au sorbitol	suspension buvable	orale	Autorisation active	Procédure nationale	Commercialisée	05/12/2024			 UPSA	Non
 66826710	EFFERALGAN 250 mg, comprimé dispersible	comprimé dispersible	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	22/05/1998			 ETHYPHARM	Non
 66093336	EFFERALGAN 250 mg, poudre effervescente pour solution buvable en sachet	poudre effervescent(e) pour solution buvable	orale	Autorisation active	Procédure nationale	Commercialisée	16/01/1996			 UPSA	Non
 61128406	EFFERALGAN 300 mg, suppositoire	suppositoire	rectale	Autorisation active	Procédure nationale	Commercialisée	05/09/1984			 UPSA	Non
+66521064	EFFERALGAN 300 mg, suspension buvable en sachet édulcorée au maltitol liquide et au sorbitol	suspension buvable	orale	Autorisation active	Procédure nationale	Commercialisée	05/12/2024			 UPSA	Non
 67326925	EFFERALGAN 500 mg, comprimé	comprimé	orale	Autorisation active	Procédure nationale	Commercialisée	15/06/1982			 UPSA	Non
 68605422	EFFERALGAN 500 mg, comprimé effervescent sécable	comprimé effervescent(e) sécable	orale	Autorisation active	Procédure nationale	Commercialisée	20/12/1982			 UPSA	Non
 67617578	EFFERALGAN 80 mg, poudre effervescente pour solution buvable en sachet	poudre effervescent(e) pour solution buvable	orale	Autorisation active	Procédure nationale	Commercialisée	07/10/1986			 UPSA	Non
@@ -5224,7 +5252,6 @@
 61115985	ERLOTINIB ZENTIVA 25 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	31/07/2019			 ZENTIVA FRANCE	Non
 66810994	ERTAPENEM ARROW 1 g, poudre pour solution à diluer pour perfusion	poudre pour solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure décentralisée	Commercialisée	16/04/2018			 EUGIA PHARMA (MALTA) (MALTE)	Non
 68956656	ERTAPENEM HIKMA 1 g, poudre pour solution à diluer pour perfusion	poudre pour solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure décentralisée	Commercialisée	14/02/2018			 HIKMA FARMACEUTICA (PORTUGAL)	Non
-69931556	ERTAPENEM PANPHARMA 1 g, poudre pour solution à diluer pour perfusion	poudre pour solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure décentralisée	Non commercialisée	11/07/2017	Warning disponibilité		 PANMEDICA	Non
 60926401	ERTAPENEM QILU 1 g, poudre pour solution à diluer pour perfusion	poudre pour solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure décentralisée	Commercialisée	08/02/2024			 QILU PHARMA SPAIN (ESPAGNE)	Non
 62637897	ERTAPENEM SUN 1 g, poudre pour solution à diluer pour perfusion	poudre pour solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	15/07/2022		EU/1/22/1656	 SUN PHARMACEUTICAL INDUSTRIES EUROPE (PAYS BAS)	Non
 69021630	ERWINASE 10 000 UI, poudre pour solution injectable/pour perfusion	poudre pour solution injectable ou pour perfusion	intramusculaire;intraveineuse	Autorisation active	Procédure de reconnaissance mutuelle	Non commercialisée	29/06/2021	Warning disponibilité		 PORTON BIOPHARMA (IRLANDE)	Non
@@ -5468,7 +5495,7 @@
 67489178	EVEROLIMUS EG 10 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	29/05/2018			 EG LABO - LABORATOIRES EUROGENERICS	Non
 66603725	EVEROLIMUS EG 2,5 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	29/05/2018			 EG LABO - LABORATOIRES EUROGENERICS	Non
 62437640	EVEROLIMUS EG 5 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	29/05/2018			 EG LABO - LABORATOIRES EUROGENERICS	Non
-63197924	EVEROLIMUS HCS 10 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	10/08/2018			 HCS (BELGIQUE)	Non
+63197924	EVEROLIMUS HCS 10 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Non commercialisée	10/08/2018	Warning disponibilité		 HCS (BELGIQUE)	Non
 60795076	EVEROLIMUS HCS 2,5 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	10/08/2018			 HCS (BELGIQUE)	Non
 65218477	EVEROLIMUS HCS 5 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	10/08/2018			 HCS (BELGIQUE)	Non
 64444441	EVEROLIMUS SANDOZ 10 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Non commercialisée	01/02/2019	Warning disponibilité		 SANDOZ	Non
@@ -5557,7 +5584,7 @@
 68139818	EZETIMIBE EVOLUGEN 10 mg, comprimé	comprimé	orale	Autorisation active	Procédure nationale	Commercialisée	16/11/2017			 EVOLUPHARM	Non
 68607455	EZETIMIBE KRKA 10 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	01/12/2017			 KRKA (SLOVENIE)	Non
 66718898	EZETIMIBE SANDOZ 10 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	07/06/2017			 SANDOZ	Non
-66999267	EZETIMIBE TEVA 10 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	19/12/2016			 TEVA SANTE	Non
+66999267	EZETIMIBE TEVA 10 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Non commercialisée	19/12/2016	Warning disponibilité		 TEVA SANTE	Non
 67451779	EZETIMIBE VIATRIS 10 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	16/12/2016			 VIATRIS SANTE	Non
 60977940	EZETIMIBE ZENTIVA 10 mg, comprimé	comprimé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	11/07/2017			 ZENTIVA FRANCE	Non
 64894794	EZETIMIBE ZYDUS 10 mg, comprimé	comprimé	orale	Autorisation active	Procédure nationale	Commercialisée	04/08/2016			 ZYDUS FRANCE	Non
@@ -5628,6 +5655,8 @@
 67841576	EZETROL 10 mg, comprimé	comprimé	orale	Autorisation abrogée	Autorisation d'importation parallèle	Non commercialisée	15/04/2019	Warning disponibilité		 DIFARMED (ESPAGNE)	Non
 69355352	EZETROL 10 mg, comprimé	comprimé	orale	Autorisation abrogée	Autorisation d'importation parallèle	Non commercialisée	11/04/2019	Warning disponibilité		 BB FARMA (ITALIE)	Non
 61458813	EZMEKLY 1 mg, comprimés dispersibles	comprimé dispersible	orale	Autorisation active	Procédure centralisée	Commercialisée	17/07/2025		EU/1/25/1950	 MERCK EUROPE (PAYS-BAS)	Oui
+61200478	EZMEKLY 1 mg, gélules	gélule	orale	Autorisation active	Procédure centralisée	Commercialisée	17/07/2025		EU/1/25/1950	 MERCK EUROPE (PAYS-BAS)	Oui
+61673367	EZMEKLY 2 mg, gélules	gélule	orale	Autorisation active	Procédure centralisée	Commercialisée	17/07/2025		EU/1/25/1950	 MERCK EUROPE (PAYS-BAS)	Oui
 62501139	FABHALTA 200 mg, gélule	gélule	orale	Autorisation active	Procédure centralisée	Commercialisée	17/05/2024		EU/1/24/1802	 NOVARTIS EUROPHARM (IRLANDE)	Oui
 64569676	FABRAZYME 35 mg, poudre pour solution à diluer pour perfusion	poudre pour solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	03/08/2001		EU/1/01/188	 SANOFI (PAYS-BAS)	Non
 66716833	FACTANE 100 UI/mL, poudre et solvant pour solution injectable	poudre et  solvant pour solution injectable	intraveineuse	Autorisation active	Procédure nationale	Commercialisée	30/12/1994			 LFB-BIOMEDICAMENTS	Non
@@ -5645,7 +5674,7 @@
 67942073	FAMPRIDINE TEVA LP 10 mg, comprimé à libération prolongée	comprimé à libération prolongée	orale	Autorisation active	Procédure décentralisée	Commercialisée	29/07/2021			 TEVA SANTE	Non
 65262139	FAMPRIDINE VIATRIS LP 10 mg, comprimé à libération prolongée	comprimé à libération prolongée	orale	Autorisation active	Procédure décentralisée	Commercialisée	19/11/2021			 VIATRIS SANTE	Non
 66756906	FAMPRIDINE ZENTIVA LP 10 mg, comprimé à libération prolongée	comprimé à libération prolongée	orale	Autorisation active	Procédure décentralisée	Commercialisée	07/06/2022			 ZENTIVA FRANCE	Non
-62483787	FAMPYRA 10 mg, comprimé à libération prolongée	comprimé à libération prolongée	orale	Autorisation active	Procédure centralisée	Commercialisée	20/07/2011		EU/1/11/699	 MERZ THERAPEUTICS	Non
+62483787	FAMPYRA 10 mg, comprimé à libération prolongée	comprimé à libération prolongée	orale	Autorisation active	Procédure centralisée	Commercialisée	20/07/2011		EU/1/11/699	 MERZ THERAPEUTICS (ALLEMAGNE)	Non
 60433369	FARESTON 60 mg, comprimé	comprimé	orale	Autorisation active	Procédure centralisée	Commercialisée	14/02/1996		EU/1/96/004	 ORION CORPORATION	Non
 69608841	FARMORUBICINE 10 mg, poudre pour solution pour perfusion	poudre pour solution pour perfusion	intraveineuse	Autorisation active	Procédure nationale	Commercialisée	05/03/1990			 PFIZER HOLDING FRANCE	Non
 62362497	FARMORUBICINE 50 mg, poudre pour solution pour perfusion	poudre pour solution pour perfusion	intraveineuse	Autorisation active	Procédure nationale	Commercialisée	05/03/1990			 PFIZER HOLDING FRANCE	Non
@@ -5727,7 +5756,7 @@
 64743949	FENOFIBRATE EG 67 mg, gélule	gélule	orale	Autorisation active	Procédure nationale	Commercialisée	26/07/2000			 EG LABO - LABORATOIRES EUROGENERICS	Non
 66127952	FENOFIBRATE SANDOZ 145 mg, comprimé	comprimé	orale	Autorisation active	Procédure nationale	Commercialisée	03/04/2009			 SANDOZ	Non
 65946703	FENOFIBRATE SANDOZ 160 mg, comprimé	comprimé	orale	Autorisation active	Procédure nationale	Commercialisée	30/01/2006			 SANDOZ	Non
-69935871	FENOFIBRATE SANDOZ 200 mg, gélule	gélule	orale	Autorisation active	Procédure nationale	Commercialisée	22/08/2000			 SANDOZ	Non
+69935871	FENOFIBRATE SANDOZ 200 mg, gélule	gélule	orale	Autorisation active	Procédure nationale	Non commercialisée	22/08/2000	Warning disponibilité		 SANDOZ	Non
 64325330	FENOFIBRATE SANDOZ 300 mg, gélule	gélule	orale	Autorisation active	Procédure nationale	Non commercialisée	14/11/1996	Warning disponibilité		 SANDOZ	Non
 64368641	FENOFIBRATE SANDOZ 67 mg, gélule	gélule	orale	Autorisation active	Procédure nationale	Commercialisée	22/08/2000			 SANDOZ	Non
 60004277	FENOFIBRATE TEVA 100 mg, gélule	gélule	orale	Autorisation active	Procédure nationale	Commercialisée	06/12/1996			 TEVA SANTE	Non
@@ -5754,7 +5783,6 @@
 61706123	FENTANYL ARROW 25 microgrammes/heure, dispositif transdermique	dispositif	transdermique	Autorisation active	Procédure nationale	Commercialisée	20/08/2009			 ARROW GENERIQUES	Non
 63602251	FENTANYL ARROW 400 microgrammes, comprimé buccogingival	comprimé	gingivale	Autorisation abrogée	Procédure décentralisée	Non commercialisée	05/09/2019	Warning disponibilité		 ARROW GENERIQUES	Non
 61876289	FENTANYL ARROW 50 microgrammes/heure, dispositif transdermique	dispositif	transdermique	Autorisation active	Procédure nationale	Commercialisée	20/08/2009			 ARROW GENERIQUES	Non
-60075370	FENTANYL ARROW 600 microgrammes, comprimé buccogingival	comprimé	gingivale	Autorisation abrogée	Procédure décentralisée	Non commercialisée	05/09/2019	Warning disponibilité		 ARROW GENERIQUES	Non
 60281114	FENTANYL ARROW 75 microgrammes/heure, dispositif transdermique	dispositif	transdermique	Autorisation active	Procédure nationale	Commercialisée	20/08/2009			 ARROW GENERIQUES	Non
 63198855	FENTANYL BGR 100 microgrammes/heure, dispositif transdermique	dispositif	transdermique	Autorisation active	Procédure décentralisée	Commercialisée	28/07/2011			 T & A PHARMA (LUXEMBOURG)	Non
 63646109	FENTANYL BGR 12 microgrammes/heure, dispositif transdermique	dispositif	transdermique	Autorisation active	Procédure décentralisée	Commercialisée	04/09/2012			 T & A PHARMA (LUXEMBOURG)	Non
@@ -6392,7 +6420,7 @@
 69904598	GABAPENTINE SANDOZ 400 mg, gélule	gélule	orale	Autorisation active	Procédure nationale	Commercialisée	24/07/2024			 SANDOZ	Non
 65216387	GABAPENTINE SANDOZ 600 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	22/04/2011			 SANDOZ	Non
 60279775	GABAPENTINE SANDOZ 800 mg, comprimé pélliculé	comprimé pelliculé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	22/04/2011			 SANDOZ	Non
-67818595	GABAPENTINE TEVA 100 mg, gélule	gélule	orale	Autorisation active	Procédure nationale	Commercialisée	08/03/2005			 TEVA SANTE	Non
+67818595	GABAPENTINE TEVA 100 mg, gélule	gélule	orale	Autorisation active	Procédure nationale	Non commercialisée	08/03/2005	Warning disponibilité		 TEVA SANTE	Non
 66119044	GABAPENTINE TEVA 300 mg, gélule	gélule	orale	Autorisation active	Procédure nationale	Commercialisée	08/03/2005			 TEVA SANTE	Non
 64674983	GABAPENTINE TEVA 400 mg, gélule	gélule	orale	Autorisation active	Procédure nationale	Commercialisée	08/03/2005			 TEVA SANTE	Non
 68836315	GABAPENTINE TEVA SANTE 100 mg, gélule	gélule	orale	Autorisation active	Procédure décentralisée	Commercialisée	18/03/2025			 TEVA (PAYS-BAS)	Non
@@ -6562,7 +6590,6 @@
 68188295	GESTODENE/ETHINYLESTRADIOL VIATRIS 75 microgrammes/20 microgrammes, comprimé enrobé	comprimé enrobé	orale	Autorisation active	Procédure nationale	Commercialisée	05/06/2006			 EXELTIS SANTE	Non
 67136573	GESTODENE/ETHINYLESTRADIOL VIATRIS 75 microgrammes/30 microgrammes, comprimé enrobé	comprimé enrobé	orale	Autorisation active	Procédure nationale	Commercialisée	05/06/2006			 EXELTIS SANTE	Non
 65309464	GEUM URBANUM BOIRON, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	17/10/2019			 BOIRON	Non
-68930729	GHRYVELIN 60 mg granulés pour suspension buvable en sachet	granulés pour suspension buvable	orale	Autorisation active	Procédure centralisée	Commercialisée	11/01/2019		EU/1/18/1337	 ATNAHS PHARMA NETHERLANDS (PAYS-BAS)	Non
 64441114	GIAPREZA 2,5 mg/ml, solution à diluer pour perfusion	solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	23/08/2019		EU/1/19/1384	 PAION PHARMA (ALLEMAGNE)	Oui
 64579414	GIBITER EASYHALER, 160 microgrammes/4,5 microgrammes/dose, poudre pour inhalation	poudre pour inhalation	inhalée	Autorisation active	Procédure décentralisée	Commercialisée	20/09/2017			 MENARINI INTERNATIONAL OPERATIONS LUXEMBOURG	Non
 65441590	GIBITER EASYHALER, 320 microgrammes/9 microgrammes/dose, poudre pour inhalation	poudre pour inhalation	inhalée	Autorisation active	Procédure décentralisée	Commercialisée	20/09/2017			 MENARINI INTERNATIONAL OPERATIONS LUXEMBOURG	Non
@@ -6613,7 +6640,6 @@
 65571438	GLICLAZIDE MYLAN PHARMA 60 mg, comprimé à libération modifiée	comprimé à libération modifiée	orale	Autorisation active	Procédure décentralisée	Non commercialisée	01/08/2013	Warning disponibilité		 MYLAN SAS	Non
 66496173	GLICLAZIDE SANDOZ 30 mg, comprimé à libération modifiée	comprimé à libération modifiée	orale	Autorisation active	Procédure décentralisée	Commercialisée	02/07/2008			 SANDOZ	Non
 61480507	GLICLAZIDE SANDOZ 60 mg, comprimé sécable à libération modifiée	comprimé sécable à libération modifiée	orale	Autorisation active	Procédure décentralisée	Commercialisée	17/01/2018			 SANDOZ	Non
-63564797	GLICLAZIDE SANDOZ 80 mg, comprimé sécable	comprimé sécable	orale	Autorisation archivée	Procédure nationale	Non commercialisée	19/08/1999	Warning disponibilité		 SANDOZ	Non
 63318030	GLICLAZIDE SERVIER 60 mg, comprimé sécable à libération modifiée	comprimé à libération modifiée sécable	orale	Autorisation active	Procédure décentralisée	Commercialisée	08/01/2010			 LES LABORATOIRES SERVIER	Non
 61310483	GLICLAZIDE SUN 60 mg, comprimé sécable à libération modifiée	comprimé sécable à libération modifiée	orale	Autorisation abrogée	Procédure décentralisée	Non commercialisée	10/08/2016	Warning disponibilité		 SUN PHARMA FRANCE	Non
 60300340	GLICLAZIDE TEVA 30 mg, comprimé à libération modifiée	comprimé à libération modifiée	orale	Autorisation active	Procédure décentralisée	Commercialisée	02/07/2008			 TEVA SANTE	Non
@@ -6763,7 +6789,7 @@
 68195838	GONAL-F 150 UI/0,24 mL, solution injectable en stylo prérempli	solution injectable	sous-cutanée	Autorisation active	Procédure centralisée	Commercialisée	24/11/2020		EU/1/95/001	 MERCK EUROPE (PAYS-BAS)	Non
 62483399	GONAL-F 300 UI/0,48 mL, solution injectable en stylo prérempli	solution injectable	sous-cutanée	Autorisation active	Procédure centralisée	Commercialisée	23/02/2004		EU/1/95/001	 MERCK EUROPE (PAYS-BAS)	Non
 60749100	GONAL-F 450 UI/0,72 mL, solution injectable en stylo prérempli	solution injectable	sous-cutanée	Autorisation active	Procédure centralisée	Commercialisée	23/02/2004		EU/1/95/001	 MERCK EUROPE (PAYS-BAS)	Non
-65913137	GONAL-F 75 UI, poudre et solvant pour solution injectable	poudre et  solvant pour solution injectable	sous-cutanée	Autorisation active	Procédure centralisée	Non commercialisée	20/10/1995	Warning disponibilité	EU/1/95/001	 MERCK EUROPE (PAYS-BAS)	Non
+65913137	GONAL-F 75 UI, poudre et solvant pour solution injectable	poudre et  solvant pour solution injectable	sous-cutanée	Autorisation archivée	Procédure centralisée	Non commercialisée	20/10/1995	Warning disponibilité	EU/1/95/001	 MERCK EUROPE (PAYS-BAS)	Non
 67112526	GONAL-F 900 UI/1,44 mL, solution injectable en stylo prérempli	solution injectable	sous-cutanée	Autorisation active	Procédure centralisée	Commercialisée	23/02/2004		EU/1/95/001	 MERCK EUROPE (PAYS-BAS)	Non
 68628809	GONAPEPTYL 3,75 mg, poudre et solvant pour suspension injectable à libération prolongée en seringues pré-remplies	poudre et  solvant pour suspension injectable à libération prolongée	intramusculaire;sous-cutanée	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	14/12/2001			 FERRING (FRANCE)	Non
 66082578	GONOTOXINUM BOIRON, degré de dilution compris entre 4CH et 30CH ou entre 8DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	19/05/2020			 BOIRON	Non
@@ -6821,7 +6847,7 @@
 62237643	HALDOL 2 mg/ml, solution buvable	solution buvable	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	26/09/1990			 ESSENTIAL PHARMA (M) (MALTE)	Non
 61697400	HALDOL 5 mg, comprimé	comprimé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	16/09/1986			 ESSENTIAL PHARMA (M) (MALTE)	Non
 65374654	HALDOL 5 mg/ml, solution injectable en ampoule	solution injectable	intramusculaire	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	08/07/1994			 ESSENTIAL PHARMA (M) (MALTE)	Non
-61505095	HALDOL DECANOAS 50 mg/ml, solution injectable	solution injectable	intramusculaire	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	01/03/1983			 ESSENTIAL PHARMA (M) (MALTE)	Non
+61505095	HALDOL DECANOAS LP 50 mg/ml, solution injectable à libération prolongée	solution injectable à libération prolongée	intramusculaire	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	01/03/1983			 ESSENTIAL PHARMA (M) (MALTE)	Non
 61053124	HAMAMELIS BOIRON, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	21/05/2013			 BOIRON	Non
 62862118	HAMAMELIS COMPOSE BOIRON	granules et  solution en gouttes en gouttes	orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	04/08/2020			 BOIRON	Non
 61500657	HAMAMELIS LEHNING, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	21/05/2013			 LEHNING	Non
@@ -6873,7 +6899,6 @@
 64395923	HEPARINE SODIQUE PANPHARMA 5 000 UI/ml, solution injectable (I.V.)	solution injectable	intraveineuse;voie extracorporelle autre	Autorisation active	Procédure nationale	Commercialisée	07/03/1977			 PANPHARMA	Non
 69812630	HEPATATE, poudre pour solution injectable. Trousse pour la préparation radiopharmaceutique	trousse pour préparation radiopharmaceutique	intraveineuse	Autorisation active	Procédure nationale	Commercialisée	20/07/2001			 MEDIAM	Non
 63654675	HEPATINE BOIRON, degré de dilution compris entre 4CH et 30CH ou entre 8DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	19/05/2020			 BOIRON	Non
-69231205	HEPATINE WELEDA, degré de dilution compris entre 4CH et 30CH ou entre 8DH et 60DH	 crème et solution et granules et poudre	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	23/05/2019			 WELEDA	Non
 65804084	HEPCLUDEX 2 mg, poudre pour solution injectable	poudre pour solution injectable	sous-cutanée	Autorisation active	Procédure centralisée	Commercialisée	31/07/2020		EU/1/20/1446	 GILEAD SCIENCES IRELAND UC (IRLANDE)	Oui
 60954219	HEPSERA 10 mg, comprimé	comprimé	orale	Autorisation abrogée	Procédure centralisée	Non commercialisée	06/03/2003	Warning disponibilité	EU/1/03/251	 GILEAD SCIENCES IRELAND UC (IRLANDE)	Non
 60496348	HEPTAMINOL H2 PHARMA 30,5 POUR CENT, solution buvable en gouttes	solution buvable en gouttes	orale	Autorisation active	Procédure nationale	Commercialisée	28/04/1997			 H2 PHARMA	Non
@@ -6961,7 +6986,7 @@
 68652429	HUMEX MAL DE GORGE BICLOTYMOL 20 mg MIEL CITRON, pastille	pastille à sucer	voie buccale autre	Autorisation active	Procédure nationale	Commercialisée	10/07/1995			 LABORATOIRES URGO HEALTHCARE	Non
 62524127	HUMEX MAL DE GORGE BICLOTYMOL 20 mg ORANGE, pastille	pastille	voie buccale autre	Autorisation active	Procédure nationale	Non commercialisée	10/07/1995	Warning disponibilité		 LABORATOIRES URGO HEALTHCARE	Non
 67569927	HUMEX MAL DE GORGE LIDOCAINE/ALCOOL DICHLOROBENZYLIQUE/AMYLMETACRESOL 2 mg/1,2 mg/0,6 mg MENTHE GLACIALE SANS SUCRE, pastille édulcorée à la saccharine sodique, au maltitol et à l'isomalt	pastille	voie buccale autre	Autorisation active	Procédure nationale	Commercialisée	09/12/2015			 LABORATOIRES URGO HEALTHCARE	Non
-61052442	HUMEX MAL DE GORGE LIDOCAINE/ALCOOL DICHLOROBENZYLIQUE/AMYLMETACRESOL 2 mg/1,2 mg/0,6 mg MENTHE, pastille	pastille	voie buccale autre	Autorisation active	Procédure nationale	Commercialisée	09/12/2015			 LABORATOIRES URGO HEALTHCARE	Non
+61052442	HUMEX MAL DE GORGE LIDOCAINE/ALCOOL DICHLOROBENZYLIQUE/AMYLMETACRESOL 2 mg/1,2 mg/0,6 mg MENTHE, pastille	pastille	voie buccale autre	Autorisation active	Procédure nationale	Non commercialisée	09/12/2015	Warning disponibilité		 LABORATOIRES URGO HEALTHCARE	Non
 62471347	HUMEX MAL DE GORGE LIDOCAINE/ALCOOL DICHLOROBENZYLIQUE/AMYLMETACRESOL 2 mg/1,2 mg/0,6 mg MIEL CITRON SANS SUCRE, pastille édulcorée à la saccharine sodique, au maltitol et à l'isomalt	pastille	voie buccale autre	Autorisation active	Procédure nationale	Commercialisée	09/12/2015			 LABORATOIRES URGO HEALTHCARE	Non
 69841984	HUMEX MAL DE GORGE LIDOCAINE/ALCOOL DICHLOROBENZYLIQUE/AMYLMETACRESOL 2 mg/1,2 mg/0,6 mg MIEL CITRON, pastille	pastille	voie buccale autre	Autorisation active	Procédure nationale	Commercialisée	09/12/2015			 LABORATOIRES URGO HEALTHCARE	Non
 62302190	HUMEX MAL DE GORGE LIDOCAINE/BENZALKONIUM 0,30 g/0,03 g pour 100 mL, collutoire, flacon pressurisé	collutoire	voie buccale autre	Autorisation active	Procédure nationale	Commercialisée	05/01/1996			 LABORATOIRES URGO HEALTHCARE	Non
@@ -6969,7 +6994,8 @@
 63713344	HUMEX RHUME, comprimé et gélule	comprimé et  gélule	orale	Autorisation active	Procédure nationale	Non commercialisée	22/09/1997	Warning disponibilité		 LABORATOIRES URGO HEALTHCARE	Non
 66974004	HUMEX TOUX SECHE OXOMEMAZINE 0,33 mg/ml SANS SUCRE, solution buvable édulcorée à l'acésulfame potassique	solution buvable	orale	Autorisation active	Procédure nationale	Commercialisée	22/07/2010			 LABORATOIRES URGO HEALTHCARE	Non
 61704802	HUMEX TOUX SECHE OXOMEMAZINE 0,33 mg/ml, sirop	sirop	orale	Autorisation active	Procédure nationale	Commercialisée	08/07/2010			 LABORATOIRES URGO HEALTHCARE	Non
-61541629	HUMEXLIB ETAT GRIPPAL PARACETAMOL/VITAMINE C/PHENIRAMINE 500 mg/200 mg/25 mg, poudre pour solution buvable en sachet	poudre pour solution buvable	orale	Autorisation active	Procédure nationale	Non commercialisée	27/02/2014	Warning disponibilité		 LABORATOIRES URGO HEALTHCARE	Non
+61697350	HUMEXLIB ETAT GRIPPAL PARACETAMOL/VITAMINE C/PHENIRAMINE 500 mg/200 mg/25 mg SANS SUCRE, poudre pour solution buvable en sachet édulcorée à l'aspartam	poudre pour solution buvable	orale	Autorisation active	Procédure nationale	Commercialisée	21/12/2015			 LABORATOIRES URGO HEALTHCARE	Non
+61541629	HUMEXLIB ETAT GRIPPAL PARACETAMOL/VITAMINE C/PHENIRAMINE 500 mg/200 mg/25 mg, poudre pour solution buvable en sachet	poudre pour solution buvable	orale	Autorisation active	Procédure nationale	Commercialisée	27/02/2014			 LABORATOIRES URGO HEALTHCARE	Non
 68144352	HUMEXLIB PARACETAMOL CHLORPHENAMINE 500 mg/4 mg, gélule	gélule	orale	Autorisation active	Procédure nationale	Commercialisée	07/02/1991			 LABORATOIRES URGO HEALTHCARE	Non
 62975984	HUMIRA 20 mg, solution injectable en seringue préremplie	solution injectable	sous-cutanée	Autorisation active	Procédure centralisée	Commercialisée	08/12/2017		EU/1/03/256	 ABBVIE DEUTSCHLAND (ALLEMAGNE)	Non
 69847318	HUMIRA 40 mg, solution injectable en seringue préremplie	solution injectable	sous-cutanée	Autorisation active	Procédure centralisée	Commercialisée	28/07/2015		EU/1/03/256	 ABBVIE DEUTSCHLAND (ALLEMAGNE)	Non
@@ -6984,7 +7010,6 @@
 61126871	HYCAMTIN 4 mg, poudre pour solution à diluer pour perfusion	poudre pour solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure centralisée	Non commercialisée	12/11/1996	Warning disponibilité	EU/1/96/027	 SANDOZ PHARMACEUTICALS (SLOVENIE)	Non
 64066251	HYDRASTIS CANADENSIS BOIRON, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	08/08/2013			 BOIRON	Non
 60763790	HYDRASTIS CANADENSIS LEHNING, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	08/08/2013			 LEHNING	Non
-68187065	HYDRASTIS CANADENSIS,décocté WELEDA, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 crème et solution et granules et poudre	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	11/04/2019			 WELEDA	Non
 63402119	HYDRASTIS COMPOSE BOIRON	granules	orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	09/12/2020			 BOIRON	Non
 69700567	HYDREA 500 mg, gélule	gélule	orale	Autorisation active	Procédure nationale	Commercialisée	08/12/1997			 CHEPLAPHARM ARZNEIMITTEL (ALLEMAGNE)	Non
 64740636	HYDROCHLOROTHIAZIDE ARROW 12,5 mg, comprimé sécable	comprimé sécable	orale	Autorisation active	Procédure décentralisée	Commercialisée	09/05/2019			 ARROW GENERIQUES	Non
@@ -7024,7 +7049,6 @@
 69535005	HYPOPHYSINE BOIRON, degré de dilution compris entre 4CH et 30CH ou entre 8DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	02/06/2020			 BOIRON	Non
 64494451	HYPOPHYSINE L.A. BOIRON, degré de dilution compris entre 4CH et 30CH ou entre 8DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	11/12/2020			 BOIRON	Non
 61667204	HYPOPHYSINE L.P. BOIRON, degré de dilution compris entre 4CH et 30CH ou entre 8DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	11/05/2020			 BOIRON	Non
-64446816	HYPOPHYSINE WELEDA, degré de dilution compris entre 4CH et 30CH ou entre 8DH et 60DH	 crème et solution et granules et poudre	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	23/05/2019			 WELEDA	Non
 62610302	HYPOTHALAMUS BOIRON, degré de dilution compris entre 4CH et 30CH ou entre 8DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	03/06/2020			 BOIRON	Non
 69513592	HYQVIA 100 mg/mL, soution pour perfusion par voie sous-cutanée	solution et  solution pour perfusion	sous-cutanée	Autorisation active	Procédure centralisée	Commercialisée	16/05/2013		EU/1/13/840	 BAXALTA INNOVATIONS (AUTRICHE)	Non
 64974404	HYRIMOZ 20 mg, solution injectable en seringue préremplie (0,2 mL)	solution injectable	sous-cutanée	Autorisation active	Procédure centralisée	Commercialisée	31/03/2023		EU/1/18/1286	 SANDOZ (AUTRICHE)	Non
@@ -7079,7 +7103,6 @@
 67120341	IBUPROFENE EG LABO CONSEIL 400 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	25/06/2019			 EG LABO - LABORATOIRES EUROGENERICS	Non
 68774041	IBUPROFENE EVOLUGEN 400 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Non commercialisée	29/12/2010	Warning disponibilité		 EVOLUPHARM	Non
 62787968	IBUPROFENE EVOLUGEN PHARMA 400 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	19/12/2019			 EVOLUPHARM	Non
-60195252	IBUPROFENE GEN.ORPH 5 mg/mL, solution injectable	solution injectable	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	16/02/2024		EU/1/23/1791	 GEN.ORPH	Non
 66994658	IBUPROFENE PRODILAB 400 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation abrogée	Procédure nationale	Non commercialisée	29/10/2010	Warning disponibilité		 BIOGARAN	Non
 61834404	IBUPROFENE SANDOZ 200 mg, comprimé enrobé	comprimé enrobé	orale	Autorisation active	Procédure nationale	Commercialisée	06/06/2001			 SANDOZ	Non
 64573315	IBUPROFENE SANDOZ 400 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	19/11/2004			 SANDOZ	Non
@@ -7185,9 +7208,8 @@
 64522114	IMATINIB ZENTIVA 400 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure décentralisée	Commercialisée	26/07/2016			 ZENTIVA FRANCE	Non
 64360089	IMATINIB ZYDUS 100 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	17/01/2022			 ZYDUS FRANCE	Non
 68931126	IMATINIB ZYDUS 400 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	17/01/2022			 ZYDUS FRANCE	Non
-64163476	IMAVER, solution injectable	solution injectable	sous-cutanée	Autorisation active	Procédure nationale	Non commercialisée	08/09/2022	Warning disponibilité		 WELEDA	Non
+64163476	IMAVER, solution injectable	solution injectable	sous-cutanée	Autorisation abrogée	Procédure nationale	Non commercialisée	08/09/2022	Warning disponibilité		 WELEDA	Non
 64209404	IMBRUVICA 140 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Commercialisée	29/06/2018		EU/1/14/945	 JANSSEN CILAG INTERNATIONAL NV	Non
-63012197	IMBRUVICA 140 mg, gélule	gélule	orale	Autorisation active	Procédure centralisée	Non commercialisée	21/10/2014	Warning disponibilité	EU/1/14/945	 JANSSEN CILAG INTERNATIONAL NV	Non
 67351558	IMBRUVICA 280 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Commercialisée	29/06/2018		EU/1/14/945	 JANSSEN CILAG INTERNATIONAL NV	Non
 69196284	IMBRUVICA 420 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Commercialisée	29/06/2018		EU/1/14/945	 JANSSEN CILAG INTERNATIONAL NV	Non
 66940571	IMBRUVICA 560 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Commercialisée	29/06/2018		EU/1/14/945	 JANSSEN CILAG INTERNATIONAL NV	Non
@@ -7392,7 +7414,6 @@
 63218293	IOPIDINE 1 % m/V, collyre en solution	collyre en solution	ophtalmique	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	29/05/1996			 ESSENTIAL PHARMA (M) (MALTE)	Non
 65251121	IPECA BOIRON, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	11/01/2013			 BOIRON	Non
 64296448	IPECA COMPOSE	granules	orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	15/05/2020			 BOIRON	Non
-67978308	IPECA DECOCTE WELEDA, degré de dilution compris entre 3CH et 30CH ou entre 6DH et 60DH	granules et  poudre et  solution en gouttes en gouttes	orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	25/10/2017			 WELEDA	Non
 65578258	IPECA LEHNING, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	11/01/2013			 LEHNING	Non
 60456948	IPERTEN 10 mg, comprimé	comprimé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	22/07/2002			 CHIESI	Non
 65728537	IPERTEN 20 mg, comprimé	comprimé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	22/07/2002			 CHIESI	Non
@@ -7471,7 +7492,6 @@
 67722294	IRBESARTAN/HYDROCHLOROTHIAZIDE EVOLUGEN PHARMA 300 mg/12,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	06/12/2013			 EVOLUPHARM	Non
 62727234	IRBESARTAN/HYDROCHLOROTHIAZIDE EVOLUGEN PHARMA 300 mg/25 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	06/12/2013			 EVOLUPHARM	Non
 67399371	IRBESARTAN/HYDROCHLOROTHIAZIDE MYLAN PHARMA 150 mg/12,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation abrogée	Procédure décentralisée	Non commercialisée	15/11/2011	Warning disponibilité		 MYLAN SAS	Non
-61956276	IRBESARTAN/HYDROCHLOROTHIAZIDE MYLAN PHARMA 300 mg/12,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation abrogée	Procédure décentralisée	Non commercialisée	15/11/2011	Warning disponibilité		 MYLAN SAS	Non
 61120530	IRBESARTAN/HYDROCHLOROTHIAZIDE SANDOZ 150 mg/12,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	21/10/2010			 SANDOZ	Non
 66650493	IRBESARTAN/HYDROCHLOROTHIAZIDE SANDOZ 300 mg/12,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	30/09/2011			 SANDOZ	Non
 67934781	IRBESARTAN/HYDROCHLOROTHIAZIDE SANDOZ 300 mg/25 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	21/10/2010			 SANDOZ	Non
@@ -7494,7 +7514,6 @@
 65018925	IRIS TENAX BOIRON, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	11/01/2019			 BOIRON	Non
 60373089	IRIS VERSICOLOR BOIRON, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	11/01/2013			 BOIRON	Non
 63439078	IRIS VERSICOLOR LEHNING, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	11/01/2013			 LEHNING	Non
-63225932	IRIS VERSICOLOR WELEDA, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	granules et  solution en gouttes en gouttes	orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	21/01/2013			 WELEDA	Non
 62154681	ISALIA 7,5 mg SANS SUCRE, comprimé orodispersible édulcoré à l’aspartam	comprimé orodispersible	orale	Autorisation active	Procédure nationale	Commercialisée	04/04/2022			 VENIPHARM	Non
 63586968	ISENTRESS 100 mg, comprimé à croquer	comprimé à croquer	orale	Autorisation active	Procédure centralisée	Commercialisée	25/02/2013		EU/1/07/436	 MERCK SHARP & DOHME (PAYS-BAS)	Non
 69260153	ISENTRESS 100 mg, granulés pour suspension buvable	granulés pour suspension buvable	orale	Autorisation active	Procédure centralisée	Commercialisée	22/08/2014		EU/1/07/436	 MERCK SHARP & DOHME (PAYS-BAS)	Non
@@ -7712,7 +7731,7 @@
 62914611	KARNODYL 5 mg/5 ml, solution injectable en ampoule	solution injectable	intraveineuse	Autorisation active	Procédure nationale	Commercialisée	03/07/1989			 EFISCIENS (MALTE)	Non
 64360751	KAYEXALATE, poudre pour suspension orale et rectale	poudre pour suspension et	orale;rectale	Autorisation active	Autorisation d'importation parallèle	Commercialisée	15/04/2019			 DIFARMED (ESPAGNE)	Non
 65475361	KAYEXALATE, poudre pour suspension orale et rectale	poudre pour suspension et	orale;rectale	Autorisation active	Autorisation d'importation parallèle	Commercialisée	10/10/2016			 BB FARMA (ITALIE)	Non
-67499717	KAYEXALATE, poudre pour suspension orale et rectale	poudre pour suspension et	orale;rectale	Autorisation active	Procédure nationale	Commercialisée	08/04/1980			 SANOFI WINTHROP INDUSTRIE	Non
+67499717	KAYEXALATE, poudre pour suspension orale et rectale	poudre pour suspension et	orale;rectale	Autorisation active	Procédure nationale	Commercialisée	08/04/1980			 SUBSTIPHARM	Non
 62073400	KAYEXALATE, poudre pour suspension orale et rectale	poudre pour suspension et	orale;rectale	Autorisation abrogée	Autorisation d'importation parallèle	Non commercialisée	19/09/2021	Warning disponibilité		 PHARMA LAB	Non
 67911925	KAYFANDA 1200 microgrammes, gélule	gélule	orale	Autorisation active	Procédure centralisée	Commercialisée	19/09/2024		EU/1/24/1854	 IPSEN PHARMA	Oui
 60103243	KAYFANDA 200 microgrammes, gélule	gélule	orale	Autorisation active	Procédure centralisée	Commercialisée	19/09/2024		EU/1/24/1854	 IPSEN PHARMA	Oui
@@ -7808,7 +7827,7 @@
 65022418	KIGABEQ 100 mg, comprimé soluble	comprimé	gastrique;orale	Autorisation active	Procédure centralisée	Commercialisée	20/09/2018		EU/1/18/1302	 ORPHELIA PHARMA	Non
 62674714	KIGABEQ 500 mg, comprimé soluble	comprimé	gastrique;orale	Autorisation active	Procédure centralisée	Commercialisée	20/09/2018		EU/1/18/1302	 ORPHELIA PHARMA	Non
 67519123	KILATIM 50 microgrammes/mL + 5 mg/mL, collyre en solution	collyre en solution	ophtalmique	Autorisation active	Procédure décentralisée	Commercialisée	08/04/2020			 LABORATOIRE CHAUVIN	Non
-63678345	KIMMTRAK 100 microgrammes/0,5 mL, solution à diluer pour perfusion	solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	01/04/2022		EU/1/22/1630	 IMMUNOCORE IRELAND (IRLANDE)	Oui
+63678345	KIMMTRAK 100 microgrammes/0,5 mL, solution à diluer pour perfusion	solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	01/04/2022		EU/1/22/1630	 IMMUNOCORE IRELAND (IRLANDE)	Non
 60663231	KINERET 100 mg/0,67 mL, solution injectable en seringue préremplie	solution injectable	sous-cutanée	Autorisation active	Procédure centralisée	Commercialisée	15/11/2013		EU/1/02/203	 SWEDISH ORPHAN BIOVITRUM INTERNATIONAL (SUEDE)	Non
 69399740	KINOX 225 ppm mole/mole, gaz médicinal comprimé	gaz	endotrachéobronchique	Autorisation active	Procédure nationale	Commercialisée	30/07/2004			 AIR LIQUIDE SANTE INTERNATIONAL	Non
 66393084	KINOX 450 ppm mole/mole, gaz médicinal comprimé	gaz	endotrachéobronchique	Autorisation active	Procédure nationale	Commercialisée	30/07/2004			 AIR LIQUIDE SANTE INTERNATIONAL	Non
@@ -7999,6 +8018,9 @@
 63118161	LAMOTRIGINE VIATRIS 200 mg, comprimé dispersible	comprimé dispersible	orale	Autorisation active	Procédure nationale	Commercialisée	03/07/2007			 VIATRIS SANTE	Non
 61065653	LAMOTRIGINE VIATRIS 25 mg, comprimé dispersible	comprimé dispersible	orale	Autorisation active	Procédure nationale	Commercialisée	02/07/2007			 VIATRIS SANTE	Non
 65772003	LAMOTRIGINE VIATRIS 50 mg, comprimé dispersible	comprimé dispersible	orale	Autorisation active	Procédure nationale	Commercialisée	03/07/2007			 VIATRIS SANTE	Non
+66159996	LAMOTRIGINE ZENTIVA 100 mg, comprimé dispersible / à croquer	comprimé dispersible ou à croquer	orale	Autorisation active	Procédure nationale	Commercialisée	14/11/2025			 ZENTIVA FRANCE	Non
+68790750	LAMOTRIGINE ZENTIVA 25 mg, comprimé dispersible / à croquer	comprimé dispersible ou à croquer	orale	Autorisation active	Procédure nationale	Commercialisée	14/11/2025			 ZENTIVA FRANCE	Non
+68792491	LAMOTRIGINE ZENTIVA 50 mg, comprimé dispersible / à croquer	comprimé dispersible ou à croquer	orale	Autorisation active	Procédure nationale	Commercialisée	14/11/2025			 ZENTIVA FRANCE	Non
 66044638	LAMOTRIGINE ZYDUS 100 mg, comprimé dispersible / à croquer	comprimé dispersible ou à croquer	orale	Autorisation active	Procédure nationale	Commercialisée	20/06/2025			 ZYDUS FRANCE	Non
 63062684	LAMOTRIGINE ZYDUS 200 mg, comprimé dispersible / à croquer	comprimé dispersible ou à croquer	orale	Autorisation active	Procédure nationale	Commercialisée	20/06/2025			 ZYDUS FRANCE	Non
 61476252	LAMOTRIGINE ZYDUS 25 mg, comprimé dispersible / à croquer	comprimé dispersible ou à croquer	orale	Autorisation active	Procédure nationale	Commercialisée	20/06/2025			 ZYDUS FRANCE	Non
@@ -8060,7 +8082,6 @@
 66475001	LANZOR 15 mg, gélule gastro-résistante	gélule gastro-résistant(e)	orale	Autorisation active	Procédure nationale	Non commercialisée	22/04/1996	Warning disponibilité		 OPELLA HEALTHCARE FRANCE	Non
 68143802	LANZOR 30 mg, gélule gastro-résistante	gélule gastro-résistant(e)	orale	Autorisation active	Procédure nationale	Non commercialisée	11/12/1990	Warning disponibilité		 OPELLA HEALTHCARE FRANCE	Non
 60082895	LAPIS ALBUS BOIRON, degré de dilution compris entre 3CH à 30CH et 5DH à 60 DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	04/08/2017			 BOIRON	Non
-62291107	LAPIS CANCRI SILICICUM WELEDA, degré de dilution compris entre 8CH et 30CH ou entre 15DH et 60DH	granules et  poudre et  solution en gouttes en gouttes	orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	02/12/2020			 WELEDA	Non
 69038811	LAPPA MAJOR BOIRON, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	06/07/2015			 BOIRON	Non
 61005453	LAPPA MAJOR LEHNING, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	06/07/2015			 LEHNING	Non
 63020144	LAPPA MINOR BOIRON, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	18/12/2020			 BOIRON	Non
@@ -8085,7 +8106,7 @@
 65606743	LASILIX 40 mg, comprimé sécable	comprimé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	16/10/1987			 SANOFI WINTHROP INDUSTRIE	Non
 69304938	LASILIX FAIBLE 20 mg, comprimé	comprimé	orale	Autorisation active	Procédure nationale	Non commercialisée	05/04/1977	Warning disponibilité		 SANOFI WINTHROP INDUSTRIE	Non
 67131583	LASILIX RETARD 60 mg, gélule	gélule	orale	Autorisation active	Procédure nationale	Non commercialisée	31/07/1981	Warning disponibilité		 SANOFI WINTHROP INDUSTRIE	Non
-67537203	LASILIX SPECIAL 250 mg/25 ml, solution injectable en ampoule	solution injectable	intraveineuse	Autorisation active	Procédure nationale	Commercialisée	28/10/1987			 SANOFI WINTHROP INDUSTRIE	Non
+67537203	LASILIX SPECIAL 250 mg/25 ml, solution injectable en ampoule	solution injectable	intraveineuse	Autorisation active	Procédure nationale	Non commercialisée	28/10/1987	Warning disponibilité		 SANOFI WINTHROP INDUSTRIE	Non
 61547571	LASILIX SPECIAL 500 mg, comprimé sécable	comprimé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	28/10/1987			 SANOFI WINTHROP INDUSTRIE	Non
 67124642	LATANOPROST BGR 50 microgrammes/ml, collyre en solution	collyre en solution	ophtalmique	Autorisation active	Procédure nationale	Commercialisée	02/12/2019			 BIOGARAN	Non
 64928570	LATANOPROST BIOGARAN 0,005 %, collyre en solution	collyre en solution	ophtalmique	Autorisation archivée	Procédure nationale	Non commercialisée	08/09/2011	Warning disponibilité		 BIOGARAN	Non
@@ -8120,7 +8141,6 @@
 67013695	LEDUM COMPLEXE N°81, solution buvable en gouttes	solution buvable en gouttes	sublinguale	Autorisation abrogée	Procédure nationale	Non commercialisée	01/03/2018	Warning disponibilité		 LEHNING	Non
 66664589	LEDUM PALUSTRE BOIRON, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	25/10/2013			 BOIRON	Non
 62056504	LEDUM PALUSTRE LEHNING, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	07/10/2013			 LEHNING	Non
-67931358	LEDUM PALUSTRE WELEDA, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	granules et  solution en gouttes en gouttes	orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	09/10/2013			 WELEDA	Non
 66819566	LEELOO 0,1 mg/0,02 mg, comprimé enrobé	comprimé enrobé	orale	Autorisation active	Procédure décentralisée	Commercialisée	31/03/2008			 THERAMEX IRELAND (IRLANDE)	Non
 60397542	LEELOO CONTINU 100 microgrammes/20 microgrammes, comprimé pelliculé	comprimé pelliculé et  comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	04/07/2017			 THERAMEX IRELAND (IRLANDE)	Non
 62886076	LEFLUNOMIDE ARROW 10 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	30/05/2022			 ARROW GENERIQUES	Non
@@ -8250,7 +8270,7 @@
 60293216	LETROZOLE ARROW LAB 2,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	05/11/2020			 EUGIA PHARMA (MALTA) (MALTE)	Non
 66935695	LETROZOLE BIOGARAN 2,5 mg, comprimé peliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	19/07/2010			 BIOGARAN	Non
 65543531	LETROZOLE BLUEFISH 2,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Non commercialisée	27/05/2010	Warning disponibilité		 BLUEFISH PHARMACEUTICALS (SUEDE)	Non
-63831823	LETROZOLE CRISTERS 2,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Non commercialisée	08/08/2011	Warning disponibilité		 CRISTERS	Non
+63831823	LETROZOLE CRISTERS 2,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation archivée	Procédure nationale	Non commercialisée	08/08/2011	Warning disponibilité		 CRISTERS	Non
 65035967	LETROZOLE CRISTERS PHARMA 2,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	29/12/2010			 SUN PHARMACEUTICAL INDUSTRIES EUROPE (PAYS BAS)	Non
 60791099	LETROZOLE EG 2,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	28/10/2010			 EG LABO - LABORATOIRES EUROGENERICS	Non
 64849151	LETROZOLE EVOLUGEN 2,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	16/05/2012			 EVOLUPHARM	Non
@@ -8317,7 +8337,6 @@
 60788078	LEVETIRACETAM ZYDUS 1000 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	31/01/2014			 ZYDUS FRANCE	Non
 68827490	LEVETIRACETAM ZYDUS 250 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	31/01/2014			 ZYDUS FRANCE	Non
 61276718	LEVETIRACETAM ZYDUS 500 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	31/01/2014			 ZYDUS FRANCE	Non
-69351418	LEVICO WELEDA, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 crème et solution et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	16/10/2019			 WELEDA	Non
 60591091	LEVIDCEN 1000 mg, granulés enrobés en sachet	granulés enrobé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	20/10/2014			 DESITIN ARZNEIMITTEL (ALLEMAGNE)	Non
 62423427	LEVIDCEN 250 mg, granulés enrobés en sachet	granulés enrobé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	20/10/2014			 DESITIN ARZNEIMITTEL (ALLEMAGNE)	Non
 65608559	LEVIDCEN 500 mg, granulés enrobés en sachet	granulés enrobé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	20/10/2014			 DESITIN ARZNEIMITTEL (ALLEMAGNE)	Non
@@ -8693,7 +8712,7 @@
 68656210	LOSARTAN EG 50 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure nationale	Non commercialisée	09/04/2009	Warning disponibilité		 EG LABO - LABORATOIRES EUROGENERICS	Non
 61641768	LOSARTAN EG LABO 100 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	14/12/2022			 EG LABO - LABORATOIRES EUROGENERICS	Non
 67771569	LOSARTAN EG LABO 50 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure décentralisée	Commercialisée	14/12/2022			 EG LABO - LABORATOIRES EUROGENERICS	Non
-69337265	LOSARTAN KRKA 100 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	28/08/2009			 KRKA (SLOVENIE)	Non
+69337265	LOSARTAN KRKA 100 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Non commercialisée	28/08/2009	Warning disponibilité		 KRKA (SLOVENIE)	Non
 62270675	LOSARTAN KRKA 50 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	28/08/2009			 KRKA (SLOVENIE)	Non
 67881866	LOSARTAN SANDOZ 100 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	10/09/2008			 SANDOZ	Non
 68927786	LOSARTAN SANDOZ 50 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure décentralisée	Commercialisée	10/09/2008			 SANDOZ	Non
@@ -8721,7 +8740,7 @@
 67740901	LOSARTAN/HYDROCHLOROTHIAZIDE EG LABO 50 mg/12,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	05/01/2023			 EG LABO - LABORATOIRES EUROGENERICS	Non
 67576284	LOSARTAN/HYDROCHLOROTHIAZIDE EVOLUGEN 50 mg/12,5 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure nationale	Non commercialisée	08/10/2008	Warning disponibilité		 EVOLUPHARM	Non
 66934084	LOSARTAN/HYDROCHLOROTHIAZIDE KRKA 100 mg/12,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	08/12/2011			 KRKA (SLOVENIE)	Non
-69725606	LOSARTAN/HYDROCHLOROTHIAZIDE KRKA 100 mg/25 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	21/10/2010			 KRKA (SLOVENIE)	Non
+69725606	LOSARTAN/HYDROCHLOROTHIAZIDE KRKA 100 mg/25 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Non commercialisée	21/10/2010	Warning disponibilité		 KRKA (SLOVENIE)	Non
 64705546	LOSARTAN/HYDROCHLOROTHIAZIDE KRKA 50 mg/12,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	21/10/2010			 KRKA (SLOVENIE)	Non
 60922709	LOSARTAN/HYDROCHLOROTHIAZIDE SANDOZ 100 mg/25 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	27/03/2009			 SANDOZ	Non
 66396792	LOSARTAN/HYDROCHLOROTHIAZIDE SANDOZ 50 mg/12,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	27/03/2009			 SANDOZ	Non
@@ -8938,12 +8957,12 @@
 68154738	MEDIALIPIDE 20 POUR CENT, émulsion pour perfusion	émulsion pour perfusion	intraveineuse	Autorisation active	Procédure nationale	Commercialisée	07/03/1989			 B BRAUN MEDICAL	Non
 69791143	MEDIATENSYL LP 30 mg, gélule à libération prolongée	gélule à libération prolongée	orale	Autorisation active	Procédure nationale	Commercialisée	25/02/1988			 CHEPLAPHARM ARZNEIMITTEL (ALLEMAGNE)	Non
 69704761	MEDIATENSYL LP 60 mg, gélule à libération prolongée	gélule à libération prolongée	orale	Autorisation active	Procédure nationale	Commercialisée	25/02/1988			 CHEPLAPHARM ARZNEIMITTEL (ALLEMAGNE)	Non
-64324919	MEDIBRONC ADULTES, solution buvable en flacon	solution buvable	orale	Autorisation archivée	Procédure nationale	Non commercialisée	16/07/1991	Warning disponibilité		 P&G HEALTH FRANCE	Non
 63000533	MEDIKINET 10 mg, gélule à libération modifiée	gélule à libération modifiée	orale	Autorisation active	Procédure décentralisée	Commercialisée	18/07/2011			 MEDICE ARZNEIMITTEL PÜTTER (ALLEMAGNE)	Non
 63657828	MEDIKINET 20 mg, gélule à libération modifiée	gélule à libération modifiée	orale	Autorisation active	Procédure décentralisée	Commercialisée	18/07/2011			 MEDICE ARZNEIMITTEL PÜTTER (ALLEMAGNE)	Non
 66592983	MEDIKINET 30 mg, gélule à libération modifiée	gélule à libération modifiée	orale	Autorisation active	Procédure décentralisée	Commercialisée	18/07/2011			 MEDICE ARZNEIMITTEL PÜTTER (ALLEMAGNE)	Non
 64211191	MEDIKINET 40 mg, gélule à libération modifiée	gélule à libération modifiée	orale	Autorisation active	Procédure décentralisée	Commercialisée	18/07/2011			 MEDICE ARZNEIMITTEL PÜTTER (ALLEMAGNE)	Non
 61145640	MEDIKINET 5 mg, gélule à libération modifiée	gélule à libération modifiée	orale	Autorisation active	Procédure décentralisée	Commercialisée	18/07/2011			 MEDICE ARZNEIMITTEL PÜTTER (ALLEMAGNE)	Non
+64596883	MEDIMAA 2,5 mg, trousse pour préparation radiopharmaceutique	trousse pour préparation radiopharmaceutique	intraveineuse	Autorisation active	Procédure décentralisée	Commercialisée	09/06/2023			 MEDI-RADIOPHARMA	Non
 66849292	MEDIVEINE 300 mg, comprimé	comprimé	orale	Autorisation active	Procédure nationale	Commercialisée	31/03/1992			 ELERTE	Non
 60711441	MEDIVEINE 600 mg, comprimé sécable	comprimé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	10/05/1999			 ELERTE	Non
 69156724	MEDNUTRIFLEX E, émulsion pour perfusion	émulsion pour perfusion	intraveineuse	Autorisation active	Procédure décentralisée	Commercialisée	29/01/2019			 B BRAUN MELSUNGEN	Non
@@ -8984,7 +9003,6 @@
 65855762	MELOXICAM ZENTIVA 7,5 mg, comprimé	comprimé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	07/02/2006			 ZENTIVA FRANCE	Non
 62252467	MELPHALAN SUN 50 mg, poudre et solvant pour solution injectable/pour perfusion	poudre et  solvant pour solution injectable pour perfusion	intraveineuse	Autorisation active	Procédure décentralisée	Commercialisée	21/09/2018			 SUN PHARMACEUTICAL INDUSTRIES EUROPE (PAYS BAS)	Non
 65547063	MELPHALAN TILLOMED 50 mg/10 mL, poudre et solvant pour solution injectable/pour perfusion	poudre et  solvant pour solution injectable pour perfusion	intraveineuse	Autorisation active	Procédure nationale	Commercialisée	24/12/2019			 TILLOMED PHARMA (ALLEMAGNE)	Non
-64980720	MEMANTINE ALMUS 20 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation archivée	Procédure nationale	Non commercialisée	20/02/2013	Warning disponibilité		 BIOGARAN	Non
 60151124	MEMANTINE ARROW LAB 10 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure décentralisée	Commercialisée	10/03/2014			 ARROW GENERIQUES	Non
 60986117	MEMANTINE ARROW LAB 20 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	10/03/2014			 ARROW GENERIQUES	Non
 67308293	MEMANTINE BIOGARAN 10 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	20/02/2013			 BIOGARAN	Non
@@ -9709,7 +9727,6 @@
 63041569	NEBIVOLOL SUN 5 mg, comprimé quadrisécable	comprimé quadrisécable	orale	Autorisation abrogée	Procédure nationale	Non commercialisée	13/10/2009	Warning disponibilité		 SUN PHARMA FRANCE	Non
 65664967	NEBIVOLOL TEVA 5 mg, comprimé quadrisécable	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	31/01/2020			 TEVA (PAYS-BAS)	Non
 60927460	NEBIVOLOL VIATRIS 5 mg, comprimé quadrisécable	comprimé quadrisécable	orale	Autorisation active	Procédure nationale	Commercialisée	05/11/2015			 VIATRIS SANTE	Non
-60284516	NEBIVOLOL VIATRIS SANTE 5 mg, comprimé quadrisécable	comprimé quadrisécable	orale	Autorisation active	Procédure décentralisée	Non commercialisée	10/06/2009	Warning disponibilité		 VIATRIS SANTE	Non
 66132910	NEBIVOLOL ZENTIVA 5 mg, comprimé quadrisécable	comprimé quadrisécable	orale	Autorisation active	Procédure nationale	Commercialisée	07/08/2008			 ZENTIVA FRANCE	Non
 62257717	NEBIVOLOL ZYDUS 5 mg, comprimé quadrisécable	comprimé quadrisécable	orale	Autorisation active	Procédure nationale	Commercialisée	13/10/2009			 ZYDUS FRANCE	Non
 63996942	NEBIVOLOL/HYDROCHLOROTHIAZIDE BIOGARAN 5 mg/ 25 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	12/02/2020			 BIOGARAN	Non
@@ -9726,6 +9743,7 @@
 68701965	NEFOPAM ARROW 20 mg/2 ml, solution injectable	solution injectable	intramusculaire;intraveineuse	Autorisation active	Procédure nationale	Commercialisée	15/11/2023			 EUGIA PHARMA (MALTA) (MALTE)	Non
 61120249	NEFOPAM BIOGARAN 20 mg/2 mL, solution injectable	solution injectable	intramusculaire;intraveineuse	Autorisation active	Procédure nationale	Commercialisée	24/11/2015			 BIOCODEX	Non
 62781958	NEFOPAM BIOGARAN 30 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	30/03/2026			 BIOCODEX	Non
+67461595	NEFOPAM EG 20 mg/2 ml, solution injectable	solution injectable	intramusculaire;intraveineuse	Autorisation active	Procédure nationale	Commercialisée	15/11/2023			 EG LABO - LABORATOIRES EUROGENERICS	Non
 60325201	NEFOPAM MEDISOL 20 mg/2 ml, solution injectable	solution injectable	intramusculaire;intraveineuse	Autorisation active	Procédure nationale	Commercialisée	17/03/2015			 MEDISOL	Non
 65879902	NEFOPAM PANPHARMA 20 mg/2 mL, solution injectable/pour perfusion	solution injectable ou pour perfusion	intramusculaire;intraveineuse	Autorisation active	Procédure décentralisée	Commercialisée	30/01/2023			 PANMEDICA	Non
 60601468	NEFOPAM PANPHARMA 30 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	05/07/2022			 LABORATOIRE CEVIDRA	Non
@@ -9788,7 +9806,6 @@
 68735818	NEULASTA 6 mg, solution injectable	solution injectable	sous-cutanée	Autorisation active	Procédure centralisée	Commercialisée	22/08/2002		EU/1/02/227	 AMGEN EUROPE	Non
 64775943	NEULEPTIL 1 POUR CENT, solution buvable	solution buvable en gouttes	orale	Autorisation active	Procédure nationale	Commercialisée	27/07/1994			 NEURAXPHARM FRANCE	Non
 64676824	NEULEPTIL 10 mg, gélule	gélule	orale	Autorisation active	Procédure nationale	Commercialisée	31/01/1991			 NEURAXPHARM FRANCE	Non
-61713477	NEULEPTIL 25 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation abrogée	Procédure nationale	Non commercialisée	27/09/1990	Warning disponibilité		 SANOFI WINTHROP INDUSTRIE	Non
 65510378	NEULEPTIL 4 POUR CENT, solution buvable	solution buvable	orale	Autorisation active	Procédure nationale	Commercialisée	27/07/1994			 NEURAXPHARM FRANCE	Non
 69225686	NEUPOGEN 30 MU (0,3 mg/mL), solution injectable	solution injectable	intraveineuse;sous-cutanée	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	15/07/1991			 AMGEN EUROPE	Non
 66663761	NEUPOGEN 30 MU/0,5 mL (0,6 mg/mL), solution injectable en seringue préremplie	solution injectable	intraveineuse;sous-cutanée	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	20/03/2002			 AMGEN EUROPE	Non
@@ -9828,8 +9845,8 @@
 66845924	NEXPLANON 68 mg, implant pour usage sous-cutané	implant	sous-cutanée	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	25/05/1999			 ORGANON FRANCE	Non
 64317942	NEXPOVIO 20 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Commercialisée	26/03/2021		EU/1/21/1537	 STEMLINE THERAPEUTICS (PAYS-BAS)	Oui
 64805678	NEXVIADYME 100 mg, poudre pour solution à diluer pour perfusion	poudre pour solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	24/06/2022		EU/1/21/1579	 SANOFI (PAYS-BAS)	Oui
-66173348	NGENLA 24 mg, solution injectable en stylo prérempli	solution injectable	sous-cutanée	Autorisation active	Procédure centralisée	Commercialisée	14/02/2022		EU/1/21/1617	 PFIZER EUROPE MA EEIG (BELGIQUE)	Oui
-61429758	NGENLA 60 mg, solution injectable en stylo prérempli	solution injectable	sous-cutanée	Autorisation active	Procédure centralisée	Commercialisée	14/02/2022		EU/1/21/1617	 PFIZER EUROPE MA EEIG (BELGIQUE)	Oui
+66173348	NGENLA 24 mg, solution injectable en stylo prérempli	solution injectable	sous-cutanée	Autorisation active	Procédure centralisée	Commercialisée	14/02/2022		EU/1/21/1617	 PFIZER EUROPE MA EEIG (BELGIQUE)	Non
+61429758	NGENLA 60 mg, solution injectable en stylo prérempli	solution injectable	sous-cutanée	Autorisation active	Procédure centralisée	Commercialisée	14/02/2022		EU/1/21/1617	 PFIZER EUROPE MA EEIG (BELGIQUE)	Non
 67962026	NICARDIPINE AGUETTANT 10 mg/10 ml, solution injectable	solution injectable	intraveineuse	Autorisation active	Procédure nationale	Commercialisée	14/09/2006			 AGUETTANT	Non
 69913202	NICARDIPINE ARROW 10 mg/10 mL, solution injectable	solution injectable	intraveineuse	Autorisation active	Procédure nationale	Commercialisée	08/04/2011			 EUGIA PHARMA (MALTA) (MALTE)	Non
 69662643	NICCOLUM METALLICUM BOIRON, degré de dilution compris entre 4CH et 30CH ou entre 8DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	30/08/2019			 BOIRON	Non
@@ -10615,6 +10632,9 @@
 67175964	OXYCODONE ARROW 10 mg, gélule	gélule	orale	Autorisation active	Procédure nationale	Commercialisée	03/11/2016			 ARROW GENERIQUES	Non
 68397042	OXYCODONE ARROW 20 mg, gélule	gélule	orale	Autorisation active	Procédure nationale	Commercialisée	03/11/2016			 ARROW GENERIQUES	Non
 60646132	OXYCODONE ARROW 5 mg, gélule	gélule	orale	Autorisation active	Procédure nationale	Commercialisée	03/11/2016			 ARROW GENERIQUES	Non
+65880064	OXYCODONE ARROW L.P. 40 mg, comprimé pelliculé à libération prolongée	comprimé pelliculé à libération prolongée	orale	Autorisation active	Procédure décentralisée	Commercialisée	13/10/2025			 ARROW GENERIQUES	Non
+68065061	OXYCODONE ARROW L.P. 60 mg, comprimé pelliculé à libération prolongée	comprimé pelliculé à libération prolongée	orale	Autorisation active	Procédure décentralisée	Commercialisée	13/10/2025			 ARROW GENERIQUES	Non
+63970958	OXYCODONE ARROW L.P. 80 mg, comprimé pelliculé à libération prolongée	comprimé pelliculé à libération prolongée	orale	Autorisation active	Procédure décentralisée	Commercialisée	13/10/2025			 ARROW GENERIQUES	Non
 66036342	OXYCODONE BGR LP 10 mg, comprimé pelliculé à libération prolongée	comprimé pelliculé à libération prolongée	orale	Autorisation active	Procédure décentralisée	Commercialisée	19/02/2025			 BIOGARAN	Non
 61915863	OXYCODONE BGR LP 15 mg, comprimé pelliculé à libération prolongée	comprimé pelliculé à libération prolongée	orale	Autorisation active	Procédure décentralisée	Commercialisée	19/02/2025			 BIOGARAN	Non
 62892823	OXYCODONE BGR LP 20 mg, comprimé pelliculé à libération prolongée	comprimé pelliculé à libération prolongée	orale	Autorisation active	Procédure décentralisée	Commercialisée	19/02/2025			 BIOGARAN	Non
@@ -10732,8 +10752,8 @@
 64711759	PACLITAXEL TEVA 6 mg/mL, solution à diluer pour perfusion	solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure de reconnaissance mutuelle	Non commercialisée	04/10/2005	Warning disponibilité		 TEVA SANTE	Non
 67297982	PACLITAXEL VIATRIS 6 mg/ml, solution à diluer pour perfusion	solution à diluer pour perfusion	intraveineuse	Autorisation archivée	Procédure de reconnaissance mutuelle	Non commercialisée	11/09/2007	Warning disponibilité		 VIATRIS SANTE	Non
 69161632	PACLITAXELSANDOZ 6 mg/ml, solution à diluer pour perfusion	solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure nationale	Commercialisée	16/03/2006			 SANDOZ	Non
-67032044	PADCEV 20 mg, poudre pour solution à diluer pour perfusion	poudre pour solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	13/04/2022		EU/1/21/1615	 ASTELLAS PHARMA EUROPE (PAYS-BAS)	Oui
-67688034	PADCEV 30 mg, poudre pour solution à diluer pour perfusion	poudre pour solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	13/04/2022		EU/1/21/1615	 ASTELLAS PHARMA EUROPE (PAYS-BAS)	Oui
+67032044	PADCEV 20 mg, poudre pour solution à diluer pour perfusion	poudre pour solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	13/04/2022		EU/1/21/1615	 ASTELLAS PHARMA EUROPE (PAYS-BAS)	Non
+67688034	PADCEV 30 mg, poudre pour solution à diluer pour perfusion	poudre pour solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	13/04/2022		EU/1/21/1615	 ASTELLAS PHARMA EUROPE (PAYS-BAS)	Non
 62582924	PADERYL 0,1 POUR CENT, sirop	sirop	orale	Autorisation active	Procédure nationale	Commercialisée	23/09/1996			 SUBSTIPHARM	Non
 60811833	PADERYL 19,5 mg, comprimé enrobé	comprimé enrobé	orale	Autorisation active	Procédure nationale	Commercialisée	30/10/1996			 SUBSTIPHARM	Non
 66249689	PAEONIA OFFICINALIS BOIRON, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	01/07/2013			 BOIRON	Non
@@ -11007,6 +11027,8 @@
 64115983	PEDIAVEN AP-HP NOUVEAU-NE 1, solution pour perfusion	solution et  solution pour perfusion	intraveineuse	Autorisation active	Procédure nationale	Commercialisée	02/05/2011			 ASSISTANCE PUBLIQUE - HOPITAUX DE PARIS - AP-HP	Non
 63163224	PEDIAVEN AP-HP NOUVEAU-NE 2, solution pour perfusion	solution et  solution pour perfusion	intraveineuse	Autorisation active	Procédure nationale	Commercialisée	02/05/2011			 ASSISTANCE PUBLIQUE - HOPITAUX DE PARIS - AP-HP	Non
 64837010	PEDIAVEN AP-HP NOUVEAU-NE SANS OLIGO-ELEMENTS, solution pour perfusion	solution et  solution pour perfusion	intraveineuse	Autorisation active	Procédure nationale	Commercialisée	03/03/2015			 ASSISTANCE PUBLIQUE - HOPITAUX DE PARIS - AP-HP	Non
+68901318	PEDISMOF 1, émulsion pour perfusion	émulsion pour perfusion	intraveineuse	Autorisation active	Procédure décentralisée	Commercialisée	11/09/2025			 FRESENIUS KABI FRANCE	Non
+66416654	PEDISMOF 2, émulsion pour perfusion	émulsion pour perfusion	intraveineuse	Autorisation active	Procédure décentralisée	Commercialisée	11/09/2025			 FRESENIUS KABI FRANCE	Non
 63419691	PEDITRACE, solution à diluer pour perfusion	solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure décentralisée	Commercialisée	14/06/2023			 FRESENIUS KABI FRANCE	Non
 67042907	PEGASYS 135 microgrammes, solution injectable en seringue préremplie	solution injectable	sous-cutanée	Autorisation active	Procédure centralisée	Commercialisée	20/06/2002		EU/1/02/221	 PHARMAAND (AUTRICHE)	Non
 67134227	PEGASYS 180 microgrammes, solution injectable en seringue préremplie	solution injectable	sous-cutanée	Autorisation active	Procédure centralisée	Commercialisée	20/06/2002		EU/1/02/221	 PHARMAAND (AUTRICHE)	Non
@@ -11122,6 +11144,7 @@
 62484049	PERINDOPRIL TERT-BUTYLAMINE/AMLODIPINE VIATRIS 4 mg/5 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	06/09/2021			 VIATRIS SANTE	Non
 65755751	PERINDOPRIL TERT-BUTYLAMINE/AMLODIPINE VIATRIS 8 mg/10 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	06/09/2021			 VIATRIS SANTE	Non
 64641015	PERINDOPRIL TERT-BUTYLAMINE/AMLODIPINE VIATRIS 8 mg/5 mg, comprimé	comprimé	orale	Autorisation active	Procédure décentralisée	Commercialisée	06/09/2021			 VIATRIS SANTE	Non
+63649055	PERINDOPRIL TERT-BUTYLAMINE/INDAPAMIDE CRISTERS 2 mg/0,625 mg, comprimé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	10/12/2024			 CRISTERS	Non
 63866016	PERINDOPRIL TERT-BUTYLAMINE/INDAPAMIDE CRISTERS 4 mg/1,25 mg, comprimé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	10/12/2024			 CRISTERS	Non
 67670538	PERINDOPRIL TERT-BUTYLAMINE/INDAPAMIDE CRISTERS 8 mg/2,5 mg, comprimé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	10/12/2024			 CRISTERS	Non
 62897959	PERINDOPRIL TEVA SANTE 2 mg, comprimé	comprimé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	05/10/2006			 TEVA SANTE	Non
@@ -11712,7 +11735,7 @@
 63423024	PRETERAX 2,5 mg/0,625 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	13/02/2007			 LES LABORATOIRES SERVIER	Non
 60375930	PRETERVAL 2,5 mg/0,625 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	13/02/2007			 LES LABORATOIRES SERVIER	Non
 67786749	PREVENAR 13 suspension injectable. Vaccin pneumococcique polyosidique conjugué (13-valent, adsorbé)	suspension injectable	intramusculaire	Autorisation active	Procédure centralisée	Commercialisée	09/12/2009		EU/1/09/590	 PFIZER EUROPE MA EEIG (BELGIQUE)	Non
-62189757	PREVENAR 20, suspension injectable en seringue préremplie. Vaccin pneumococcique polyosidique conjugué (20-valent, adsorbé)	suspension injectable	intramusculaire	Autorisation active	Procédure centralisée	Commercialisée	14/02/2022		EU/1/21/1612	 PFIZER EUROPE MA EEIG (BELGIQUE)	Oui
+62189757	PREVENAR 20, suspension injectable en seringue préremplie. Vaccin pneumococcique polyosidique conjugué (20-valent, adsorbé)	suspension injectable	intramusculaire	Autorisation active	Procédure centralisée	Commercialisée	14/02/2022		EU/1/21/1612	 PFIZER EUROPE MA EEIG (BELGIQUE)	Non
 68133651	PREVISCAN 20 mg, comprimé quadrisécable	comprimé quadrisécable	orale	Autorisation active	Procédure nationale	Commercialisée	12/10/1988			 MERCK SANTE	Non
 67216514	PREVYMIS 120 mg, granulés en sachet	granulés	orale	Autorisation active	Procédure centralisée	Commercialisée	25/04/2025		EU/1/17/1245	 MERCK SHARP & DOHME (PAYS-BAS)	Non
 66597304	PREVYMIS 20 mg, granulés en sachet	granulés	orale	Autorisation active	Procédure centralisée	Commercialisée	25/04/2025		EU/1/17/1245	 MERCK SHARP & DOHME (PAYS-BAS)	Non
@@ -11805,7 +11828,7 @@
 68745374	PROLEUKIN 18 millions U.I., poudre pour solution pour perfusion	poudre pour solution pour perfusion	intraveineuse	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	15/09/1989			 IOVANCE BIOTHERAPEUTICS (PAYS-BAS)	Non
 64256891	PROLIA 60 mg, solution injectable en seringue préremplie	solution injectable	sous-cutanée	Autorisation active	Procédure centralisée	Commercialisée	26/05/2010		EU/1/10/618	 AMGEN EUROPE	Non
 67210778	PRONTADOL ADULTES 500 mg/50 mg, comprimé	comprimé	orale	Autorisation active	Procédure nationale	Commercialisée	25/06/2019			 MAYOLY PHARMA FRANCE	Non
-61644230	PRONTALGINE, comprimé	comprimé	orale	Autorisation active	Procédure nationale	Commercialisée	29/09/1997			 MAYOLY PHARMA FRANCE	Non
+61644230	PRONTALGINE, comprimé	comprimé	orale	Autorisation active	Procédure nationale	Commercialisée	29/09/1997			 ZENTIVA FRANCE	Non
 67377300	PROPAFENONE ACCORD 300 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure décentralisée	Commercialisée	21/09/2017			 ACCORD HEALTHCARE FRANCE	Non
 65033756	PROPAFENONE VIATRIS 300 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure nationale	Non commercialisée	01/08/2019	Warning disponibilité		 VIATRIS SANTE	Non
 60580369	PROPECIA 1 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation archivée	Procédure de reconnaissance mutuelle	Non commercialisée	23/12/1998	Warning disponibilité		 ORGANON FRANCE	Non
@@ -11903,6 +11926,7 @@
 60424605	PULMOTEC, Creuset de graphite pour la préparation de Technegas pour inhalation. Trousse pour préparation radiopharmaceutique.	trousse pour préparation radiopharmaceutique	inhalée	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	02/10/1996			 CYCLOMEDICA IRELAND	Non
 60866491	PULMOZYME 2500 U/2,5 ml, solution pour inhalation par nébuliseur	solution pour inhalation par nébuliseur	inhalée	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	10/03/1994			 ROCHE	Non
 63385292	PULMOZYME 2500 U/2,5 ml, solution pour inhalation par nébuliseur	solution pour inhalation par nébuliseur	inhalée	Autorisation active	Autorisation d'importation parallèle	Commercialisée	30/05/2024			 CRISTERS	Non
+63859922	PULMOZYME 2500 U/2,5 ml, solution pour inhalation par nébuliseur	solution pour inhalation par nébuliseur	inhalée	Autorisation active	Autorisation d'importation parallèle	Commercialisée	13/03/2024			 ABACUS MEDICINE (DANEMARK)	Non
 61141332	PULSATILLA BOIRON, degré de dilution compris entre 3CH et 30CH ou entre 6DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	01/07/2013			 BOIRON	Non
 60493811	PULSATILLA FERRIER, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	granules	orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	19/07/2010			 FERRIER	Non
 60117638	PULSATILLA LEHNING, degré de dilution compris entre 3CH et 30CH ou entre 6DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	01/07/2013			 LEHNING	Non
@@ -11972,9 +11996,9 @@
 66437367	QUETIAPINE SANDOZ LP 300 mg, comprimé à libération prolongée	comprimé à libération prolongée	orale	Autorisation active	Procédure décentralisée	Commercialisée	24/11/2015			 SANDOZ	Non
 68967396	QUETIAPINE SANDOZ LP 400 mg, comprimé à libération prolongée	comprimé à libération prolongée	orale	Autorisation active	Procédure décentralisée	Commercialisée	24/11/2015			 SANDOZ	Non
 67567958	QUETIAPINE SANDOZ LP 50 mg, comprimé à libération prolongée	comprimé à libération prolongée	orale	Autorisation active	Procédure décentralisée	Commercialisée	24/11/2015			 SANDOZ	Non
-67567399	QUETIAPINE SUN LP 300 mg, comprimé à libération prolongée	comprimé à libération prolongée	orale	Autorisation active	Procédure nationale	Non commercialisée	08/04/2016	Warning disponibilité		 SUN PHARMA FRANCE	Non
-62137575	QUETIAPINE SUN LP 400 mg, comprimé à libération prolongée	comprimé à libération prolongée	orale	Autorisation active	Procédure nationale	Non commercialisée	08/04/2016	Warning disponibilité		 SUN PHARMA FRANCE	Non
-62333104	QUETIAPINE SUN LP 50 mg, comprimé à libération prolongée	comprimé à libération prolongée	orale	Autorisation active	Procédure nationale	Non commercialisée	08/04/2016	Warning disponibilité		 SUN PHARMA FRANCE	Non
+67567399	QUETIAPINE SUN LP 300 mg, comprimé à libération prolongée	comprimé à libération prolongée	orale	Autorisation archivée	Procédure nationale	Non commercialisée	08/04/2016	Warning disponibilité		 SUN PHARMA FRANCE	Non
+62137575	QUETIAPINE SUN LP 400 mg, comprimé à libération prolongée	comprimé à libération prolongée	orale	Autorisation archivée	Procédure nationale	Non commercialisée	08/04/2016	Warning disponibilité		 SUN PHARMA FRANCE	Non
+62333104	QUETIAPINE SUN LP 50 mg, comprimé à libération prolongée	comprimé à libération prolongée	orale	Autorisation archivée	Procédure nationale	Non commercialisée	08/04/2016	Warning disponibilité		 SUN PHARMA FRANCE	Non
 60798791	QUETIAPINE TEVA LP 300 mg, comprimé à libération prolongée	comprimé à libération prolongée	orale	Autorisation active	Procédure décentralisée	Commercialisée	07/07/2017			 TEVA SANTE	Non
 65983662	QUETIAPINE TEVA LP 400 mg, comprimé à libération prolongée	comprimé à libération prolongée	orale	Autorisation active	Procédure décentralisée	Commercialisée	07/07/2017			 TEVA SANTE	Non
 68843886	QUETIAPINE TEVA LP 50 mg, comprimé à libération prolongée	comprimé à libération prolongée	orale	Autorisation active	Procédure décentralisée	Commercialisée	07/07/2017			 TEVA SANTE	Non
@@ -11991,10 +12015,10 @@
 61168571	QUINAPRIL BIOGARAN 20 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure nationale	Non commercialisée	18/12/2006	Warning disponibilité		 BIOGARAN	Non
 60455586	QUINAPRIL HYDROCHLOROTHIAZIDE EG 20 mg/12,5 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	08/10/2008			 EG LABO - LABORATOIRES EUROGENERICS	Non
 69777040	QUINAPRIL/HYDROCHLOROTHIAZIDE ARROW LAB 20 mg/12,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	12/08/2010			 ARROW GENERIQUES	Non
-64289681	QUINIMAX 125 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	10/06/1997			 SANOFI WINTHROP INDUSTRIE	Non
+64289681	QUINIMAX 125 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	10/06/1997			 NEON HEALTHCARE FRANCE	Non
 65840002	QUINIMAX 125 mg/1 ml, solution injectable	solution injectable	intramusculaire;intraveineuse	Autorisation abrogée	Procédure nationale	Non commercialisée	25/02/1997	Warning disponibilité		 SANOFI WINTHROP INDUSTRIE	Non
 64168498	QUINIMAX 250 mg/2 ml, solution injectable	solution injectable	intramusculaire;intraveineuse	Autorisation abrogée	Procédure nationale	Non commercialisée	25/02/1997	Warning disponibilité		 SANOFI WINTHROP INDUSTRIE	Non
-69713550	QUINIMAX 500 mg, comprimé pelliculé sécable	comprimé sécable pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	24/06/1996			 SANOFI WINTHROP INDUSTRIE	Non
+69713550	QUINIMAX 500 mg, comprimé pelliculé sécable	comprimé sécable pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	24/06/1996			 NEON HEALTHCARE FRANCE	Non
 66182379	QUINIMAX 500 mg/4 ml, solution injectable	solution injectable	intramusculaire;intraveineuse	Autorisation active	Procédure nationale	Non commercialisée	25/02/1997	Warning disponibilité		 SANOFI WINTHROP INDUSTRIE	Non
 61345705	QUININE RENAUDIN 245 mg/ml, solution injectable pour perfusion IV	solution pour perfusion	intraveineuse	Autorisation active	Procédure nationale	Commercialisée	12/04/2000			 LABORATOIRE RENAUDIN	Non
 61118807	QUINOFREE 1,5 mg/0,5 ml, collyre en récipient unidose	collyre	ophtalmique	Autorisation active	Procédure nationale	Commercialisée	12/01/2011			 THEA	Non
@@ -12062,7 +12086,7 @@
 68442231	RALTEGRAVIR ZENTIVA 600 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	07/05/2025			 ZENTIVA FRANCE	Non
 68359312	RAMIPRIL / HYDROCHLOROTHIAZIDE BIOGARAN 5 mg / 12,5 mg, comprimé	comprimé	orale	Autorisation active	Procédure nationale	Commercialisée	23/02/2013			 BIOGARAN	Non
 63624696	RAMIPRIL ALMUS 1,25 mg, comprimé	comprimé	orale	Autorisation active	Procédure nationale	Commercialisée	08/02/2006			 BIOGARAN	Non
-60049895	RAMIPRIL ALMUS 10 mg, comprimé sécable	comprimé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	08/02/2006			 BIOGARAN	Non
+60049895	RAMIPRIL ALMUS 10 mg, comprimé sécable	comprimé sécable	orale	Autorisation active	Procédure nationale	Non commercialisée	08/02/2006	Warning disponibilité		 BIOGARAN	Non
 68604085	RAMIPRIL ALMUS 2,5 mg, comprimé sécable	comprimé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	08/02/2006			 BIOGARAN	Non
 60759607	RAMIPRIL ALMUS 5 mg, comprimé sécable	comprimé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	08/02/2006			 BIOGARAN	Non
 65274629	RAMIPRIL ARROW GENERIQUES 10 mg, comprimé sécable	comprimé sécable	orale	Autorisation active	Procédure décentralisée	Commercialisée	15/07/2010			 ARROW GENERIQUES	Non
@@ -12116,6 +12140,7 @@
 64679592	RANEXA 500 mg, comprimé à libération prolongée	comprimé à libération prolongée	orale	Autorisation active	Procédure centralisée	Commercialisée	09/07/2008		EU/1/08/462	 MENARINI INTERNATIONAL OPERATIONS LUXEMBOURG	Non
 64389258	RANIVISIO 10 mg/mL, solution injectable	solution injectable	intravitréenne	Autorisation active	Procédure centralisée	Commercialisée	25/08/2022		EU/1/22/1673	 MIDAS PHARMA (ALLEMAGNE)	Oui
 68594506	RANIVISIO 10 mg/mL, solution injectable en seringue préremplie	solution injectable	intravitréenne	Autorisation active	Procédure centralisée	Commercialisée	05/06/2025		EU/1/22/1673	 MIDAS PHARMA (ALLEMAGNE)	Oui
+66199439	RANLUSPEC 10 mg/mL, solution injectable en seringue préremplie	solution injectable	intravitréenne	Autorisation active	Procédure centralisée	Commercialisée	10/02/2026		EU/1/25/2012	 LUPIN EUROPE (ALLEMAGNE)	Oui
 69010395	RANUNCULUS BULBOSUS BOIRON, degré de dilution compris entre 3CH et 30CH ou entre 6DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	01/12/2016			 BOIRON	Non
 69764527	RANUNCULUS BULBOSUS LEHNING, degré de dilution compris entre 4CH et 30CH ou entre 7DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	01/12/2016			 LEHNING	Non
 60132654	RANUNCULUS SCELERATUS BOIRON, degré de dilution compris entre 4CH et 30CH ou entre 7DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	06/04/2020			 BOIRON	Non
@@ -12408,7 +12433,7 @@
 63644987	RIMIFON 50 mg, comprimé	comprimé	orale	Autorisation active	Procédure nationale	Commercialisée	29/11/2016			 PHARMHOLDING (LUXEMBOURG)	Non
 69515643	RIMIFON 500 mg/5 ml, solution injectable/pour perfusion	solution injectable ou pour perfusion	intramusculaire;intraveineuse	Autorisation active	Procédure nationale	Commercialisée	29/11/2016			 PHARMHOLDING (LUXEMBOURG)	Non
 61190863	RIMMYRAH 10 mg/ml, solution injectable	solution injectable	intravitréenne	Autorisation active	Procédure centralisée	Commercialisée	05/01/2024		EU/1/23/1779	 QILU PHARMA SPAIN (ESPAGNE)	Oui
-64729522	RINGER AGUETTANT, solution pour perfusion	solution pour perfusion	intraveineuse	Autorisation active	Procédure nationale	Commercialisée	18/02/2008			 AGUETTANT	Non
+64729522	RINGER AGUETTANT, solution pour perfusion	solution pour perfusion	intraveineuse	Autorisation active	Procédure nationale	Non commercialisée	18/02/2008	Warning disponibilité		 AGUETTANT	Non
 65940586	RINGER B. BRAUN MELSUNGEN, solution pour perfusion	solution pour perfusion	intraveineuse	Autorisation active	Procédure nationale	Commercialisée	12/10/2004			 B BRAUN MELSUNGEN	Non
 67390664	RINGER FRESENIUS, solution pour perfusion	solution pour perfusion	intraveineuse	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	17/08/1998			 FRESENIUS KABI FRANCE	Non
 63540910	RINGER LACTATE AGUETTANT, solution pour perfusion	solution pour perfusion	intraveineuse	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	27/09/2005			 AGUETTANT	Non
@@ -12574,7 +12599,7 @@
 61322336	RIVASTIGMINE BIOGARAN 4,6 mg/24 h, dispositif transdermique	dispositif	transdermique	Autorisation active	Procédure nationale	Commercialisée	30/10/2014			 BIOGARAN	Non
 68062738	RIVASTIGMINE BIOGARAN 6 mg, gélule	gélule	orale	Autorisation active	Procédure nationale	Non commercialisée	10/01/2012	Warning disponibilité		 BIOGARAN	Non
 66197477	RIVASTIGMINE BIOGARAN 9,5 mg/24 h, dispositif transdermique	dispositif	transdermique	Autorisation active	Procédure nationale	Commercialisée	30/10/2014			 BIOGARAN	Non
-64501892	RIVASTIGMINE EG 4,6 mg/24 h, dispositif transdermique	dispositif	transdermique	Autorisation active	Procédure décentralisée	Non commercialisée	06/10/2014	Warning disponibilité		 EG LABO - LABORATOIRES EUROGENERICS	Non
+64501892	RIVASTIGMINE EG 4,6 mg/24 h, dispositif transdermique	dispositif	transdermique	Autorisation archivée	Procédure décentralisée	Non commercialisée	06/10/2014	Warning disponibilité		 EG LABO - LABORATOIRES EUROGENERICS	Non
 61154803	RIVASTIGMINE EG 9,5 mg/24 h, dispositif transdermique	dispositif	transdermique	Autorisation active	Procédure décentralisée	Non commercialisée	06/10/2014	Warning disponibilité		 EG LABO - LABORATOIRES EUROGENERICS	Non
 63140325	RIVASTIGMINE EG LABO 4,6 mg/24 h, patch transdermique	patch	transdermique	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	26/11/2021			 EG LABO - LABORATOIRES EUROGENERICS	Non
 61430397	RIVASTIGMINE EG LABO 9,5 mg/24 h, patch transdermique	patch	transdermique	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	26/11/2021			 EG LABO - LABORATOIRES EUROGENERICS	Non
@@ -13149,7 +13174,7 @@
 65906484	SIMVASTATINE BIOGARAN 40 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	14/09/2007			 BIOGARAN	Non
 69095463	SIMVASTATINE CRISTERS 10 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	07/07/2008			 SUN PHARMA FRANCE	Non
 64603769	SIMVASTATINE CRISTERS 20 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure nationale	Non commercialisée	22/03/2005	Warning disponibilité		 CRISTERS	Non
-62134458	SIMVASTATINE CRISTERS 40 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Non commercialisée	22/03/2005	Warning disponibilité		 CRISTERS	Non
+62134458	SIMVASTATINE CRISTERS 40 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation archivée	Procédure nationale	Non commercialisée	22/03/2005	Warning disponibilité		 CRISTERS	Non
 63025508	SIMVASTATINE CRISTERS PHARMA 20 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	07/07/2008			 SUN PHARMA FRANCE	Non
 69646557	SIMVASTATINE CRISTERS PHARMA 40 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	07/07/2008			 SUN PHARMA FRANCE	Non
 65475176	SIMVASTATINE EG 10 mg, comprimé pelliculé sécable	comprimé pelliculé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	17/07/2006			 EG LABO - LABORATOIRES EUROGENERICS	Non
@@ -13190,7 +13215,7 @@
 65324797	SINGULAIR 5 mg, comprimé à croquer	comprimé à croquer	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	20/03/1998			 ORGANON FRANCE	Non
 64708962	SINGULAIR 5 mg, comprimé à croquer	comprimé à croquer	orale	Autorisation abrogée	Autorisation d'importation parallèle	Non commercialisée	26/05/2015	Warning disponibilité		 DIFARMED (ESPAGNE)	Non
 61510352	SINTROM 4 mg, comprimé quadrisécable	comprimé quadrisécable	orale	Autorisation active	Procédure nationale	Commercialisée	06/12/1990			 MERUS LABS LUXCO II (LUXEMBOURG)	Non
-69097418	SINUFIX, capsule molle	capsule molle	orale	Autorisation active	Enreg phyto (Proc. Nat.)	Commercialisée	17/06/2021			 SYLVEOS	Non
+69097418	SINUFIX, capsule molle	capsule molle	orale	Autorisation active	Enreg phyto (Proc. Nat.)	Commercialisée	17/06/2021			 UPSA	Non
 66692617	SINUPHYL, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	25/08/2021			 BIONORICA (ALLEMAGNE)	Non
 67042889	SINUSPAX, comprimé à croquer	comprimé à croquer	sublinguale	Autorisation active	Procédure nationale	Commercialisée	07/09/2015			 LEHNING	Non
 65490897	SIROCTID 0,05 mg/ml, solution injectable ou solution à diluer pour perfusion en seringue préremplie	solution injectable ou pour perfusion	intraveineuse;sous-cutanée	Autorisation active	Procédure décentralisée	Commercialisée	10/08/2009			 CHEMI (ITALIE)	Non
@@ -13330,7 +13355,7 @@
 63262521	SOLUTION INJECTABLE D'OLIGO-ELEMENTS AGUETTANT ENFANTS ET NOURRISSONS, solution injectable pour perfusion en flacon	solution injectable pour perfusion	intraveineuse	Autorisation active	Procédure nationale	Commercialisée	07/11/1988			 AGUETTANT	Non
 67125790	SOLUTION INJECTABLE DE GLUCOSE A 30 POUR CENT BIOSEDRA, solution injectable pour perfusion en flacon	solution pour perfusion	intraveineuse	Autorisation active	Procédure nationale	Commercialisée	10/06/1987			 FRESENIUS KABI FRANCE	Non
 67312509	SOLUVIT, lyophilisat pour usage parentéral	lyophilisat pour usage parentéral	intraveineuse	Autorisation active	Procédure nationale	Commercialisée	03/07/1989			 FRESENIUS KABI FRANCE	Non
-65028549	SOMAKIT TOC 40 microgrammes, trousse pour préparation radiopharmaceutique	trousse et  trousse pour préparation radiopharmaceutique	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	08/12/2016		EU/1/16/1141	 NOVARTIS EUROPHARM (IRLANDE)	Oui
+65028549	SOMAKIT TOC 40 microgrammes, trousse pour préparation radiopharmaceutique	trousse et  trousse pour préparation radiopharmaceutique	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	08/12/2016		EU/1/16/1141	 NOVARTIS EUROPHARM (IRLANDE)	Non
 69472124	SOMATOSTATINE EUMEDICA 3 mg, poudre pour solution pour perfusion	poudre pour solution pour perfusion	intraveineuse	Autorisation active	Procédure nationale	Commercialisée	09/02/1993			 EUMEDICA PHARMACEUTICALS (ALLEMAGNE)	Non
 66600871	SOMATOSTATINE EUMEDICA 6 mg, poudre et solvant pour solution à diluer pour perfusion	poudre et  solvant pour solution à diluer pour perfusion	intraveineuse	Autorisation abrogée	Procédure nationale	Non commercialisée	22/10/1996	Warning disponibilité		 EUMEDICA PHARMACEUTICALS (ALLEMAGNE)	Non
 63548469	SOMATOSTATINE VIATRIS 0,25 mg/1 ml, poudre et solvant pour solution pour perfusion	poudre et  solvant pour solution pour perfusion	intraveineuse	Autorisation active	Procédure nationale	Commercialisée	19/05/2010			 VIATRIS SANTE	Non
@@ -13400,7 +13425,7 @@
 66085371	SPASMINE, comprimé enrobé	comprimé enrobé	orale	Autorisation active	Enreg phyto (Proc. Nat.)	Commercialisée	24/01/2019			 JOLLY JATEL	Non
 67294573	SPASMOCALM 80 mg, comprimé orodispersible	comprimé dispersible et orodispersible	orale;sublinguale	Autorisation active	Procédure nationale	Commercialisée	25/04/2006			 COOPER (ABRÉGÉ DE COOPERATION PHARMACEUTIQUE FRANCAISE)	Non
 64732689	SPECIAFOLDINE 0,4 mg, comprimé	comprimé	orale	Autorisation active	Procédure nationale	Commercialisée	24/02/2003			 MERUS LABS LUXCO II (LUXEMBOURG)	Non
-69630186	SPECIAFOLDINE 5 mg, comprimé	comprimé	orale	Autorisation active	Procédure nationale	Commercialisée	05/12/1996			 MERUS LABS LUXCO II (LUXEMBOURG)	Non
+69630186	SPECIAFOLDINE 5 mg, comprimé	comprimé	orale	Autorisation active	Procédure nationale	Non commercialisée	05/12/1996	Warning disponibilité		 MERUS LABS LUXCO II (LUXEMBOURG)	Non
 66242506	SPECTRILA 10 000 U, poudre pour solution à diluer pour perfusion	poudre pour solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	14/01/2016		EU/1/15/1072	 MEDAC GESELLSCHAFT FUR KLINISCHE SPEZIALPRAPARATE (ALLEMAGNE)	Non
 60282846	SPEDIFEN 200 mg, comprimé	comprimé	orale	Autorisation active	Procédure nationale	Commercialisée	23/01/2003			 ZAMBON FRANCE	Non
 60292573	SPEDIFEN 400 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	12/11/2003			 ZAMBON FRANCE	Non
@@ -13421,6 +13446,8 @@
 62609613	SPIKEVAX BIVALENT ORIGINAL/OMICRON BA.1 (50 microgrammes/50 microgrammes)/ml, dispersion injectable, Vaccin à ARNm contre la COVID-19	dispersion injectable	intramusculaire	Autorisation active	Procédure centralisée	Non commercialisée	01/09/2022	Warning disponibilité	EU/1/20/1507	 MODERNA BIOTECH SPAIN SL (ESPAGNE)	Oui
 69556437	SPIKEVAX BIVALENT ORIGINAL/OMICRON BA.4-5 25 microgrammes/25 microgrammes, dispersion injectable. Vaccin à ARNm contre la COVID-19	dispersion injectable	intramusculaire	Autorisation active	Procédure centralisée	Non commercialisée	16/12/2022	Warning disponibilité	EU/1/20/1507	 MODERNA BIOTECH SPAIN SL (ESPAGNE)	Oui
 65599882	SPINRAZA 12 mg, solution injectable	solution injectable	intrathécale	Autorisation active	Procédure centralisée	Commercialisée	30/05/2017		EU/1/17/1188	 BIOGEN NETHERLANDS (PAYS-BAS)	Non
+65775647	SPINRAZA 28 mg, solution injectable	solution injectable	intrathécale	Autorisation active	Procédure centralisée	Commercialisée	09/01/2026		EU/1/17/1188	 BIOGEN NETHERLANDS (PAYS-BAS)	Non
+67770346	SPINRAZA 50 mg, solution injectable	solution injectable	intrathécale	Autorisation active	Procédure centralisée	Commercialisée	09/01/2026		EU/1/17/1188	 BIOGEN NETHERLANDS (PAYS-BAS)	Non
 63620349	SPIOLTO RESPIMAT 2,5 microgrammes/2,5 microgrammes/ dose, solution à inhaler	solution	inhalée	Autorisation active	Procédure décentralisée	Commercialisée	19/01/2016			 BOEHRINGER INGELHEIM INTERNATIONAL	Non
 65915088	SPIRAEA ULMARIA BOIRON, degré de dilution compris entre 2CH à 30CH et 4DH à 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	26/09/2016			 BOIRON	Non
 66951450	SPIRAMYCINE BIOGARAN 3 M.U.I., comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	29/06/2006			 BIOGARAN	Non
@@ -13588,8 +13615,8 @@
 66683568	STRUCTOFLEX 625 mg, gélule	gélule	orale	Autorisation active	Procédure nationale	Commercialisée	02/04/2010			 PIERRE FABRE MEDICAMENT	Non
 65084900	STRUCTUM 500 mg, gélule	gélule	orale	Autorisation active	Procédure nationale	Commercialisée	04/01/2001			 PIERRE FABRE MEDICAMENT	Non
 60305266	STRYCHNINUM BOIRON, degré de dilution compris entre 4CH et 30CH ou entre 8DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	14/10/2021			 BOIRON	Non
-63827255	SUBOXONE 2 mg/0,5 mg, comprimé sublingual	comprimé	sublinguale	Autorisation active	Procédure centralisée	Commercialisée	26/09/2006		EU/1/06/359	 INDIVIOR EUROPE (IRLANDE)	Non
-64381336	SUBOXONE 8 mg/2 mg, comprimé sublingual	comprimé	sublinguale	Autorisation active	Procédure centralisée	Commercialisée	26/09/2006		EU/1/06/359	 INDIVIOR EUROPE (IRLANDE)	Non
+63827255	SUBOXONE 2 mg/0,5 mg, comprimé sublingual	comprimé	sublinguale	Autorisation abrogée	Procédure centralisée	Non commercialisée	26/09/2006	Warning disponibilité	EU/1/06/359	 INDIVIOR EUROPE (IRLANDE)	Non
+64381336	SUBOXONE 8 mg/2 mg, comprimé sublingual	comprimé	sublinguale	Autorisation abrogée	Procédure centralisée	Non commercialisée	26/09/2006	Warning disponibilité	EU/1/06/359	 INDIVIOR EUROPE (IRLANDE)	Non
 62001372	SUBSOL 2 MMOL/L DE POTASSIUM, solution pour hémofiltration, hémodialyse et hémodiafiltration	solution et  solution pour hémofiltration pour hémodialyse et pour hémodiafiltration	hémodialyse;hémofiltration;voie extracorporelle autre	Autorisation active	Procédure de reconnaissance mutuelle	Non commercialisée	29/09/2017	Warning disponibilité		 B BRAUN AVITUM (ALLEMAGNE)	Non
 63979626	SUBSOL 4 MMOL/L DE POTASSIUM, solution pour hémofiltration, hémodialyse et hémodiafiltration	solution et  solution pour hémofiltration pour hémodialyse et pour hémodiafiltration	hémodialyse;hémofiltration;voie extracorporelle autre	Autorisation active	Procédure de reconnaissance mutuelle	Non commercialisée	29/09/2017	Warning disponibilité		 B BRAUN AVITUM (ALLEMAGNE)	Non
 61528101	SUBSOL SANS POTASSIUM, solution pour hémofiltration, hémodialyse et hémodiafiltration	solution et  solution pour hémofiltration pour hémodialyse et pour hémodiafiltration	hémodialyse;hémofiltration;voie extracorporelle autre	Autorisation active	Procédure de reconnaissance mutuelle	Non commercialisée	29/09/2017	Warning disponibilité		 B BRAUN AVITUM (ALLEMAGNE)	Non
@@ -13690,7 +13717,6 @@
 64152615	SUPPOSITOIRES A LA GLYCERINE GILBERT ADULTES, suppositoire	suppositoire	rectale	Autorisation active	Procédure nationale	Commercialisée	29/11/1990			 LABORATOIRES GILBERT	Non
 67785202	SUPPOSITOIRES A LA GLYCERINE MONOT ADULTES	suppositoire	rectale	Autorisation archivée	Procédure nationale	Non commercialisée	29/11/1990	Warning disponibilité		 P&G HEALTH FRANCE	Non
 65366508	SUPPOSITOIRES A LA GLYCERINE MONOT ENFANTS	suppositoire	rectale	Autorisation archivée	Procédure nationale	Non commercialisée	29/11/1990	Warning disponibilité		 P&G HEALTH FRANCE	Non
-61993698	SUPPOSITOIRES A LA GLYCERINE MONOT NOURRISSONS	suppositoire	rectale	Autorisation archivée	Procédure nationale	Non commercialisée	06/12/1990	Warning disponibilité		 P&G HEALTH FRANCE	Non
 65421851	SUPRANE, liquide pour inhalation par vapeur	liquide pour inhalation par vapeur	inhalée	Autorisation active	Procédure nationale	Commercialisée	24/12/1993			 BAXTER	Non
 63628253	SURBRONC EXPECTORANT AMBROXOL 30 mg, comprimé sécable	comprimé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	19/10/1984			 OPELLA HEALTHCARE FRANCE	Non
 64292987	SURBRONC EXPECTORANT AMBROXOL SANS SUCRE, solution buvable édulcorée au sucralose	solution buvable	orale	Autorisation active	Procédure nationale	Commercialisée	19/10/1984			 OPELLA HEALTHCARE FRANCE	Non
@@ -13716,7 +13742,6 @@
 64041718	SUXAMETHONIUM AGUETTANT 10 mg/mL, solution injectable en seringue préremplie	solution injectable	intraveineuse	Autorisation active	Procédure décentralisée	Commercialisée	12/08/2019			 AGUETTANT	Non
 64033301	SUXAMETHONIUM ETHYPHARM 50 mg/ml, solution injectable	solution injectable	intraveineuse	Autorisation active	Procédure nationale	Commercialisée	18/03/2010			 ETHYPHARM	Non
 69723719	SUXAMETHONIUM PANPHARMA 50 mg/mL, solution injectable/pour perfusion	solution injectable ou pour perfusion	intraveineuse	Autorisation active	Procédure décentralisée	Commercialisée	26/05/2023			 PANPHARMA	Non
-60622302	SYLVANT 100 mg, poudre pour solution à diluer pour perfusion	poudre pour solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	22/05/2014		EU/1/14/928	 RECORDATI NETHERLANDS (NETHERLANDS)	Oui
 63846800	SYLVANT 400 mg, poudre pour solution à diluer pour perfusion	poudre à diluer pour solution pour perfusion	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	22/05/2014		EU/1/14/928	 RECORDATI NETHERLANDS (NETHERLANDS)	Oui
 65082080	SYMBICORT RAPIHALER 100/3 microgrammes par dose, suspension pour inhalation en flacon pressurisé	suspension pour inhalation	inhalée	Autorisation active	Procédure décentralisée	Commercialisée	08/06/2020			 ASTRAZENECA	Non
 66057945	SYMBICORT RAPIHALER 200/6 microgrammes par dose, suspension pour inhalation en flacon pressurisé	suspension pour inhalation	inhalée	Autorisation active	Procédure décentralisée	Commercialisée	31/05/2016			 ASTRAZENECA	Non
@@ -13809,6 +13834,9 @@
 63105139	TADALAFIL ZYDUS 5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure nationale	Commercialisée	05/04/2017			 ZYDUS FRANCE	Non
 65812177	TADENAN 50 mg, capsule molle	capsule molle	orale	Autorisation active	Procédure nationale	Non commercialisée	18/08/1992	Warning disponibilité		 VIATRIS MEDICAL	Non
 64199180	TADIM 1 million d'unités internationales (UI) poudre pour solution pour inhalation par nébuliseur	poudre pour solution pour inhalation par nébuliseur	inhalée	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	14/06/2012			 ZAMBON (ITALIE)	Non
+65709857	TAFAMIDIS BIOGARAN 61 mg, capsule molle	capsule molle	orale	Autorisation active	Procédure nationale	Commercialisée	23/07/2026			 BIOGARAN	Non
+62078326	TAFAMIDIS EG 61 mg, capsule molle	capsule molle	orale	Autorisation active	Procédure décentralisée	Commercialisée	15/06/2026			 EG LABO - LABORATOIRES EUROGENERICS	Non
+66220926	TAFAMIDIS VIATRIS 61 mg, capsule molle	capsule molle	orale	Autorisation active	Procédure décentralisée	Commercialisée	17/06/2026			 VIATRIS SANTE	Non
 61477322	TAFINLAR 50 mg, gélule	gélule	orale	Autorisation active	Procédure centralisée	Commercialisée	26/08/2013		EU/1/13/865	 NOVARTIS EUROPHARM (IRLANDE)	Non
 60248840	TAFINLAR 75 mg, gélule	gélule	orale	Autorisation active	Procédure centralisée	Commercialisée	26/08/2013		EU/1/13/865	 NOVARTIS EUROPHARM (IRLANDE)	Non
 60368512	TAGRISSO 40 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Commercialisée	02/02/2016		EU/1/16/1086	 ASTRAZENECA AB	Non
@@ -13913,7 +13941,7 @@
 62637153	TAVLESSE 100 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Commercialisée	09/01/2020		EU/1/19/1405	 INSTITUTO GRIFOLS	Non
 65212047	TAVLESSE 150 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Commercialisée	09/01/2020		EU/1/19/1405	 INSTITUTO GRIFOLS	Non
 69292539	TAVNEOS 10 mg, gélule	gélule	orale	Autorisation abrogée	Procédure centralisée	Non commercialisée	11/01/2022	Warning disponibilité	EU/1/21/1605	 VIFOR FRESENIUS MEDICAL CARE RENAL PHARMA FRANCE	Oui
-60509781	TAXOTERE 160 mg/8 ml, solution à diluer pour perfusion	solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure centralisée	Non commercialisée	27/04/2010	Warning disponibilité	EU/1/95/002	 SANOFI WINTHROP INDUSTRIE	Non
+60509781	TAXOTERE 160 mg/8 ml, solution à diluer pour perfusion	solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure centralisée	Non commercialisée	27/04/2010	Warning disponibilité	EU/1/95/002	 BORYUNG EUROPE (HONGRIE)	Non
 66545275	TAXUS BACCATA BOIRON, degré de dilution compris entre 4CH et 30CH ou entre 8DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	15/04/2020			 BOIRON	Non
 67873780	TAZOCILLINE 2 g/0,25 g, poudre pour solution pour perfusion	poudre pour solution pour perfusion	intraveineuse	Autorisation active	Procédure de reconnaissance mutuelle	Non commercialisée	02/07/1992	Warning disponibilité		 PFIZER HOLDING FRANCE	Non
 60445784	TAZOCILLINE 4 g/0,5 g, poudre pour solution pour perfusion	poudre pour solution pour perfusion	intraveineuse	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	02/07/1992			 PFIZER HOLDING FRANCE	Non
@@ -14053,9 +14081,9 @@
 60858338	TEMOZOLOMIDE SUN 250 mg, gélule	gélule	orale	Autorisation active	Procédure centralisée	Commercialisée	13/07/2011		EU/1/11/697	 SUN PHARMACEUTICAL INDUSTRIES EUROPE (PAYS BAS)	Non
 65421470	TEMOZOLOMIDE SUN 5 mg, gélule	gélule	orale	Autorisation active	Procédure centralisée	Commercialisée	13/07/2011		EU/1/11/697	 SUN PHARMACEUTICAL INDUSTRIES EUROPE (PAYS BAS)	Non
 66746278	TEMOZOLOMIDE VIATRIS 100 mg, gélule	gélule	orale	Autorisation active	Procédure décentralisée	Non commercialisée	15/07/2010	Warning disponibilité		 VIATRIS SANTE	Non
-66186993	TEMOZOLOMIDE VIATRIS 140 mg, gélule	gélule	orale	Autorisation active	Procédure décentralisée	Commercialisée	15/07/2010			 VIATRIS SANTE	Non
-62730650	TEMOZOLOMIDE VIATRIS 180 mg, gélule	gélule	orale	Autorisation active	Procédure décentralisée	Commercialisée	15/07/2010			 VIATRIS SANTE	Non
-64990230	TEMOZOLOMIDE VIATRIS 20 mg, gélule	gélule	orale	Autorisation active	Procédure décentralisée	Commercialisée	15/07/2010			 VIATRIS SANTE	Non
+66186993	TEMOZOLOMIDE VIATRIS 140 mg, gélule	gélule	orale	Autorisation active	Procédure décentralisée	Non commercialisée	15/07/2010	Warning disponibilité		 VIATRIS SANTE	Non
+62730650	TEMOZOLOMIDE VIATRIS 180 mg, gélule	gélule	orale	Autorisation active	Procédure décentralisée	Non commercialisée	15/07/2010	Warning disponibilité		 VIATRIS SANTE	Non
+64990230	TEMOZOLOMIDE VIATRIS 20 mg, gélule	gélule	orale	Autorisation active	Procédure décentralisée	Non commercialisée	15/07/2010	Warning disponibilité		 VIATRIS SANTE	Non
 67632968	TEMOZOLOMIDE VIATRIS 250 mg, gélule	gélule	orale	Autorisation active	Procédure décentralisée	Commercialisée	15/07/2010			 VIATRIS SANTE	Non
 67246258	TEMOZOLOMIDE VIATRIS 5 mg, gélule	gélule	orale	Autorisation active	Procédure décentralisée	Non commercialisée	15/07/2010	Warning disponibilité		 VIATRIS SANTE	Non
 68805280	TENDON BOIRON, degré de dilution compris entre 4CH et 30CH ou entre 8DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	13/11/2020			 BOIRON	Non
@@ -14287,6 +14315,7 @@
 65431062	TIPUREX, comprimé	comprimé	orale	Autorisation active	Procédure nationale	Commercialisée	23/12/2019			 PHARMASGP (ALLEMAGNE)	Non
 60385248	TIPUREX, solution buvable en gouttes	solution buvable en gouttes	orale	Autorisation active	Procédure nationale	Commercialisée	11/02/2020			 PHARMASGP (ALLEMAGNE)	Non
 64343410	TIROFIBAN ALTAN 50 microgrammes/mL, solution pour perfusion	solution pour perfusion	intraveineuse	Autorisation active	Procédure décentralisée	Commercialisée	17/09/2018			 ALTAN PHARMACEUTICALS (ESPAGNE)	Non
+68941501	TIROFIBAN ARROW 50 microgrammes/mL, solution pour perfusion	solution pour perfusion	intraveineuse	Autorisation active	Procédure décentralisée	Commercialisée	08/01/2025			 EUGIA PHARMA (MALTA) (MALTE)	Non
 62171524	TIROFIBAN MEDAC 50 microgrammes/ml, solution pour perfusion	solution pour perfusion	intraveineuse	Autorisation active	Procédure nationale	Commercialisée	23/12/2013			 MEDAC	Non
 69996970	TISANE MEDIFLOR N°1 MINCEUR, plantes pour tisane en sachet-dose	plante(s) pour tisane	orale	Autorisation archivée	Procédure nationale	Non commercialisée	09/02/1998	Warning disponibilité		 LABORATOIRE VICKS	Non
 65038536	TISANE PROVENCALE N°1, plantes pour tisane en sachet	plante(s) pour tisane	orale	Autorisation active	Procédure nationale	Non commercialisée	08/12/1997	Warning disponibilité		 TISANE PROVENCALE	Non
@@ -14295,6 +14324,7 @@
 61165034	TITANOREINE A LA LIDOCAINE 2 POUR CENT, crème	crème	rectale	Autorisation active	Procédure nationale	Commercialisée	02/06/1980			 KENVUE FRANCE	Non
 63802533	TITANOREINE, crème	crème	rectale	Autorisation active	Procédure nationale	Commercialisée	22/09/1998			 KENVUE FRANCE	Non
 64912776	TITANOREINE, suppositoire	suppositoire	rectale	Autorisation active	Procédure nationale	Commercialisée	23/07/1979			 KENVUE FRANCE	Non
+68448070	TIVDAK 40 mg, poudre pour solution à diluer pour perfusion	poudre pour solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	28/03/2025		EU/1/25/1911	 GENMAB (SUEDE)	Oui
 64510425	TIVICAY 10 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Non commercialisée	23/02/2017	Warning disponibilité	EU/1/13/892	 VIIV HEALTHCARE (PAYS-BAS)	Non
 63679504	TIVICAY 25 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Non commercialisée	23/02/2017	Warning disponibilité	EU/1/13/892	 VIIV HEALTHCARE (PAYS-BAS)	Non
 64955133	TIVICAY 5 mg, comprimé dispersible	comprimé dispersible	orale	Autorisation active	Procédure centralisée	Commercialisée	11/01/2021		EU/1/13/892	 VIIV HEALTHCARE (PAYS-BAS)	Non
@@ -14973,7 +15003,10 @@
 60635520	VARDENAFIL VIATRIS 20 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	29/12/2017			 VIATRIS SANTE	Non
 61033068	VARDENAFIL VIATRIS 5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	29/12/2017			 VIATRIS SANTE	Non
 64912922	VARENICLINE ARROW 0,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	25/06/2025			 ARROW GENERIQUES	Non
+63368528	VARENICLINE ARROW 0,5 mg, comprimé pelliculé. VARENICLINE ARROW 1 mg, comprimé pelliculé. Pack d’initiation de traitement	comprimé pelliculé et  comprimé pelliculé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	25/06/2025			 ARROW GENERIQUES	Non
 67607242	VARENICLINE ARROW 1 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	25/06/2025			 ARROW GENERIQUES	Non
+64394718	VARENICLINE EG 0,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	14/05/2025			 EG LABO - LABORATOIRES EUROGENERICS	Non
+63612719	VARENICLINE EG 1 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	14/05/2025			 EG LABO - LABORATOIRES EUROGENERICS	Non
 66374714	VARENICLINE TEVA 0,5 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	22/05/2024			 TEVA (PAYS-BAS)	Non
 65838453	VARENICLINE TEVA 0,5 mg, comprimé pelliculé. VARENICLINE TEVA 1 mg, comprimé pelliculé	comprimé pelliculé et  comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	22/05/2024			 TEVA (PAYS-BAS)	Non
 62500507	VARENICLINE TEVA 1 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	22/05/2024			 TEVA (PAYS-BAS)	Non
@@ -15065,7 +15098,6 @@
 66569422	VENTIZOLVE 1,26 mg, solution pour pulvérisation nasale en récipient unidose	solution pour pulvérisation	nasale	Autorisation active	Procédure décentralisée	Commercialisée	08/10/2018			 NAVAMEDIC (NORVEGE)	Non
 69077942	VENTOLINE 0,5 mg/1 ml, solution injectable par voie sous-cutanée en ampoule	solution injectable	sous-cutanée	Autorisation active	Procédure nationale	Commercialisée	28/10/1996			 GLAXOSMITHKLINE	Non
 60928110	VENTOLINE 100 microgrammes/dose, suspension pour inhalation en flacon pressurisé	suspension pour inhalation	inhalée	Autorisation active	Autorisation d'importation parallèle	Commercialisée	02/09/2021			 BB FARMA (ITALIE)	Non
-61187493	VENTOLINE 100 microgrammes/dose, suspension pour inhalation en flacon pressurisé	suspension pour inhalation	inhalée	Autorisation active	Autorisation d'importation parallèle	Commercialisée	09/06/2021			 DIFARMED (ESPAGNE)	Non
 61754100	VENTOLINE 100 microgrammes/dose, suspension pour inhalation en flacon pressurisé	suspension pour inhalation	inhalée	Autorisation active	Autorisation d'importation parallèle	Commercialisée	10/10/2016			 DIFARMED (ESPAGNE)	Non
 64532012	VENTOLINE 100 microgrammes/dose, suspension pour inhalation en flacon pressurisé	suspension pour inhalation	inhalée	Autorisation active	Autorisation d'importation parallèle	Commercialisée	05/07/2019			 DIFARMED (ESPAGNE)	Non
 64720167	VENTOLINE 100 microgrammes/dose, suspension pour inhalation en flacon pressurisé	suspension pour inhalation	inhalée	Autorisation active	Procédure nationale	Commercialisée	28/08/1997			 GLAXOSMITHKLINE	Non
@@ -15073,6 +15105,7 @@
 67359188	VENTOLINE 100 microgrammes/dose, suspension pour inhalation en flacon pressurisé	suspension pour inhalation	inhalée	Autorisation active	Autorisation d'importation parallèle	Commercialisée	02/04/2019			 BB FARMA (ITALIE)	Non
 67458236	VENTOLINE 100 microgrammes/dose, suspension pour inhalation en flacon pressurisé	suspension pour inhalation	inhalée	Autorisation active	Autorisation d'importation parallèle	Commercialisée	15/09/2022			 DIFARMED (ESPAGNE)	Non
 68365226	VENTOLINE 100 microgrammes/dose, suspension pour inhalation en flacon pressurisé	suspension pour inhalation	inhalée	Autorisation active	Autorisation d'importation parallèle	Commercialisée	12/11/2019			 BB FARMA (ITALIE)	Non
+61187493	VENTOLINE 100 microgrammes/dose, suspension pour inhalation en flacon pressurisé	suspension pour inhalation	inhalée	Autorisation abrogée	Autorisation d'importation parallèle	Non commercialisée	09/06/2021	Warning disponibilité		 DIFARMED (ESPAGNE)	Non
 65195719	VENTOLINE 100 microgrammes/dose, suspension pour inhalation en flacon pressurisé	suspension pour inhalation	inhalée	Autorisation abrogée	Autorisation d'importation parallèle	Non commercialisée	28/10/2020	Warning disponibilité		 PHARMA LAB	Non
 66179486	VENTOLINE 100 microgrammes/dose, suspension pour inhalation en flacon pressurisé	suspension pour inhalation	inhalée	Autorisation abrogée	Autorisation d'importation parallèle	Non commercialisée	30/05/2017	Warning disponibilité		 PHARMA LAB	Non
 65376705	VENTOLINE 2,5 mg/2,5 ml, solution pour inhalation par nébuliseur en récipient unidose	solution pour inhalation par nébuliseur	inhalée	Autorisation active	Procédure nationale	Commercialisée	17/01/2000			 GLAXOSMITHKLINE	Non
@@ -15267,6 +15300,7 @@
 68693034	VIZARSIN 50 mg, comprimés pelliculés	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Commercialisée	21/09/2009		EU/1/09/551	 KRKA (SLOVENIE)	Non
 63312554	VIZILATAN 50 microgrammes/mL, collyre en solution	collyre en solution	ophtalmique	Autorisation active	Procédure décentralisée	Commercialisée	18/06/2018			 LABORATOIRE CHAUVIN	Non
 67138300	VIZITRAV 40 microgrammes/mL, collyre en solution	collyre en solution	ophtalmique	Autorisation active	Procédure décentralisée	Commercialisée	07/09/2017			 LABORATOIRE CHAUVIN	Non
+60195252	VLUSTOZIK 5 mg/mL, solution injectable	solution injectable	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	16/02/2024		EU/1/23/1791	 GEN.ORPH	Non
 60543082	VOCABRIA 30 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Commercialisée	17/12/2020		EU/1/20/1481	 VIIV HEALTHCARE (PAYS-BAS)	Oui
 67129301	VOCABRIA 600 mg, suspension injectable à libération prolongée	suspension injectable à libération prolongée	intramusculaire	Autorisation active	Procédure centralisée	Commercialisée	17/12/2020		EU/1/20/1481	 VIIV HEALTHCARE (PAYS-BAS)	Oui
 62459793	VOCADYS, pâte à sucer	pâte à sucer	voie buccale autre	Autorisation active	Procédure nationale	Commercialisée	07/06/1996			 COOPER (ABRÉGÉ DE COOPERATION PHARMACEUTIQUE FRANCAISE)	Non
@@ -15295,7 +15329,7 @@
 68649828	VOLTARENE LP 75 mg, comprimé enrobé à libération prolongée	comprimé enrobé à libération prolongée	orale	Autorisation abrogée	Autorisation d'importation parallèle	Non commercialisée	09/01/2017	Warning disponibilité		 PHARMA LAB	Non
 62746658	VOLTARENOPHTA 0,1 POUR CENT (0,3 mg/0,3 ml), collyre en solution en récipient unidose	collyre en solution	ophtalmique	Autorisation active	Procédure nationale	Commercialisée	21/02/1995			 THEA	Non
 60895831	VOLTARENOPHTABAK 1 mg/ml, collyre en solution	collyre en solution	ophtalmique	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	14/03/2005			 THEA	Non
-63502571	VOLTARENPLAST 1 %, emplâtre médicamenteux	emplâtre médicamenteux(se)	cutanée	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	29/04/2009			 HALEON FRANCE	Non
+63502571	VOLTARENPLAST 1 %, emplâtre médicamenteux	emplâtre médicamenteux(se)	cutanée	Autorisation active	Procédure de reconnaissance mutuelle	Non commercialisée	29/04/2009	Warning disponibilité		 HALEON FRANCE	Non
 67320146	VOLTARENSPE 1 %, gel	gel	cutanée	Autorisation active	Procédure nationale	Commercialisée	12/04/1996			 HALEON FRANCE	Non
 66343957	VOLTARENSPE 2 %, gel	gel	cutanée	Autorisation active	Procédure nationale	Commercialisée	01/07/2024			 HALEON FRANCE	Non
 67941758	VOLUVEN, solution pour perfusion	solution pour perfusion	intraveineuse	Autorisation abrogée	Procédure nationale	Non commercialisée	04/04/2001	Warning disponibilité		 FRESENIUS KABI FRANCE	Oui
@@ -15452,8 +15486,11 @@
 63781007	XALACOM 50 microgrammes/mL + 5 mg/mL, collyre en solution	collyre en solution	ophtalmique	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	11/09/2001			 VIATRIS UP	Non
 60047271	XALATAN 50 microgrammes/mL, collyre en solution	collyre en solution	ophtalmique	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	24/07/1997			 VIATRIS UP	Non
 62161131	XALATAN 50 microgrammes/mL, collyre en solution en récipient unidose	collyre en solution	ophtalmique	Autorisation active	Procédure décentralisée	Commercialisée	26/05/2023			 VIATRIS MEDICAL	Non
+68271321	XALKORI 150 mg, granulés en gélules à ouvrir	granulés en gélule	orale	Autorisation active	Procédure centralisée	Commercialisée	22/08/2024		EU/1/12/793	 PFIZER EUROPE MA EEIG (BELGIQUE)	Non
+65911410	XALKORI 20 mg, granulés en gélules à ouvrir	granulés en gélule	orale	Autorisation active	Procédure centralisée	Commercialisée	22/08/2024		EU/1/12/793	 PFIZER EUROPE MA EEIG (BELGIQUE)	Non
 66937155	XALKORI 200 mg, gélule	gélule	orale	Autorisation active	Procédure centralisée	Commercialisée	23/10/2012		EU/1/12/793	 PFIZER EUROPE MA EEIG (BELGIQUE)	Non
 61506083	XALKORI 250 mg, gélule	gélule	orale	Autorisation active	Procédure centralisée	Commercialisée	23/10/2012		EU/1/12/793	 PFIZER EUROPE MA EEIG (BELGIQUE)	Non
+63534583	XALKORI 50 mg, granulés en gélules à ouvrir	granulés en gélule	orale	Autorisation active	Procédure centralisée	Commercialisée	22/08/2024		EU/1/12/793	 PFIZER EUROPE MA EEIG (BELGIQUE)	Non
 63798857	XALUPRINE 20 mg/ml, suspension orale	suspension	orale	Autorisation active	Procédure centralisée	Commercialisée	09/03/2012		EU/1/11/727	 LIPOMED (ALLEMAGNE)	Non
 62362440	XAMIOL 50 microgrammes/0,5 mg/g, gel	gel	cutanée	Autorisation active	Procédure décentralisée	Commercialisée	30/10/2008			 LEO PHARMA A/S (DANEMARK)	Non
 69847791	XANAX 0,25 mg, comprimé sécable	comprimé sécable	orale	Autorisation active	Procédure nationale	Commercialisée	15/06/1982			 VIATRIS UP	Non
@@ -15483,9 +15520,9 @@
 66613769	XENETIX 350 (350 mg d'Iode/mL), solution injectable	solution injectable	intraartérielle;intraveineuse	Autorisation active	Procédure nationale	Commercialisée	24/08/1994			 GUERBET	Non
 65715632	XENICAL 120 mg, gélule	gélule	orale	Autorisation active	Procédure centralisée	Commercialisée	29/07/1998		EU/1/98/071	 CHEPLAPHARM ARZNEIMITTEL (ALLEMAGNE)	Non
 63908675	XENPOZYME 20 mg, poudre pour solution à diluer pour perfusion	poudre pour solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	24/06/2022		EU/1/22/1659	 SANOFI (PAYS-BAS)	Oui
-67540690	XEOMIN 100 unités, poudre pour solution injectable	poudre pour solution injectable	intraglandulaire;intramusculaire	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	08/01/2008			 MERZ THERAPEUTICS	Non
-69086891	XEOMIN 200 unités, poudre pour solution injectable	poudre pour solution injectable	intraglandulaire;intramusculaire	Autorisation active	Procédure décentralisée	Commercialisée	22/06/2016			 MERZ THERAPEUTICS	Non
-67411667	XEOMIN 50 unités, poudre pour solution injectable	poudre pour solution injectable	intraglandulaire;intramusculaire	Autorisation active	Procédure décentralisée	Commercialisée	25/11/2011			 MERZ THERAPEUTICS	Non
+67540690	XEOMIN 100 unités, poudre pour solution injectable	poudre pour solution injectable	intraglandulaire;intramusculaire	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	08/01/2008			 MERZ PHARMACEUTICALS (ALLEMAGNE)	Non
+69086891	XEOMIN 200 unités, poudre pour solution injectable	poudre pour solution injectable	intraglandulaire;intramusculaire	Autorisation active	Procédure décentralisée	Commercialisée	22/06/2016			 MERZ PHARMACEUTICALS (ALLEMAGNE)	Non
+67411667	XEOMIN 50 unités, poudre pour solution injectable	poudre pour solution injectable	intraglandulaire;intramusculaire	Autorisation active	Procédure décentralisée	Commercialisée	25/11/2011			 MERZ PHARMACEUTICALS (ALLEMAGNE)	Non
 66614262	XEPLION 100 mg, suspension injectable à libération prolongée	suspension injectable à libération prolongée	intramusculaire	Autorisation active	Procédure centralisée	Commercialisée	04/03/2011		EU/1/11/672	 JANSSEN CILAG INTERNATIONAL NV	Non
 64760254	XEPLION 150 mg, suspension injectable à libération prolongée	suspension injectable à libération prolongée	intramusculaire	Autorisation active	Procédure centralisée	Commercialisée	04/03/2011		EU/1/11/672	 JANSSEN CILAG INTERNATIONAL NV	Non
 68716209	XEPLION 25 mg, suspension injectable à libération prolongée	suspension injectable à libération prolongée	intramusculaire	Autorisation active	Procédure centralisée	Commercialisée	04/03/2011		EU/1/11/672	 JANSSEN CILAG INTERNATIONAL NV	Non
@@ -15504,7 +15541,7 @@
 67101782	XEROQUEL LP 50 mg, comprimé à libération prolongée	comprimé à libération prolongée	orale	Autorisation active	Procédure décentralisée	Commercialisée	23/11/2010			 CHEPLAPHARM ARZNEIMITTEL (ALLEMAGNE)	Non
 60581115	XEROQUEL LP 50 mg, comprimé à libération prolongée	comprimé à libération prolongée	orale	Autorisation abrogée	Autorisation d'importation parallèle	Non commercialisée	04/07/2019	Warning disponibilité		 PHARMA LAB	Non
 66596800	XEROQUEL LP 50 mg, comprimé à libération prolongée	comprimé à libération prolongée	orale	Autorisation abrogée	Autorisation d'importation parallèle	Non commercialisée	15/06/2017	Warning disponibilité		 DIFARMED (ESPAGNE)	Non
-62519824	XEVUDY 500 mg, solution à diluer pour perfusion	solution à diluer pour perfusion	intraveineuse	Autorisation abrogée	Procédure centralisée	Non commercialisée	17/12/2021	Warning disponibilité	EU/1/21/1562	 GLAXOSMITHKLINE TRADING SERVICES (IRLANDE)	Oui
+62519824	XEVUDY 500 mg, solution à diluer pour perfusion	solution à diluer pour perfusion	intraveineuse	Autorisation abrogée	Procédure centralisée	Non commercialisée	17/12/2021	Warning disponibilité	EU/1/21/1562	 GLAXOSMITHKLINE TRADING SERVICES (IRLANDE)	Non
 65243459	XGEVA 120 mg, solution injectable	solution injectable	sous-cutanée	Autorisation active	Procédure centralisée	Commercialisée	13/07/2011		EU/1/11/703	 AMGEN EUROPE	Non
 65105419	XGEVA 120 mg, solution injectable en seringue préremplie	solution injectable	sous-cutanée	Autorisation active	Procédure centralisée	Commercialisée	25/01/2024		EU/1/11/703	 AMGEN EUROPE	Non
 60267506	XIGDUO 5 mg/1000 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Commercialisée	16/01/2014		EU/1/13/900	 ASTRAZENECA AB	Non
@@ -15535,7 +15572,7 @@
 67179674	XURTA 70 mg, gélule	gélule	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	30/01/2025			 HAC PHARMA	Non
 65892159	XUVENIOL 500 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure décentralisée	Commercialisée	18/11/2021			 EG LABO - LABORATOIRES EUROGENERICS	Non
 62394153	XYBILUN 100 mg, film orodispersible	film orodispersible	orale	Autorisation active	Procédure décentralisée	Commercialisée	25/09/2017			 IBSA PHARMA SAS	Non
-64834936	XYBILUN 50 mg, film orodispersible	film orodispersible	orale	Autorisation active	Procédure décentralisée	Commercialisée	25/09/2017			 IBSA PHARMA SAS	Non
+64834936	XYBILUN 50 mg, film orodispersible	film orodispersible	orale	Autorisation active	Procédure décentralisée	Non commercialisée	25/09/2017	Warning disponibilité		 IBSA PHARMA SAS	Non
 61187454	XYBILUN 75 mg, film orodispersible	film orodispersible	orale	Autorisation active	Procédure décentralisée	Commercialisée	20/09/2017			 IBSA PHARMA SAS	Non
 65987568	XYDALBA 500 mg, poudre pour solution à diluer pour perfusion	poudre pour solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	19/02/2015		EU/1/14/986	 ABBVIE DEUTSCHLAND (ALLEMAGNE)	Non
 61801023	XYLLOMAC 1 g, poudre pour solution injectable/pour perfusion (I.M.-I.V.)	poudre pour solution injectable ou pour perfusion	intramusculaire;intraveineuse	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	27/09/1984			 LABORATOIRES DELBERT	Non
@@ -15651,6 +15688,8 @@
 69731801	ZENTEL 0,4 g/10 mL, suspension buvable	suspension buvable	orale	Autorisation active	Procédure nationale	Commercialisée	01/07/1987			 GLAXOSMITHKLINE	Non
 65565944	ZENTEL 400 mg, comprimé	comprimé	orale	Autorisation active	Procédure nationale	Commercialisée	24/05/2005			 GLAXOSMITHKLINE	Non
 66198173	ZEPATIER 50 mg/100 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Non commercialisée	22/07/2016	Warning disponibilité	EU/1/16/1119	 MERCK SHARP & DOHME (PAYS-BAS)	Non
+61235479	ZEPZELCA 2 mg, poudre pour solution à diluer pour perfusion	poudre pour solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	29/05/2026		EU/1/26/2032	 PHARMA MAR	Oui
+63671265	ZEPZELCA 4 mg, poudre pour solution à diluer pour perfusion	poudre pour solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	29/05/2026		EU/1/26/2032	 PHARMA MAR	Oui
 65166404	ZERBAXA 1 g/0,5 g, poudre pour solution à diluer pour perfusion	poudre pour solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	18/09/2015		EU/1/15/1032	 MERCK SHARP & DOHME (PAYS-BAS)	Non
 60924642	ZERCEPAC 150 mg, poudre pour solution à diluer pour perfusion	poudre pour solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	27/07/2020		EU/1/20/1456	 ACCORD HEALTHCARE (ESPAGNE)	Oui
 69892199	ZERCEPAC 420 mg, poudre pour solution à diluer pour perfusion	poudre pour solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	15/11/2021		EU/1/20/1456	 ACCORD HEALTHCARE (ESPAGNE)	Oui
@@ -15678,7 +15717,7 @@
 67456420	ZINCUM PHOSPHORICUM BOIRON, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	18/01/2021			 BOIRON	Non
 62735398	ZINCUM VALERIANICUM BOIRON, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	23/11/2018			 BOIRON	Non
 61736547	ZINCUM VALERIANICUM WELEDA, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 crème et solution et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	30/05/2018			 WELEDA	Non
-68943331	ZINDACLINE 1 %, gel	gel	cutanée	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	07/04/2003			 ASPIRE PHARMA (MALTA) (MALTE)	Non
+68943331	ZINDACLINE 1 %, gel	gel	cutanée	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	07/04/2003			 MEDIPHA SANTE	Non
 65424751	ZINFORO 600 mg, poudre pour solution à diluer pour perfusion	poudre pour solution à diluer pour perfusion	intraveineuse	Autorisation active	Procédure centralisée	Commercialisée	23/08/2012		EU/1/12/785	 PFIZER IRELAND PHARMACEUTICALS (IRLANDE)	Non
 61606703	ZINGIBER OFFICINALE BOIRON, degré de dilution compris entre 2CH et 30CH ou entre 4DH et 60DH	 comprimé et solution(s) et granules et poudre et pommade	cutanée;orale;sublinguale	Autorisation active	Enreg homéo (Proc. Nat.)	Commercialisée	23/08/2017			 BOIRON	Non
 64292072	ZINNAT 1,5 g, poudre pour solution pour perfusion	poudre pour solution pour perfusion	intramusculaire;intraveineuse	Autorisation active	Procédure de reconnaissance mutuelle	Non commercialisée	21/03/1983	Warning disponibilité		 SANDOZ	Non
@@ -15812,7 +15851,7 @@
 65527071	ZUTECTRA 500 UI, solution injectable en seringue préremplie	solution injectable	sous-cutanée	Autorisation active	Procédure centralisée	Commercialisée	30/11/2009		EU/1/09/600	 BIOTEST PHARMA (ALLEMAGNE)	Non
 67743395	ZVOGRA 120 mg, solution injectable	solution injectable	sous-cutanée	Autorisation active	Procédure centralisée	Commercialisée	17/11/2025		EU/1/25/1981	 STADA ARZNEIMITTEL AG	Oui
 64556383	ZYBAN L.P. 150 mg, comprimé à libération prolongée	comprimé à libération prolongée	orale	Autorisation active	Procédure de reconnaissance mutuelle	Commercialisée	03/08/2001			 GLAXOSMITHKLINE	Non
-69349666	ZYCLARA 3,75 %, crème	crème	cutanée	Autorisation active	Procédure centralisée	Non commercialisée	23/08/2012	Warning disponibilité	EU/1/12/783	 VIATRIS HEALTHCARE (IRLANDE)	Non
+69349666	ZYCLARA 3,75 %, crème	crème	cutanée	Autorisation active	Procédure centralisée	Commercialisée	23/08/2012		EU/1/12/783	 VIATRIS HEALTHCARE (IRLANDE)	Non
 69111017	ZYDELIG 100 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Commercialisée	18/09/2014		EU/1/14/938	 GILEAD SCIENCES IRELAND UC (IRLANDE)	Non
 68093737	ZYDELIG 150 mg, comprimé pelliculé	comprimé pelliculé	orale	Autorisation active	Procédure centralisée	Commercialisée	18/09/2014		EU/1/14/938	 GILEAD SCIENCES IRELAND UC (IRLANDE)	Non
 66958808	ZYKADIA 150 mg, gélule	gélule	orale	Autorisation active	Procédure centralisée	Commercialisée	06/05/2015		EU/1/15/999	 NOVARTIS EUROPHARM (IRLANDE)	Non
