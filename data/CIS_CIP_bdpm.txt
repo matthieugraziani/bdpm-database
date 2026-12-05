@@ -2004,7 +2004,7 @@
 60934825	5507731	bouteille(s) aluminium de 10 l avec un corps peint en blanc et une ogive peinte en bleu turquoise	Présentation active	Déclaration de commercialisation	05/09/2023	3400955077312	non					
 60934825	5507733	bouteille(s) aluminium de 20 l avec un corps peint en blanc et une ogive peinte en bleu turquoise	Présentation active	Déclaration de commercialisation	10/01/2022	3400955077336	non					
 60934953	5644601	1 flacon(s) en verre de 185 MBq/ml	Présentation active	Déclaration d'arrêt de commercialisation	01/04/2026	3400956446018	non					
-60937038	3002468	1 plaquette(s) PVC polychlortrifluoroéthylène aluminium de 6 gélule(s)	Présentation active	Déclaration de commercialisation	16/11/2015	3400930024683	non	100%	1,331,45	1,332,47	1,02	
+60937038	3002468	1 plaquette(s) PVC polychlortrifluoroéthylène aluminium de 6 gélule(s)	Présentation active	Déclaration de commercialisation	16/11/2015	3400930024683	non	30 %	1,331,45	1,332,47	1,02	
 60937230	5798770	1 seringue(s) préremplie(s) en verre de 500 UI - 1 seringue(s) préremplie(s) en verre de 4 ml avec matériel(s) de perfusion avec tampon(s) alcoolisé(s) avec pansement(s)	Présentation active	Déclaration de commercialisation	07/03/2012	3400957987701	oui					
 60937287	3681621	1 flacon(s) en verre de 20 ml	Présentation active	Déclaration de commercialisation	04/04/2006	3400936816213	oui					
 60938446	3927944	plaquette(s) PVC polyéthylène PVDC aluminium de 30 comprimé(s)	Présentation active	Déclaration de commercialisation	16/08/2012	3400939279442	oui	65%	3,75	4,77	1,02	
@@ -6257,7 +6257,7 @@
 62990185	3075292	pot(s) polypropylène de 15 comprimé(s) avec bague d'inviolabilité	Présentation active	Déclaration de commercialisation	20/03/2007	3400930752920	non					
 62990185	3144490	2 pot(s) polypropylène de 20 comprimé(s) avec bague d'inviolabilité	Présentation active	Déclaration de commercialisation	20/03/2007	3400931444909	non					
 62990356	3021547	1 flacon(s) de 60 ml	Présentation active	Déclaration de commercialisation	18/03/2021	3400930215470	non					
-62990388	3002469	1 plaquette(s) PVC polychlortrifluoroéthylène aluminium de 6 gélule(s)	Présentation active	Déclaration de commercialisation	16/11/2015	3400930024690	non	100%	1,331,45	1,332,47	1,02	
+62990388	3002469	1 plaquette(s) PVC polychlortrifluoroéthylène aluminium de 6 gélule(s)	Présentation active	Déclaration de commercialisation	16/11/2015	3400930024690	non	30 %	1,331,45	1,332,47	1,02	
 62990406	3021070	1 tube(s) de 4 g	Présentation active	Déclaration de commercialisation	01/01/2021	3400930210703	non					
 62990833	2764279	plaquette(s) aluminium de 120 comprimé(s)	Présentation active	Déclaration de commercialisation	25/06/2014	3400927642791	oui	100%	145,37	146,39	1,02	
 62991472	3602449	plaquette(s) thermoformée(s) PVC PVDC aluminium de 15  comprimé(s)	Présentation active	Déclaration de commercialisation	13/10/2023	3400936024496	oui	65%	2,78	3,80	1,02	
@@ -11792,7 +11792,7 @@
 65637913	5507655	10 flacon(s) en verre de 5 ml	Présentation active	Déclaration de commercialisation	01/03/2021	3400955076551	oui					
 65638748	3830162	plaquette(s) PVC PVDC aluminium de 30 comprimé(s)	Présentation active	Déclaration de commercialisation	03/03/2010	3400938301625	oui	65%	3,64	4,66	1,02	
 65638748	3830268	plaquette(s) PVC PVDC aluminium de 90 comprimé(s)	Présentation active	Déclaration de commercialisation	03/03/2010	3400938302684	oui	65%	10,53	13,29	2,76	
-65638805	3002466	1 plaquette(s) PVC polychlortrifluoroéthylène aluminium de 6 gélule(s)	Présentation active	Déclaration de commercialisation	16/11/2015	3400930024669	non	100%	1,331,45	1,332,47	1,02	
+65638805	3002466	1 plaquette(s) PVC polychlortrifluoroéthylène aluminium de 6 gélule(s)	Présentation active	Déclaration de commercialisation	16/11/2015	3400930024669	non	30 %	1,331,45	1,332,47	1,02	
 65639202	3013956	plaquette(s) PVC PVDC aluminium de 28 comprimé(s)	Présentation active	Déclaration d'arrêt de commercialisation	23/02/2024	3400930139561	non	65%	10,90	11,92	1,02	
 65639202	3013957	plaquette(s) PVC PVDC aluminium de 30 comprimé(s)	Présentation active	Déclaration de commercialisation	27/02/2024	3400930139578	oui	65%	11,68	12,70	1,02	
 65639202	3013958	plaquette(s) PVC PVDC aluminium de 90 comprimé(s)	Présentation active	Déclaration de commercialisation	28/05/2018	3400930139585	oui	65%	33,08	35,84	2,76	
