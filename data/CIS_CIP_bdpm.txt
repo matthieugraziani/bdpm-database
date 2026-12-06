@@ -456,7 +456,6 @@
 60224800	5595392	1 flacon(s) en verre de 30 ml	Présentation active	Déclaration de commercialisation	19/04/1997	3400955953920	oui					
 60225681	3918589	plaquette(s) PVC-Aluminium de 30 gélule(s)	Présentation active	Déclaration de commercialisation	02/10/2012	3400939185897	oui	65%	8,88	9,90	1,02	
 60226897	3024331	3 flacon(s) polyéthylène haute densité (PEHD) de 60 ml avec pompe sertie polyéthylène avec embout(s) poussoir polypropylène	Présentation active	Déclaration de commercialisation	04/04/2022	3400930243312	non					
-60226897	3359500	3 flacon(s) en verre brun avec pompe(s) doseuse(s) avec applicateur(s) polyéthylène avec fermeture de sécurité enfant de 60 ml ( abrogée le 06/12/2021)	Présentation abrogée	Déclaration d'arrêt de commercialisation	06/04/2022	3400933595005	non					
 60226979	2682713	plaquette(s) aluminium de 28 comprimé(s)	Présentation active	Déclaration de commercialisation	18/11/2013	3400926827137	oui	65%	17,42	18,44	1,02	
 60227159	3031546	1 stylo prérempli en verre de 1 ml avec protège-aiguille	Présentation active	Déclaration de commercialisation	09/09/2025	3400930315460	oui	65%	1,086,88	1,087,90	1,02	
 60227166	3023242	1 flacon(s) polyéthylène haute densité (PEHD) avec fermeture de sécurité enfant de 30 comprimé(s)	Présentation active	Déclaration de commercialisation	24/06/2022	3400930232422	oui	65 %	235,45	236,47	1,02	
