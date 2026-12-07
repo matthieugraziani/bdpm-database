@@ -9221,7 +9221,6 @@
 64452203	3672987	20 récipient(s) unidose(s) polyéthylène basse densité (PEBD) de 0,4 ml	Présentation active	Déclaration de commercialisation	10/07/2013	3400936729872	non					
 64452609	3017491	20 sachet(s) papier polyéthylène aluminium de 4 g	Présentation active	Déclaration de commercialisation	14/05/2020	3400930174913	oui	30%	1,88	2,90	1,02	
 64452922	3014227	plaquette(s) aluminium OPA : polyamide orienté PVC de 30 comprimé(s)	Présentation active	Déclaration de commercialisation	23/03/2020	3400930142271	oui	100 %	850,02	851,04	1,02	
-64453084	3015770	plaquette(s) thermoformée(s) polychlortrifluoroéthylène polyéthylène PVC aluminium de 14 comprimé(s)	Présentation active	Déclaration d'arrêt de commercialisation	07/12/2021	3400930157701	non					
 64453084	3016298	plaquette(s) thermoformée(s) polychlortrifluoroéthylène polyéthylène PVC aluminium de 56 comprimé(s)	Présentation active	Déclaration de commercialisation	15/02/2019	3400930162989	oui	100%	1,699,12	1,700,14	1,02	Ce médicament peut être pris en charge ou remboursé par l'Assurance Maladie dans les cas suivants :<br><br>- Cancer du sein avec des métastases, uniquement dans certains cas et en respectant un certain nombre de règles précisément définis. ; JOURNAL OFFICIEL ; 08/02/19
 64453547	3028427	plaquette(s) PVC-Aluminium de 56 comprimé(s)	Présentation active	Déclaration de commercialisation	19/01/2026	3400930284278	oui	30%	183,93	184,95	1,02	
 64453981	3015254	1 stylo prérempli en verre de 1 ml	Présentation active	Déclaration de commercialisation	04/01/2021	3400930152546	oui					
@@ -14967,7 +14966,6 @@
 67157336	3015055	plaquette(s) PVC PVDC aluminium de 30 comprimé(s)	Présentation active	Déclaration de commercialisation	08/03/2019	3400930150559	oui	65%	5,99	7,01	1,02	
 67157336	3015056	plaquette(s) PVC PVDC aluminium de 90 comprimé(s)	Présentation active	Déclaration de commercialisation	08/03/2019	3400930150566	oui	65%	17,86	20,62	2,76	
 67159166	3018724	7 ampoule(s) en verre de 1 ml	Présentation active	Déclaration de commercialisation	02/06/2020	3400930187241	non					
-67160229	3015773	plaquettes thermoformées polychlortrifluoroéthylène polyéthylène PVC aluminium de 14 comprimés	Présentation active	Déclaration d'arrêt de commercialisation	07/12/2021	3400930157732	non					
 67160229	3016300	plaquette(s) thermoformée(s) polychlortrifluoroéthylène polyéthylène PVC aluminium de 56 comprimé(s)	Présentation active	Déclaration de commercialisation	15/02/2019	3400930163009	oui	100%	1,699,12	1,700,14	1,02	Ce médicament peut être pris en charge ou remboursé par l'Assurance Maladie dans les cas suivants :<br><br>- Cancer du sein avec des métastases, uniquement dans certains cas et en respectant un certain nombre de règles précisément définis. ; JOURNAL OFFICIEL ; 08/02/19
 67160962	3598535	plaquette(s) thermoformée(s) PVC polyéthylène PVDC aluminium de 90 comprimé(s)	Présentation active	Déclaration de commercialisation	14/02/2011	3400935985354	oui	100%	68,68	71,44	2,76	
 67160962	3843561	plaquette(s) thermoformée(s) PVC polyéthylène PVDC aluminium de 30 comprimé(s)	Présentation active	Déclaration de commercialisation	14/02/2011	3400938435610	oui	100%	24,34	25,36	1,02	
@@ -20940,7 +20938,6 @@
 69985600	3027059	20 sachet(s) papier aluminium polyéthylène de 4 g	Présentation active	Déclaration de commercialisation	22/11/2023	3400930270592	oui	30 %	1,88	2,90	1,02	
 69985835	4962434	plaquette(s) PVC PVDC aluminium de 30 comprimé(s)	Présentation active	Déclaration d'arrêt de commercialisation	28/06/2023	3400949624348	non	65%	3,75	4,77	1,02	
 69985835	4962463	plaquette(s) PVC PVDC aluminium de 90 comprimé(s)	Présentation active	Déclaration d'arrêt de commercialisation	17/05/2023	3400949624638	non	65%	10,85	13,61	2,76	
-69987156	5755430	2 flacon(s) en verre de 24,675 mg	Présentation active	Arrêt de commercialisation (le médicament n'a plus d'autorisation)	07/12/2021	3400957554309	non					
 69988728	3030565	plaquette(s) OPA : polyamide orienté aluminium PVC-Aluminium de 30 comprimé(s)	Présentation active	Déclaration de commercialisation	01/08/2025	3400930305652	oui	65 %	14,73	15,75	1,02	
 69988728	3031390	plaquette(s) OPA : polyamide orienté aluminium PVC-Aluminium de 90 comprimé(s)	Présentation active	Déclaration de commercialisation	17/03/2026	3400930313909	oui	65%	41,67	44,43	2,76	
 69989424	3580541	plaquette(s) PVC PVDC aluminium de 30 gélule(s)	Présentation active	Déclaration de commercialisation	14/04/2003	3400935805416	oui	30 %	10,53	11,55	1,02	
