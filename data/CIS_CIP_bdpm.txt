@@ -13361,7 +13361,6 @@
 66362637	3553975	plaquette(s) thermoformée(s) PVC PVDC aluminium de 90 comprimé(s)	Présentation active	Déclaration de commercialisation	27/12/2001	3400935539755	oui	30%	5,90	6,92	1,02	
 66363543	3656853	plaquette(s) thermoformée(s) PVC-Aluminium de 28 comprimé(s)	Présentation active	Déclaration de commercialisation	17/10/2005	3400936568532	oui	65%	1,17	2,19	1,02	
 66363956	3016170	plaquette(s) OPA : polyamide orienté aluminium PVC-Aluminium de 30 comprimé(s)	Présentation active	Déclaration de commercialisation	24/06/2019	3400930161708	oui	30%	6,57	7,59	1,02	
-66365672	3443790	plaquette(s) PVC aluminium de 16 comprimé(s)	Présentation active	Déclaration d'arrêt de commercialisation	13/12/2021	3400934437908	non					
 66367100	3550913	1 flacon(s) en verre jaune(brun) de 150 ml avec cuillère-mesure polystyrène	Présentation active	Déclaration de commercialisation	20/09/2001	3400935509130	oui	30%	1,92	2,94	1,02	
 66367812	5500579	1 flacon(s) en verre de 4 ml	Présentation active	Déclaration de commercialisation	01/09/2015	3400955005797	oui					
 66367812	5500580	1 flacon(s) en verre de 10 ml	Présentation active	Déclaration de commercialisation	01/09/2015	3400955005803	oui					
