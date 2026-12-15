@@ -76,7 +76,6 @@
 60038468	2196792	plaquette(s) thermoformée(s) PVC (ACLAR RX) polytrifluorochloroéthylène aluminium de 30 comprimé(s)	Présentation active	Déclaration de commercialisation	04/08/2015	3400921967920	oui	65%	9,17	10,19	1,02	
 60038525	3022302	1 plaquette OPA : polyamide orienté aluminium PVC-Aluminium de 60 dose(s) avec inhalateur en plastique	Présentation active	Déclaration de commercialisation	07/11/2023	3400930223024	oui	65 %	26,25	27,27	1,02	
 60039171	3030104	1 flacon(s) polyéthylène haute densité (PEHD) avec fermeture de sécurité enfant de 28 comprimé(s)	Présentation active	Déclaration de commercialisation	01/04/2025	3400930301043	oui	100 %	7,518,58	7,519,60	1,02	
-60040145	3095797	1 tube(s) aluminium de 50 g	Présentation active	Déclaration d'arrêt de commercialisation	15/12/2021	3400930957974	non					
 60040469	3636684	30 récipient(s) unidose(s) polyéthylène de 0,4 ml	Présentation active	Déclaration de commercialisation	23/01/2006	3400936366848	oui	30%	2,92	3,94	1,02	
 60040572	5645084	1 flacon(s) en verre de 10  ml	Présentation active	Déclaration d'arrêt de commercialisation	01/09/2026	3400956450848	oui					
 60041560	3026806	plaquette(s) PVC PVDC aluminium de 10 comprimé(s)	Présentation active	Déclaration de commercialisation	26/06/2024	3400930268063	oui	65 %	2,50	3,52	1,02	
@@ -1024,7 +1023,6 @@
 60495328	3021866	195 flacons multidoses en verre de 6 doses ( abrogée le 03/07/2024)	Présentation abrogée	Déclaration de commercialisation	26/12/2020	3400930218662	non					
 60495577	3029730	1 flacon en verre de 4 000 UI + 1 seringue préremplie en verre de 3 mL + 1 tige de piston + 1 adaptateur pour flacon + 1 set de perfusion	Présentation active	Déclaration de commercialisation	24/09/2025	3400930297308	oui					
 60496348	5604889	1 flacon(s) en verre brun de 100 ml avec seringue(s) pour administration orale polyéthylène polystyrène	Présentation active	Déclaration de commercialisation	02/03/1998	3400956048892	oui					
-60498751	3983581	1 flacon(s) polyéthylène haute densité (PEHD) de 100 comprimé(s)	Présentation active	Déclaration d'arrêt de commercialisation	15/12/2021	3400939835815	non					
 60498751	3983598	1 flacon(s) polyéthylène haute densité (PEHD) de 30 comprimé(s)	Présentation active	Déclaration de commercialisation	22/10/2010	3400939835983	oui	65%	16,23	17,25	1,02	
 60500519	3011126	plaquette(s) aluminium OPA : polyamide orienté PVC de 30 comprimé(s)	Présentation active	Déclaration de commercialisation	30/03/2020	3400930111260	oui	100 %	194,66	195,68	1,02	
 60502559	3985611	plaquette(s) thermoformée(s) PVC PVDC aluminium de 28 comprimé(s)	Présentation active	Déclaration de commercialisation	14/02/2012	3400939856117	non					
