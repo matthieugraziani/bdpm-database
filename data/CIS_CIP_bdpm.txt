@@ -11541,7 +11541,7 @@
 65545347	3681360	20 ampoule(s) polypropylène de 20 ml	Présentation active	Déclaration de commercialisation	15/02/2006	3400936813601	oui					
 65545347	5665454	50 ampoule(s) polypropylène de 10 ml	Présentation active	Déclaration de commercialisation	05/01/2006	3400956654543	oui					
 65545646	3006034	plaquette(s) PVC aluminium de 56 gélule(s)	Présentation active	Déclaration d'arrêt de commercialisation	14/04/2023	3400930060346	non	65%	14,44	15,46	1,02	
-65545895	3020536	plaquette(s) PVC polyéthylène PVDC aluminium de 10 gélule(s)	Présentation active	Déclaration de commercialisation	17/05/2021	3400930205365	oui	30 %	8,28	9,30	1,02	
+65545895	3020536	plaquette(s) PVC polyéthylène PVDC aluminium de 10 gélule(s)	Présentation active	Déclaration de commercialisation	17/05/2021	3400930205365	oui	15 %	8,28	9,30	1,02	
 65546488	3374787	1 inhalateur(s) multidose(s) polyéthylène de 100 dose(s) avec embout(s) buccal(aux) polyéthylène polypropylène	Présentation active	Déclaration de commercialisation	19/03/1996	3400933747879	oui	65%	15,65	16,67	1,02	
 65546901	3706278	plaquette(s) PVC-Aluminium de 30 comprimé(s)	Présentation active	Déclaration de commercialisation	06/03/2006	3400937062787	oui	65%	4,66	5,68	1,02	
 65546901	3711871	plaquette(s) PVC-Aluminium de 90 comprimé(s)	Présentation active	Déclaration de commercialisation	23/06/2008	3400937118712	oui	65%	13,76	16,52	2,76	
@@ -13926,7 +13926,7 @@
 66666597	2694395	plaquette(s) PVC-Aluminium de 84 gélule(s)	Présentation active	Déclaration de commercialisation	24/07/2014	3400926943950	oui	65%	14,72	17,48	2,76	
 66667884	3030760	plaquette(s) PVC aluminium de 30 comprimé(s)	Présentation active	Déclaration de commercialisation	25/08/2026	3400930307601	oui	65%	3,75	4,77	1,02	
 66667884	3030761	plaquette(s) PVC aluminium de 90 comprimé(s)	Présentation active	Déclaration de commercialisation	03/06/2026	3400930307618	oui	65%	10,85	13,61	2,76	
-66669173	3396381	1 seringue préremplie de 1 implant polystyrène polyéthylène	Présentation active	Déclaration de commercialisation	19/09/1996	3400933963811	oui	100%	256,66	257,68	1,02	
+66669173	3396381	1 seringue préremplie de 1 implant polystyrène polyéthylène	Présentation active	Déclaration de commercialisation	19/09/1996	3400933963811	oui					
 66669675	4197873	plaquette(s) thermoformée(s) aluminium de 30 comprimé(s)	Présentation active	Déclaration de commercialisation	16/12/2013	3400941978739	oui	65%	3,75	4,77	1,02	
 66669675	4197904	plaquette(s) thermoformée(s) aluminium de 90 comprimé(s)	Présentation active	Déclaration de commercialisation	16/12/2013	3400941979040	oui	65%	10,85	13,61	2,76	
 66670503	3006107	flacon(s) polyéthylène haute densité (PEHD) de 30 comprimé(s)	Présentation active	Déclaration d'arrêt de commercialisation	08/01/2026	3400930061077	non	15%	4,74	5,76	1,02	
@@ -14715,7 +14715,7 @@
 67035859	3772950	plaquette(s) PVC PVDC aluminium de 90 comprimé(s)	Présentation active	Déclaration d'arrêt de commercialisation	01/06/2023	3400937729505	non	65%	26,86	27,88	1,02	
 67036014	5509803	1 flacon(s) en verre de 0,25 mg	Présentation active	Déclaration de commercialisation	03/10/2024	3400955098034	oui					
 67036338	3998424	plaquette(s) polyamide aluminium PVC-Aluminium de 30 comprimé(s)	Présentation active	Déclaration de commercialisation	25/11/2013	3400939984247	oui	65%	7,75	8,77	1,02	
-67037162	3293267	1 seringue(s) préremplie(s) polystyrène polyéthylène de 3,6 mg	Présentation active	Déclaration de commercialisation	19/11/1988	3400932932672	oui	100%	86,03	87,05	1,02	
+67037162	3293267	1 seringue(s) préremplie(s) polystyrène polyéthylène de 3,6 mg	Présentation active	Déclaration de commercialisation	19/11/1988	3400932932672	oui					
 67037244	3013107	plaquette(s) aluminium OPA : polyamide orienté PVC de 30 comprimé(s)	Présentation active	Déclaration de commercialisation	05/11/2018	3400930131077	oui	65%	5,97	6,99	1,02	
 67037244	3013111	plaquette(s) aluminium OPA : polyamide orienté PVC de 90 comprimé(s)	Présentation active	Déclaration de commercialisation	05/11/2018	3400930131114	oui	65%	16,89	19,65	2,76	
 67037301	3676689	plaquette(s) PVC polyéthylène PVDC aluminium de 28 comprimé(s)	Présentation active	Déclaration de commercialisation	24/04/2007	3400936766891	oui	65%	3,71	4,73	1,02	
