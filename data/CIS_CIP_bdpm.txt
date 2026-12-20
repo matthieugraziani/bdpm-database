@@ -11429,7 +11429,6 @@
 65490819	3501300	1 flacon(s) pulvérisateur(s) aluminium de 75 ml	Présentation active	Déclaration de commercialisation	01/03/2000	3400935013002	non					
 65490897	3953545	6 seringue(s) préremplie(s) en verre de 1 ml avec aiguille(s)	Présentation active	Déclaration de commercialisation	04/04/2011	3400939535456	oui	100%	16,35	17,37	1,02	
 65491006	3024369	1 flacon(s) en verre de 1,4 mL (3,5 mg/1,4 mL)	Présentation active	Déclaration de commercialisation	07/04/2022	3400930243695	oui					
-65491383	5649159	1 flacon(s) en verre de 0,925 à 3,7 GBq	Présentation active	Arrêt de commercialisation (le médicament n'a plus d'autorisation)	20/12/2021	3400956491599	non					
 65492097	5620581	1 flacon(s) en verre de 50 ml	Présentation active	Déclaration de commercialisation	22/06/2011	3400956205813	oui					
 65492097	5620598	1 flacon(s) en verre de 100 ml	Présentation active	Déclaration de commercialisation	22/06/2011	3400956205981	oui					
 65492097	5620606	1 flacon(s) en verre de 200 ml	Présentation active	Déclaration de commercialisation	22/06/2011	3400956206063	oui					
