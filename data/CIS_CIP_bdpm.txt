@@ -1048,7 +1048,6 @@
 60513032	3704523	plaquette(s) PVC PVDC de 30 comprimé(s)	Présentation active	Déclaration de commercialisation	18/05/2006	3400937045230	oui	30%	8,76	9,78	1,02	Ce médicament peut être pris en charge ou remboursé par l'Assurance Maladie dans les cas suivants :<br><br>- Troubles liés à une hypertrophie bénigne de la prostate<br>- Troubles urinaires chez les patients atteints de sclérose en plaques (prise en charge sur facture en dehors du périmètre des biens et services remboursables) ; JOURNAL OFFICIEL ; 06/04/11
 60513598	3012962	flacon(s) polyéthylène haute densité (PEHD) de 60 gélule(s)	Présentation active	Arrêt de commercialisation (le médicament n'a plus d'autorisation)	01/03/2023	3400930129623	non					
 60513655	5558391	1 flacon(s) en verre de 25 ml	Présentation active	Déclaration de commercialisation	19/05/1988	3400955583912	oui					
-60514006	5766646	plaquette(s) thermoformée(s) PVC-Aluminium de 50 comprimé(s)	Présentation active	Déclaration d'arrêt de commercialisation	27/12/2021	3400957666460	non					
 60514839	3935487	1 seringue(s) préremplie(s) en verre de 0,5 ml avec aiguille(s)	Présentation active	Déclaration de commercialisation	16/10/2009	3400939354873	oui	100%	95,34	96,36	1,02	
 60514839	3935501	5 seringue(s) préremplie(s) en verre avec aiguille(s) de 0,5 ml	Présentation active	Déclaration de commercialisation	25/10/2013	3400939355016	oui	100%	471,17	472,19	1,02	
 60514839	4950059	5 seringue(s) préremplie(s) en verre avec aiguille(s) de 0,5 ml (Distributeur parallèle : BB FARMA s.r.l)	Présentation active	Déclaration de commercialisation	17/02/2022	3400949500598	oui	100%	448,76	449,78	1,02	
@@ -17954,7 +17953,6 @@
 68564865	3032290	60 plaquettes prédécoupées unitaires triple laminé Polyamide/Aluminium/PVC/Aluminium de 1 capsule	Présentation active	Déclaration de commercialisation	14/04/2026	3400930322901	oui	30%	600,39	601,41	1,02	
 68566033	3429212	6 ampoule(s) en verre brun de 2 ml	Présentation active	Déclaration d'arrêt de commercialisation	17/07/2025	3400934292125	non	30%	4,18	5,20	1,02	
 68566407	3816995	1 flacon(s) en verre de 10 ml	Présentation active	Déclaration de commercialisation	08/04/2008	3400938169959	oui					
-68566713	2747938	plaquette(s) PVC PVDC aluminium de 28 comprimé(s)	Présentation active	Déclaration d'arrêt de commercialisation	27/12/2021	3400927479380	non	65%	119,59	120,61	1,02	
 68566713	2747944	plaquette(s) PVC PVDC aluminium de 56 comprimé(s)	Présentation active	Déclaration de commercialisation	02/06/2017	3400927479441	oui	65%	238,48	239,50	1,02	
 68568447	3009040	10 récipient(s) unidose(s) polyéthylène basse densité (PEBD) de 2 ml	Présentation active	Déclaration de commercialisation	19/12/2017	3400930090404	oui	65%	3,74	4,76	1,02	
 68569129	4196069	1 flacon(s) polyéthylène de 5 ml avec compte-gouttes polyéthylène basse densité (PEBD)	Présentation active	Déclaration de commercialisation	29/05/2012	3400941960697	oui	65%	5,53	6,55	1,02	
