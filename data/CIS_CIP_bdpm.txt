@@ -17917,7 +17917,6 @@
 68541642	5508833	1 flacon(s) en verre de 5 mL	Présentation active	Déclaration de commercialisation	09/01/2023	3400955088332	oui					
 68543173	3379164	1 flacon(s) en verre de 250 ml	Présentation active	Déclaration de commercialisation	01/02/2013	3400933791643	oui	65%	39,15	40,17	1,02	
 68544663	3029343	10 flacon(s) en verre de 30 ml	Présentation active	Déclaration de commercialisation	16/09/2024	3400930293430	oui					
-68546034	3755940	plaquette(s) thermoformée(s) PVC PVDC aluminium de 30 gélule(s)	Présentation active	Déclaration d'arrêt de commercialisation	28/12/2021	3400937559409	non	65%	3,01	4,03	1,02	
 68546034	3755963	flacon(s) polyéthylène haute densité (PEHD) de 30 gélule(s)	Présentation active	Déclaration d'arrêt de commercialisation	25/11/2022	3400937559638	non	65%	3,01	4,03	1,02	
 68546034	3873237	plaquette(s) thermoformée(s) PVC PVDC aluminium de 90 gélule(s)	Présentation active	Déclaration d'arrêt de commercialisation	08/04/2022	3400938732375	non	65%	8,06	10,82	2,76	
 68546447	3029307	plaquettes PVC polyéthylène PVDC aluminium de 56 comprimés	Présentation active	Déclaration de commercialisation	11/10/2024	3400930293072	non					
