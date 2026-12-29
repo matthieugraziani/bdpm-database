@@ -7,12 +7,12 @@ Ouvrez une issue en décrivant le résultat attendu, le résultat obtenu
 et les étapes pour le reproduire.
 
 2. Installer le projet
-''' bash
-   git clone https://github.com/<votre-compte>/bdpm-database
-   cd bdpm-database
-   pip install -r requirements.txt pytest flake8
-   python database.py
-'''
+
+- git clone https://github.com/<votre-compte>/bdpm-database
+- cd bdpm-database
+- pip install -r requirements.txt pytest flake8
+- python database.py
+
 
 3. Proposer une modification
 - Forkez le dépôt et créez une branche : git switch -c ma-modification
