@@ -92,7 +92,7 @@ def load_and_process_data():
                 target_df.rename(columns={col: "TITULAIRES"}, inplace=True)
             if "SUBSTANCE" in col:
                 target_df.rename(columns={col: "SUBSTANCE"}, inplace=True)
-            if "DESIGNATION" in col or "NOM" in col:
+            if "DESIGNATION" in col or col == "NOM":
                 target_df.rename(columns={col: "DENOMINATION"}, inplace=True)
     
     # Jointure principale et typage

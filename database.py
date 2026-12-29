@@ -68,7 +68,7 @@ class PharmaDataPipeline:
 
         # Logique métier spécifique à la table presentations
         if table_name == "presentations":
-            df['PRIX'] = df['PRIX'].str.replace(',', '.', regex=False)
+            df['PRIX'] = df['PRIX'].str.replace(r',(?=\d{3},)', '', regex=True).str.replace(',', '.', regex=False)
             df['PRIX'] = pd.to_numeric(
                 df['PRIX'].str.extract(r'(\d+\.?\d*)', expand=False),
                 errors='coerce'
@@ -90,7 +90,7 @@ class PharmaDataPipeline:
             "CREATE INDEX IF NOT EXISTS idx_substance ON compositions(SUBSTANCE)",
             "CREATE INDEX IF NOT EXISTS idx_cip_pres ON presentations(CIP13)",
             "CREATE INDEX IF NOT EXISTS idx_cpd ON conditions_prescription(CIS)",
-            "CREATE INDEX IF NOT EXISTS idx_gener ON generiques(CIS_GEN)",
+            "CREATE INDEX IF NOT EXISTS idx_gener ON generiques(CIS)",
         ]
         for q in queries:
             try:
@@ -142,7 +142,7 @@ if __name__ == "__main__":
     pipeline.process_table(
         "CIS_COMPO_bdpm.txt",
         "compositions",
-        ["CIS", "SUBSTANCE", "DOSAGE", "UNITE", "ROLE", "NATURE"]
+        ["CIS", "ELEMENT", "CODE_SA", "SUBSTANCE", "DOSAGE", "REF_DOSAGE", "NATURE", "LIEN_SA_FT"]
     )
 
     pipeline.process_table(
@@ -154,7 +154,7 @@ if __name__ == "__main__":
     pipeline.process_table(
         "CIS_GENER_bdpm.txt",
         "generiques",
-        ["DENOMINATION_GEN", "CIS_GEN"]
+        ["ID_GROUPE", "DENOMINATION_GEN", "CIS", "TYPE_GEN", "TRI"]
     )
 
     pipeline.create_indexes()

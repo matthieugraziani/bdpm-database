@@ -96,7 +96,7 @@ def get_medicament_details(cis: str):
         med_dict["PAYS_ISO"] = provenance["iso"]
 
         # 2. Récupération des présentations (Prix, CIP)
-        pres = conn.execute("SELECT CIP, DESIGNATION, PRIX FROM presentations WHERE CIS = ?", (cis,)).fetchall()
+        pres = conn.execute("SELECT CIP13 AS CIP, LIBELLE AS DESIGNATION, PRIX FROM presentations WHERE CIS = ?", (cis,)).fetchall()
         med_dict["PRESENTATIONS"] = [dict(p) for p in pres]
 
         # 3. Récupération des substances composantes
