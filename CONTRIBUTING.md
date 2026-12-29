@@ -8,7 +8,7 @@ et les étapes pour le reproduire.
 
 2. Installer le projet
 
-- git clone https://github.com/<votre-compte>/bdpm-database
+- git clone https://github.com/matthieugraziani/bdpm-database
 - cd bdpm-database
 - pip install -r requirements.txt pytest flake8
 - python database.py
