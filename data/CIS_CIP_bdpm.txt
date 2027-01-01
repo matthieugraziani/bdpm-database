@@ -4075,7 +4075,6 @@
 61902218	2678410	plaquette(s) thermoformée(s) aluminium PVC PVDC de 60 comprimé(s)	Présentation active	Déclaration de commercialisation	14/01/2014	3400926784102	oui	65%	28,30	29,32	1,02	
 61902218	5838073	100 plaquette(s) thermoformée(s) aluminium PVC PVDC de 1 comprimé(s)	Présentation active	Déclaration de commercialisation	14/01/2014	3400958380730	oui					
 61902232	3364062	1 flacon(s) en verre de 200 ml avec seringue pour administration orale polyéthylène polystyrène	Présentation active	Déclaration de commercialisation	19/09/1994	3400933640620	oui	65%	2,64	3,66	1,02	
-61903804	4153404	plaquette(s) thermoformée(s) PVC-Aluminium de 8 gélule(s)	Présentation active	Déclaration d'arrêt de commercialisation	01/01/2022	3400941534041	non					
 61904023	3808725	plaquette(s) thermoformée(s) PVC PVDC aluminium de 10 comprimé(s)	Présentation active	Déclaration de commercialisation	03/06/2008	3400938087253	oui	65%	7,80	8,82	1,02	
 61904023	3808731	plaquette(s) thermoformée(s) PVC PVDC aluminium de 14 comprimé(s)	Présentation active	Déclaration de commercialisation	03/06/2008	3400938087314	oui	65%	10,89	11,91	1,02	
 61904596	3002185	10 flacon(s) polyéthylène basse densité (PEBD) de 200 ml	Présentation active	Déclaration de commercialisation	12/05/2016	3400930021859	oui					
@@ -9389,7 +9388,6 @@
 64554051	3921462	10 flacon(s) en verre de 50 ml	Présentation active	Déclaration de commercialisation	20/11/2009	3400939214627	oui					
 64556383	3575149	plaquette(s) polyamide PVC-Aluminium papier aluminium de 60 comprimé(s)	Présentation active	Déclaration de commercialisation	17/09/2001	3400935751492	non					
 64556465	3289283	20 ampoule(s) en verre brun de 5 ml	Présentation active	Déclaration d'arrêt de commercialisation	01/02/2024	3400932892839	non					
-64556465	3329812	40 ampoule(s) en verre brun de 5 ml	Présentation active	Déclaration d'arrêt de commercialisation	01/01/2022	3400933298128	non					
 64557453	3781452	1 flacon(s) en verre brun contenant 26,3 g de poudre avec seringue(s) pour administration orale graduée avec adaptateur(s) pour flacon	Présentation active	Déclaration de commercialisation	27/08/2008	3400937814522	oui	65%	12,04	13,06	1,02	
 64558256	3182390	1 plaquette(s) PVC aluminium de 21 comprimé(s)	Présentation active	Déclaration de commercialisation	19/01/1976	3400931823902	oui	65%	1,59	2,61	1,02	
 64558256	3182409	3 plaquette(s) PVC aluminium de 21 comprimé(s)	Présentation active	Déclaration de commercialisation	19/01/1976	3400931824091	oui	65%	3,76	4,78	1,02	
